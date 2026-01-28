@@ -1,0 +1,2762 @@
+mois,famille,type_absence,type_contrat,catégorie,tranche_age,temps_du_total,temps_absence_total
+2024-09,Absences non payées,Divers,cdi,Administratif/médical,Non défini,4335.0,578.0
+2024-09,Accidentologie,Accident de travail,cdd,Médical,20-30 ans,2448.0,306.0
+2024-09,Accidentologie,Accident de travail,cdd,Médical,30-40 ans,2448.0,306.0
+2024-09,Accidentologie,Accident de travail,cdd,Techniques/bâtiment,40-50 ans,660.48,86.0
+2024-09,Accidentologie,Accident de travail,cdi,Administratif/médical,20-30 ans,11424.0,1428.0
+2024-09,Accidentologie,Accident de travail,cdi,Bloc opératoire,30-40 ans,2484.0,207.0
+2024-09,Accidentologie,Accident de travail,cdi,Bloc opératoire,Non défini,13908.0,1635.0
+2024-09,Accidentologie,Accident de travail,cdi,Information médicale,Non défini,1147.5,153.0
+2024-09,Accidentologie,Accident de travail,cdi,Médical,20-30 ans,3978.0,510.0
+2024-09,Accidentologie,Accident de travail,cdi,Médical,30-40 ans,4105.5,527.0
+2024-09,Accidentologie,Accident de travail,cdi,Médical,Non défini,6160.5,801.0
+2024-09,Accidentologie,Accident de travail,cdi,Psycho-social,Moins de 20 ans,660.48,86.0
+2024-09,Accidentologie,Accident de travail,cdi,Rééducation,Non défini,1680.0,224.0
+2024-09,Accidentologie,Accident de travail,cdi,Soins infirmiers,20-30 ans,960.0,80.0
+2024-09,Accidentologie,Accident de travail,cdi,Soins infirmiers,Non défini,480.0,40.0
+2024-09,Accidentologie,Accident de travail,cdi,Techniques/bâtiment,Non défini,896.0,112.0
+2024-09,Accidentologie,Maladie professionnelle,cdd,Soins infirmiers,20-30 ans,768.0,64.0
+2024-09,Aucune,Aucune,apprenti,Administratif,20-30 ans,60.0,0.0
+2024-09,Aucune,Aucune,apprenti,Bloc opératoire,20-30 ans,367.0,31.0
+2024-09,Aucune,Aucune,apprenti,Hygiène/Hôtellerie,20-30 ans,120.0,12.0
+2024-09,Aucune,Aucune,apprenti,Laboratoire,20-30 ans,64.0,0.0
+2024-09,Aucune,Aucune,apprenti,Logistique,20-30 ans,127.5,17.0
+2024-09,Aucune,Aucune,apprenti,Médical,20-30 ans,139.2,14.0
+2024-09,Aucune,Aucune,apprenti,Soins infirmiers,20-30 ans,464.5,34.0
+2024-09,Aucune,Aucune,apprenti,Sécurité,20-30 ans,100.0,0.0
+2024-09,Aucune,Aucune,cdd,Administratif,20-30 ans,690.5,71.0
+2024-09,Aucune,Aucune,cdd,Administratif,30-40 ans,959.5,91.0
+2024-09,Aucune,Aucune,cdd,Administratif,40-50 ans,907.5,99.0
+2024-09,Aucune,Aucune,cdd,Administratif,50-60 ans,232.5,31.0
+2024-09,Aucune,Aucune,cdd,Administratif,60 ans et plus,240.0,32.0
+2024-09,Aucune,Aucune,cdd,Administratif,Moins de 20 ans,127.5,17.0
+2024-09,Aucune,Aucune,cdd,Administratif/médical,20-30 ans,255.0,34.0
+2024-09,Aucune,Aucune,cdd,Administratif/médical,30-40 ans,127.5,17.0
+2024-09,Aucune,Aucune,cdd,Administratif/médical,40-50 ans,232.5,31.0
+2024-09,Aucune,Aucune,cdd,Administratif/médical,60 ans et plus,127.5,17.0
+2024-09,Aucune,Aucune,cdd,Biomédical,20-30 ans,272.0,17.0
+2024-09,Aucune,Aucune,cdd,Bloc opératoire,20-30 ans,1034.0,102.0
+2024-09,Aucune,Aucune,cdd,Bloc opératoire,30-40 ans,112.5,15.0
+2024-09,Aucune,Aucune,cdd,Bloc opératoire,40-50 ans,894.5,82.0
+2024-09,Aucune,Aucune,cdd,Bloc opératoire,50-60 ans,655.0,75.0
+2024-09,Aucune,Aucune,cdd,Bloc opératoire,60 ans et plus,263.5,0.0
+2024-09,Aucune,Aucune,cdd,Direction,40-50 ans,136.0,17.0
+2024-09,Aucune,Aucune,cdd,Hygiène/Hôtellerie,40-50 ans,60.0,0.0
+2024-09,Aucune,Aucune,cdd,Hygiène/Hôtellerie,50-60 ans,120.0,0.0
+2024-09,Aucune,Aucune,cdd,Imagerie,20-30 ans,407.18,34.0
+2024-09,Aucune,Aucune,cdd,Imagerie,30-40 ans,208.0,8.0
+2024-09,Aucune,Aucune,cdd,Imagerie,40-50 ans,100.8,8.0
+2024-09,Aucune,Aucune,cdd,Imagerie,50-60 ans,127.5,17.0
+2024-09,Aucune,Aucune,cdd,Imagerie,60 ans et plus,105.6,1.0
+2024-09,Aucune,Aucune,cdd,Imagerie,Moins de 20 ans,64.0,8.0
+2024-09,Aucune,Aucune,cdd,Information médicale,20-30 ans,127.5,17.0
+2024-09,Aucune,Aucune,cdd,Information médicale,40-50 ans,343.5,40.0
+2024-09,Aucune,Aucune,cdd,Information médicale,60 ans et plus,127.5,17.0
+2024-09,Aucune,Aucune,cdd,Juridique,30-40 ans,136.0,17.0
+2024-09,Aucune,Aucune,cdd,Laboratoire,20-30 ans,323.5,41.0
+2024-09,Aucune,Aucune,cdd,Laboratoire,30-40 ans,369.0,47.0
+2024-09,Aucune,Aucune,cdd,Laboratoire,40-50 ans,328.5,31.0
+2024-09,Aucune,Aucune,cdd,Laboratoire,50-60 ans,187.5,24.0
+2024-09,Aucune,Aucune,cdd,Logistique,20-30 ans,240.0,0.0
+2024-09,Aucune,Aucune,cdd,Logistique,30-40 ans,187.5,17.0
+2024-09,Aucune,Aucune,cdd,Logistique,Moins de 20 ans,127.5,17.0
+2024-09,Aucune,Aucune,cdd,Médical,20-30 ans,576.0,46.0
+2024-09,Aucune,Aucune,cdd,Médical,30-40 ans,643.8,68.0
+2024-09,Aucune,Aucune,cdd,Médical,40-50 ans,894.6,81.0
+2024-09,Aucune,Aucune,cdd,Médical,50-60 ans,1120.0,119.0
+2024-09,Aucune,Aucune,cdd,Médical,60 ans et plus,255.0,34.0
+2024-09,Aucune,Aucune,cdd,Pharmacie,20-30 ans,360.0,31.0
+2024-09,Aucune,Aucune,cdd,Pharmacie,30-40 ans,200.0,0.0
+2024-09,Aucune,Aucune,cdd,Pharmacie,40-50 ans,105.0,14.0
+2024-09,Aucune,Aucune,cdd,Pharmacie,Moins de 20 ans,9.6,0.0
+2024-09,Aucune,Aucune,cdd,Psycho-social,40-50 ans,187.5,17.0
+2024-09,Aucune,Aucune,cdd,Pédiatrie/néonat,20-30 ans,9.6,1.0
+2024-09,Aucune,Aucune,cdd,Pédiatrie/néonat,Moins de 20 ans,127.5,17.0
+2024-09,Aucune,Aucune,cdd,Qualité,20-30 ans,216.0,27.0
+2024-09,Aucune,Aucune,cdd,Qualité,Moins de 20 ans,136.0,17.0
+2024-09,Aucune,Aucune,cdd,Recherche,30-40 ans,272.0,34.0
+2024-09,Aucune,Aucune,cdd,Rééducation,20-30 ans,127.5,17.0
+2024-09,Aucune,Aucune,cdd,Rééducation,50-60 ans,127.5,17.0
+2024-09,Aucune,Aucune,cdd,Rééducation,60 ans et plus,232.5,31.0
+2024-09,Aucune,Aucune,cdd,Rééducation,Moins de 20 ans,105.0,14.0
+2024-09,Aucune,Aucune,cdd,Soins infirmiers,20-30 ans,2770.5,266.0
+2024-09,Aucune,Aucune,cdd,Soins infirmiers,30-40 ans,1382.68,110.0
+2024-09,Aucune,Aucune,cdd,Soins infirmiers,40-50 ans,1127.5,89.0
+2024-09,Aucune,Aucune,cdd,Soins infirmiers,50-60 ans,1527.5,120.0
+2024-09,Aucune,Aucune,cdd,Soins infirmiers,60 ans et plus,505.0,38.0
+2024-09,Aucune,Aucune,cdd,Soins infirmiers,Moins de 20 ans,439.5,25.0
+2024-09,Aucune,Aucune,cdd,Sécurité,20-30 ans,136.0,0.0
+2024-09,Aucune,Aucune,cdd,Sécurité,60 ans et plus,100.0,0.0
+2024-09,Aucune,Aucune,cdd,Techniques/bâtiment,20-30 ans,141.9,18.0
+2024-09,Aucune,Aucune,cdd,Techniques/bâtiment,40-50 ans,255.0,34.0
+2024-09,Aucune,Aucune,cdi,Administratif,20-30 ans,3287.0,311.0
+2024-09,Aucune,Aucune,cdi,Administratif,30-40 ans,656.5,87.0
+2024-09,Aucune,Aucune,cdi,Administratif,40-50 ans,382.5,51.0
+2024-09,Aucune,Aucune,cdi,Administratif,Moins de 20 ans,331.6,42.0
+2024-09,Aucune,Aucune,cdi,Administratif,Non défini,8643.5,878.0
+2024-09,Aucune,Aucune,cdi,Administratif/médical,20-30 ans,382.5,51.0
+2024-09,Aucune,Aucune,cdi,Administratif/médical,30-40 ans,112.5,15.0
+2024-09,Aucune,Aucune,cdi,Administratif/médical,Moins de 20 ans,255.0,17.0
+2024-09,Aucune,Aucune,cdi,Administratif/médical,Non défini,1755.0,229.0
+2024-09,Aucune,Aucune,cdi,Biomédical,20-30 ans,839.5,67.0
+2024-09,Aucune,Aucune,cdi,Biomédical,30-40 ans,19.2,2.0
+2024-09,Aucune,Aucune,cdi,Biomédical,Non défini,1320.0,108.0
+2024-09,Aucune,Aucune,cdi,Bloc opératoire,20-30 ans,2133.1,194.0
+2024-09,Aucune,Aucune,cdi,Bloc opératoire,30-40 ans,449.6,63.0
+2024-09,Aucune,Aucune,cdi,Bloc opératoire,40-50 ans,112.5,15.0
+2024-09,Aucune,Aucune,cdi,Bloc opératoire,Moins de 20 ans,866.5,96.0
+2024-09,Aucune,Aucune,cdi,Bloc opératoire,Non défini,9713.6,900.0
+2024-09,Aucune,Aucune,cdi,Direction,Non défini,640.0,65.0
+2024-09,Aucune,Aucune,cdi,Hygiène/Hôtellerie,20-30 ans,424.5,33.0
+2024-09,Aucune,Aucune,cdi,Hygiène/Hôtellerie,30-40 ans,120.0,12.0
+2024-09,Aucune,Aucune,cdi,Hygiène/Hôtellerie,Moins de 20 ans,120.0,0.0
+2024-09,Aucune,Aucune,cdi,Hygiène/Hôtellerie,Non défini,1400.0,92.0
+2024-09,Aucune,Aucune,cdi,Imagerie,20-30 ans,806.5,84.0
+2024-09,Aucune,Aucune,cdi,Imagerie,30-40 ans,464.5,42.0
+2024-09,Aucune,Aucune,cdi,Imagerie,40-50 ans,165.9,4.0
+2024-09,Aucune,Aucune,cdi,Imagerie,Moins de 20 ans,160.0,8.0
+2024-09,Aucune,Aucune,cdi,Imagerie,Non défini,2535.0,194.0
+2024-09,Aucune,Aucune,cdi,Information médicale,20-30 ans,363.5,59.0
+2024-09,Aucune,Aucune,cdi,Information médicale,30-40 ans,136.0,17.0
+2024-09,Aucune,Aucune,cdi,Information médicale,Non défini,1772.0,238.0
+2024-09,Aucune,Aucune,cdi,Juridique,20-30 ans,96.0,8.0
+2024-09,Aucune,Aucune,cdi,Juridique,Non défini,272.0,34.0
+2024-09,Aucune,Aucune,cdi,Laboratoire,20-30 ans,1403.0,178.0
+2024-09,Aucune,Aucune,cdi,Laboratoire,30-40 ans,360.0,0.0
+2024-09,Aucune,Aucune,cdi,Laboratoire,40-50 ans,223.5,17.0
+2024-09,Aucune,Aucune,cdi,Laboratoire,Moins de 20 ans,114.6,0.0
+2024-09,Aucune,Aucune,cdi,Laboratoire,Non défini,4206.1,316.0
+2024-09,Aucune,Aucune,cdi,Logistique,20-30 ans,936.5,118.0
+2024-09,Aucune,Aucune,cdi,Logistique,Moins de 20 ans,105.0,14.0
+2024-09,Aucune,Aucune,cdi,Logistique,Non défini,2126.0,248.0
+2024-09,Aucune,Aucune,cdi,Maïeutique,20-30 ans,9.6,0.0
+2024-09,Aucune,Aucune,cdi,Maïeutique,Non défini,864.0,72.0
+2024-09,Aucune,Aucune,cdi,Médical,20-30 ans,3914.78,412.0
+2024-09,Aucune,Aucune,cdi,Médical,30-40 ans,1628.4,206.0
+2024-09,Aucune,Aucune,cdi,Médical,40-50 ans,255.0,34.0
+2024-09,Aucune,Aucune,cdi,Médical,Moins de 20 ans,316.0,31.0
+2024-09,Aucune,Aucune,cdi,Médical,Non défini,13685.44,1418.0
+2024-09,Aucune,Aucune,cdi,Pharmacie,20-30 ans,634.0,66.0
+2024-09,Aucune,Aucune,cdi,Pharmacie,Moins de 20 ans,645.18,85.0
+2024-09,Aucune,Aucune,cdi,Pharmacie,Non défini,4451.5,472.0
+2024-09,Aucune,Aucune,cdi,Psycho-social,20-30 ans,127.5,17.0
+2024-09,Aucune,Aucune,cdi,Psycho-social,Non défini,862.5,90.0
+2024-09,Aucune,Aucune,cdi,Pédiatrie/néonat,20-30 ans,223.5,17.0
+2024-09,Aucune,Aucune,cdi,Pédiatrie/néonat,30-40 ans,96.0,8.0
+2024-09,Aucune,Aucune,cdi,Pédiatrie/néonat,Non défini,288.0,8.0
+2024-09,Aucune,Aucune,cdi,Qualité,20-30 ans,136.0,17.0
+2024-09,Aucune,Aucune,cdi,Qualité,Moins de 20 ans,136.0,17.0
+2024-09,Aucune,Aucune,cdi,Qualité,Non défini,832.0,73.0
+2024-09,Aucune,Aucune,cdi,Recherche,20-30 ans,263.5,17.0
+2024-09,Aucune,Aucune,cdi,Recherche,30-40 ans,136.0,0.0
+2024-09,Aucune,Aucune,cdi,Recherche,Moins de 20 ans,192.0,8.0
+2024-09,Aucune,Aucune,cdi,Recherche,Non défini,1288.0,113.0
+2024-09,Aucune,Aucune,cdi,Rééducation,20-30 ans,823.0,90.0
+2024-09,Aucune,Aucune,cdi,Rééducation,Non défini,2280.0,220.0
+2024-09,Aucune,Aucune,cdi,Soins infirmiers,20-30 ans,4990.0,448.0
+2024-09,Aucune,Aucune,cdi,Soins infirmiers,30-40 ans,2209.6,178.0
+2024-09,Aucune,Aucune,cdi,Soins infirmiers,40-50 ans,728.0,46.0
+2024-09,Aucune,Aucune,cdi,Soins infirmiers,Moins de 20 ans,1208.5,97.0
+2024-09,Aucune,Aucune,cdi,Soins infirmiers,Non défini,25132.92,1994.0
+2024-09,Aucune,Aucune,cdi,Sécurité,20-30 ans,491.0,34.0
+2024-09,Aucune,Aucune,cdi,Sécurité,Non défini,648.0,28.0
+2024-09,Aucune,Aucune,cdi,Techniques/bâtiment,20-30 ans,376.6,49.0
+2024-09,Aucune,Aucune,cdi,Techniques/bâtiment,Moins de 20 ans,137.1,17.0
+2024-09,Aucune,Aucune,cdi,Techniques/bâtiment,Non défini,949.98,119.0
+2024-09,Autres,Formation,cdi,Soins infirmiers,Non défini,765.0,102.0
+2024-09,Maladie,Longue maladie,cdi,Médical,30-40 ans,1657.5,221.0
+2024-09,Maladie,Longue maladie,cdi,Médical,Non défini,1657.5,221.0
+2024-09,Maladie,Maladie,cdd,Logistique,30-40 ans,5610.0,748.0
+2024-09,Maladie,Maladie,cdd,Médical,20-30 ans,7344.0,918.0
+2024-09,Maladie,Maladie,cdd,Médical,30-40 ans,7344.0,918.0
+2024-09,Maladie,Maladie,cdd,Soins infirmiers,20-30 ans,4608.0,384.0
+2024-09,Maladie,Maladie,cdd,Soins infirmiers,60 ans et plus,12240.0,1632.0
+2024-09,Maladie,Maladie,cdd,Techniques/bâtiment,40-50 ans,2641.92,344.0
+2024-09,Maladie,Maladie,cdi,Administratif,Non défini,8920.0,1136.0
+2024-09,Maladie,Maladie,cdi,Administratif/médical,20-30 ans,45696.0,5712.0
+2024-09,Maladie,Maladie,cdi,Administratif/médical,Non défini,14280.0,1904.0
+2024-09,Maladie,Maladie,cdi,Bloc opératoire,20-30 ans,36382.5,4275.0
+2024-09,Maladie,Maladie,cdi,Bloc opératoire,30-40 ans,14904.0,1242.0
+2024-09,Maladie,Maladie,cdi,Bloc opératoire,Non défini,123798.5,14677.0
+2024-09,Maladie,Maladie,cdi,Information médicale,Non défini,8032.5,1071.0
+2024-09,Maladie,Maladie,cdi,Laboratoire,30-40 ans,87210.0,11628.0
+2024-09,Maladie,Maladie,cdi,Logistique,Moins de 20 ans,5610.0,748.0
+2024-09,Maladie,Maladie,cdi,Logistique,Non défini,2688.0,0.0
+2024-09,Maladie,Maladie,cdi,Médical,20-30 ans,10404.0,1326.0
+2024-09,Maladie,Maladie,cdi,Médical,30-40 ans,12316.5,1581.0
+2024-09,Maladie,Maladie,cdi,Médical,Non défini,25989.0,3404.0
+2024-09,Maladie,Maladie,cdi,Pharmacie,Non défini,5446.5,855.0
+2024-09,Maladie,Maladie,cdi,Psycho-social,Moins de 20 ans,2641.92,344.0
+2024-09,Maladie,Maladie,cdi,Psycho-social,Non défini,87210.0,11628.0
+2024-09,Maladie,Maladie,cdi,Pédiatrie/néonat,Non défini,2880.0,240.0
+2024-09,Maladie,Maladie,cdi,Rééducation,Non défini,8400.0,1120.0
+2024-09,Maladie,Maladie,cdi,Soins infirmiers,20-30 ans,24360.0,3152.0
+2024-09,Maladie,Maladie,cdi,Soins infirmiers,Non défini,108333.0,11865.0
+2024-09,Maladie,Maladie,cdi,Techniques/bâtiment,Non défini,2688.0,336.0
+2024-09,Événements familiaux,Décès,cdd,Soins infirmiers,50-60 ans,384.0,0.0
+2024-09,Événements familiaux,Décès,cdi,Administratif/médical,Non défini,3315.0,442.0
+2024-09,Événements familiaux,Décès,cdi,Bloc opératoire,Non défini,816.0,102.0
+2024-09,Événements familiaux,Décès,cdi,Médical,30-40 ans,3315.0,442.0
+2024-09,Événements familiaux,Décès,cdi,Médical,Non défini,3315.0,442.0
+2024-09,Événements familiaux,Déménagement,cdi,Administratif/médical,Non défini,3315.0,442.0
+2024-09,Événements familiaux,Déménagement,cdi,Médical,Non défini,1050.0,140.0
+2024-09,Événements familiaux,Enfant malade,cdd,Soins infirmiers,20-30 ans,1536.0,128.0
+2024-09,Événements familiaux,Enfant malade,cdd,Soins infirmiers,60 ans et plus,6120.0,816.0
+2024-09,Événements familiaux,Enfant malade,cdi,Bloc opératoire,30-40 ans,4968.0,414.0
+2024-09,Événements familiaux,Enfant malade,cdi,Bloc opératoire,Non défini,4968.0,414.0
+2024-09,Événements familiaux,Enfant malade,cdi,Médical,30-40 ans,3315.0,442.0
+2024-09,Événements familiaux,Enfant malade,cdi,Médical,Non défini,3315.0,442.0
+2024-09,Événements familiaux,Enfant malade,cdi,Pharmacie,Non défini,1560.0,520.0
+2024-09,Événements familiaux,Enfant malade,cdi,Rééducation,Non défini,3360.0,448.0
+2024-09,Événements familiaux,Enfant malade,cdi,Soins infirmiers,Non défini,5304.0,544.0
+2024-09,Événements familiaux,Mariage,cdi,Pharmacie,Non défini,544.0,68.0
+2024-09,Événements familiaux,Mariage,cdi,Soins infirmiers,20-30 ans,22440.0,2992.0
+2024-09,Événements familiaux,Mariage,cdi,Soins infirmiers,Non défini,11220.0,1496.0
+2024-10,Absences non payées,Divers,cdi,Administratif/médical,Non défini,4590.0,612.0
+2024-10,Accidentologie,Accident de travail,cdd,Médical,20-30 ans,2736.0,342.0
+2024-10,Accidentologie,Accident de travail,cdd,Médical,30-40 ans,2736.0,342.0
+2024-10,Accidentologie,Accident de travail,cdd,Techniques/bâtiment,40-50 ans,660.48,86.0
+2024-10,Accidentologie,Accident de travail,cdi,Administratif/médical,20-30 ans,12768.0,1596.0
+2024-10,Accidentologie,Accident de travail,cdi,Bloc opératoire,30-40 ans,2484.0,207.0
+2024-10,Accidentologie,Accident de travail,cdi,Bloc opératoire,Non défini,15252.0,1803.0
+2024-10,Accidentologie,Accident de travail,cdi,Information médicale,Non défini,1215.0,162.0
+2024-10,Accidentologie,Accident de travail,cdi,Médical,20-30 ans,4356.0,558.0
+2024-10,Accidentologie,Accident de travail,cdi,Médical,30-40 ans,4491.0,576.0
+2024-10,Accidentologie,Accident de travail,cdi,Médical,Non défini,6636.0,862.0
+2024-10,Accidentologie,Accident de travail,cdi,Psycho-social,Moins de 20 ans,660.48,86.0
+2024-10,Accidentologie,Accident de travail,cdi,Rééducation,Non défini,1680.0,224.0
+2024-10,Accidentologie,Accident de travail,cdi,Soins infirmiers,20-30 ans,1080.0,90.0
+2024-10,Accidentologie,Accident de travail,cdi,Soins infirmiers,Non défini,540.0,45.0
+2024-10,Accidentologie,Accident de travail,cdi,Techniques/bâtiment,Non défini,960.0,120.0
+2024-10,Accidentologie,Maladie professionnelle,cdd,Soins infirmiers,20-30 ans,864.0,72.0
+2024-10,Aucune,Aucune,apprenti,Administratif,20-30 ans,67.5,0.0
+2024-10,Aucune,Aucune,apprenti,Bloc opératoire,20-30 ans,390.0,33.0
+2024-10,Aucune,Aucune,apprenti,Hygiène/Hôtellerie,20-30 ans,140.0,14.0
+2024-10,Aucune,Aucune,apprenti,Laboratoire,20-30 ans,72.0,0.0
+2024-10,Aucune,Aucune,apprenti,Logistique,20-30 ans,135.0,18.0
+2024-10,Aucune,Aucune,apprenti,Médical,20-30 ans,159.2,16.0
+2024-10,Aucune,Aucune,apprenti,Soins infirmiers,20-30 ans,500.0,37.0
+2024-10,Aucune,Aucune,apprenti,Sécurité,20-30 ans,100.0,0.0
+2024-10,Aucune,Aucune,cdd,Administratif,20-30 ans,742.0,83.0
+2024-10,Aucune,Aucune,cdd,Administratif,30-40 ans,1025.0,104.0
+2024-10,Aucune,Aucune,cdd,Administratif,40-50 ans,952.5,104.0
+2024-10,Aucune,Aucune,cdd,Administratif,50-60 ans,240.0,32.0
+2024-10,Aucune,Aucune,cdd,Administratif,60 ans et plus,255.0,40.0
+2024-10,Aucune,Aucune,cdd,Administratif,Moins de 20 ans,135.0,18.0
+2024-10,Aucune,Aucune,cdd,Administratif/médical,20-30 ans,270.0,36.0
+2024-10,Aucune,Aucune,cdd,Administratif/médical,30-40 ans,135.0,18.0
+2024-10,Aucune,Aucune,cdd,Administratif/médical,40-50 ans,240.0,32.0
+2024-10,Aucune,Aucune,cdd,Administratif/médical,60 ans et plus,135.0,18.0
+2024-10,Aucune,Aucune,cdd,Biomédical,20-30 ans,304.0,19.0
+2024-10,Aucune,Aucune,cdd,Bloc opératoire,20-30 ans,1105.0,108.0
+2024-10,Aucune,Aucune,cdd,Bloc opératoire,30-40 ans,120.0,22.0
+2024-10,Aucune,Aucune,cdd,Bloc opératoire,40-50 ans,981.0,89.0
+2024-10,Aucune,Aucune,cdd,Bloc opératoire,50-60 ans,698.0,82.0
+2024-10,Aucune,Aucune,cdd,Bloc opératoire,60 ans et plus,287.0,0.0
+2024-10,Aucune,Aucune,cdd,Direction,40-50 ans,152.0,19.0
+2024-10,Aucune,Aucune,cdd,Hygiène/Hôtellerie,40-50 ans,60.0,0.0
+2024-10,Aucune,Aucune,cdd,Hygiène/Hôtellerie,50-60 ans,140.0,0.0
+2024-10,Aucune,Aucune,cdd,Imagerie,20-30 ans,446.68,37.0
+2024-10,Aucune,Aucune,cdd,Imagerie,30-40 ans,228.0,9.0
+2024-10,Aucune,Aucune,cdd,Imagerie,40-50 ans,112.8,9.0
+2024-10,Aucune,Aucune,cdd,Imagerie,50-60 ans,135.0,18.0
+2024-10,Aucune,Aucune,cdd,Imagerie,60 ans et plus,117.6,1.0
+2024-10,Aucune,Aucune,cdd,Imagerie,Moins de 20 ans,72.0,9.0
+2024-10,Aucune,Aucune,cdd,Information médicale,20-30 ans,135.0,18.0
+2024-10,Aucune,Aucune,cdd,Information médicale,40-50 ans,379.0,44.0
+2024-10,Aucune,Aucune,cdd,Information médicale,60 ans et plus,135.0,18.0
+2024-10,Aucune,Aucune,cdd,Juridique,30-40 ans,152.0,19.0
+2024-10,Aucune,Aucune,cdd,Laboratoire,20-30 ans,347.0,46.0
+2024-10,Aucune,Aucune,cdd,Laboratoire,30-40 ans,401.0,51.0
+2024-10,Aucune,Aucune,cdd,Laboratoire,40-50 ans,348.0,32.0
+2024-10,Aucune,Aucune,cdd,Laboratoire,50-60 ans,195.0,27.0
+2024-10,Aucune,Aucune,cdd,Logistique,20-30 ans,280.0,0.0
+2024-10,Aucune,Aucune,cdd,Logistique,30-40 ans,195.0,18.0
+2024-10,Aucune,Aucune,cdd,Logistique,Moins de 20 ans,135.0,18.0
+2024-10,Aucune,Aucune,cdd,Médical,20-30 ans,623.0,50.0
+2024-10,Aucune,Aucune,cdd,Médical,30-40 ans,673.8,71.0
+2024-10,Aucune,Aucune,cdd,Médical,40-50 ans,959.6,87.0
+2024-10,Aucune,Aucune,cdd,Médical,50-60 ans,1180.0,126.0
+2024-10,Aucune,Aucune,cdd,Médical,60 ans et plus,270.0,36.0
+2024-10,Aucune,Aucune,cdd,Pharmacie,20-30 ans,375.0,32.0
+2024-10,Aucune,Aucune,cdd,Pharmacie,30-40 ans,200.0,0.0
+2024-10,Aucune,Aucune,cdd,Pharmacie,40-50 ans,105.0,14.0
+2024-10,Aucune,Aucune,cdd,Pharmacie,Moins de 20 ans,9.6,0.0
+2024-10,Aucune,Aucune,cdd,Psycho-social,40-50 ans,202.5,18.0
+2024-10,Aucune,Aucune,cdd,Pédiatrie/néonat,20-30 ans,9.6,1.0
+2024-10,Aucune,Aucune,cdd,Pédiatrie/néonat,Moins de 20 ans,135.0,18.0
+2024-10,Aucune,Aucune,cdd,Qualité,20-30 ans,240.0,30.0
+2024-10,Aucune,Aucune,cdd,Qualité,Moins de 20 ans,152.0,19.0
+2024-10,Aucune,Aucune,cdd,Recherche,30-40 ans,304.0,38.0
+2024-10,Aucune,Aucune,cdd,Rééducation,20-30 ans,135.0,18.0
+2024-10,Aucune,Aucune,cdd,Rééducation,50-60 ans,135.0,18.0
+2024-10,Aucune,Aucune,cdd,Rééducation,60 ans et plus,240.0,32.0
+2024-10,Aucune,Aucune,cdd,Rééducation,Moins de 20 ans,105.0,14.0
+2024-10,Aucune,Aucune,cdd,Soins infirmiers,20-30 ans,3031.0,304.0
+2024-10,Aucune,Aucune,cdd,Soins infirmiers,30-40 ans,1509.18,122.0
+2024-10,Aucune,Aucune,cdd,Soins infirmiers,40-50 ans,1251.0,99.0
+2024-10,Aucune,Aucune,cdd,Soins infirmiers,50-60 ans,1679.0,132.0
+2024-10,Aucune,Aucune,cdd,Soins infirmiers,60 ans et plus,549.0,42.0
+2024-10,Aucune,Aucune,cdd,Soins infirmiers,Moins de 20 ans,491.0,27.0
+2024-10,Aucune,Aucune,cdd,Sécurité,20-30 ans,152.0,0.0
+2024-10,Aucune,Aucune,cdd,Sécurité,60 ans et plus,100.0,0.0
+2024-10,Aucune,Aucune,cdd,Techniques/bâtiment,20-30 ans,149.4,19.0
+2024-10,Aucune,Aucune,cdd,Techniques/bâtiment,40-50 ans,270.0,36.0
+2024-10,Aucune,Aucune,cdi,Administratif,20-30 ans,3509.0,337.0
+2024-10,Aucune,Aucune,cdi,Administratif,30-40 ans,687.0,91.0
+2024-10,Aucune,Aucune,cdi,Administratif,40-50 ans,405.0,54.0
+2024-10,Aucune,Aucune,cdi,Administratif,Moins de 20 ans,339.6,43.0
+2024-10,Aucune,Aucune,cdi,Administratif,Non défini,9208.5,954.0
+2024-10,Aucune,Aucune,cdi,Administratif/médical,20-30 ans,405.0,54.0
+2024-10,Aucune,Aucune,cdi,Administratif/médical,30-40 ans,120.0,22.0
+2024-10,Aucune,Aucune,cdi,Administratif/médical,Moins de 20 ans,270.0,18.0
+2024-10,Aucune,Aucune,cdi,Administratif/médical,Non défini,1852.5,260.0
+2024-10,Aucune,Aucune,cdi,Biomédical,20-30 ans,927.0,74.0
+2024-10,Aucune,Aucune,cdi,Biomédical,30-40 ans,19.2,2.0
+2024-10,Aucune,Aucune,cdi,Biomédical,Non défini,1464.0,121.0
+2024-10,Aucune,Aucune,cdi,Bloc opératoire,20-30 ans,2301.1,210.0
+2024-10,Aucune,Aucune,cdi,Bloc opératoire,30-40 ans,489.1,69.0
+2024-10,Aucune,Aucune,cdi,Bloc opératoire,40-50 ans,120.0,22.0
+2024-10,Aucune,Aucune,cdi,Bloc opératoire,Moins de 20 ans,948.5,104.0
+2024-10,Aucune,Aucune,cdi,Bloc opératoire,Non défini,10547.1,994.0
+2024-10,Aucune,Aucune,cdi,Direction,Non défini,712.0,72.0
+2024-10,Aucune,Aucune,cdi,Hygiène/Hôtellerie,20-30 ans,456.0,36.0
+2024-10,Aucune,Aucune,cdi,Hygiène/Hôtellerie,30-40 ans,140.0,14.0
+2024-10,Aucune,Aucune,cdi,Hygiène/Hôtellerie,Moins de 20 ans,140.0,0.0
+2024-10,Aucune,Aucune,cdi,Hygiène/Hôtellerie,Non défini,1580.0,102.0
+2024-10,Aucune,Aucune,cdi,Imagerie,20-30 ans,881.0,91.0
+2024-10,Aucune,Aucune,cdi,Imagerie,30-40 ans,500.0,46.0
+2024-10,Aucune,Aucune,cdi,Imagerie,40-50 ans,173.4,4.0
+2024-10,Aucune,Aucune,cdi,Imagerie,Moins de 20 ans,180.0,9.0
+2024-10,Aucune,Aucune,cdi,Imagerie,Non défini,2806.0,215.0
+2024-10,Aucune,Aucune,cdi,Information médicale,20-30 ans,394.5,64.0
+2024-10,Aucune,Aucune,cdi,Information médicale,30-40 ans,152.0,19.0
+2024-10,Aucune,Aucune,cdi,Information médicale,Non défini,1911.0,256.0
+2024-10,Aucune,Aucune,cdi,Juridique,20-30 ans,108.0,9.0
+2024-10,Aucune,Aucune,cdi,Juridique,Non défini,304.0,38.0
+2024-10,Aucune,Aucune,cdi,Laboratoire,20-30 ans,1557.5,197.0
+2024-10,Aucune,Aucune,cdi,Laboratoire,30-40 ans,375.0,0.0
+2024-10,Aucune,Aucune,cdi,Laboratoire,40-50 ans,243.0,18.0
+2024-10,Aucune,Aucune,cdi,Laboratoire,Moins de 20 ans,114.6,0.0
+2024-10,Aucune,Aucune,cdi,Laboratoire,Non défini,4558.1,344.0
+2024-10,Aucune,Aucune,cdi,Logistique,20-30 ans,995.0,125.0
+2024-10,Aucune,Aucune,cdi,Logistique,Moins de 20 ans,105.0,14.0
+2024-10,Aucune,Aucune,cdi,Logistique,Non défini,2288.0,278.0
+2024-10,Aucune,Aucune,cdi,Maïeutique,20-30 ans,9.6,0.0
+2024-10,Aucune,Aucune,cdi,Maïeutique,Non défini,972.0,81.0
+2024-10,Aucune,Aucune,cdi,Médical,20-30 ans,4159.28,438.0
+2024-10,Aucune,Aucune,cdi,Médical,30-40 ans,1725.9,218.0
+2024-10,Aucune,Aucune,cdi,Médical,40-50 ans,270.0,36.0
+2024-10,Aucune,Aucune,cdi,Médical,Moins de 20 ans,332.0,33.0
+2024-10,Aucune,Aucune,cdi,Médical,Non défini,14467.44,1499.0
+2024-10,Aucune,Aucune,cdi,Pharmacie,20-30 ans,672.0,72.0
+2024-10,Aucune,Aucune,cdi,Pharmacie,Moins de 20 ans,682.68,90.0
+2024-10,Aucune,Aucune,cdi,Pharmacie,Non défini,4771.0,505.0
+2024-10,Aucune,Aucune,cdi,Psycho-social,20-30 ans,135.0,18.0
+2024-10,Aucune,Aucune,cdi,Psycho-social,Non défini,892.5,92.0
+2024-10,Aucune,Aucune,cdi,Pédiatrie/néonat,20-30 ans,243.0,18.0
+2024-10,Aucune,Aucune,cdi,Pédiatrie/néonat,30-40 ans,108.0,9.0
+2024-10,Aucune,Aucune,cdi,Pédiatrie/néonat,Non défini,324.0,9.0
+2024-10,Aucune,Aucune,cdi,Qualité,20-30 ans,152.0,19.0
+2024-10,Aucune,Aucune,cdi,Qualité,Moins de 20 ans,152.0,19.0
+2024-10,Aucune,Aucune,cdi,Qualité,Non défini,920.0,81.0
+2024-10,Aucune,Aucune,cdi,Recherche,20-30 ans,287.0,19.0
+2024-10,Aucune,Aucune,cdi,Recherche,30-40 ans,152.0,0.0
+2024-10,Aucune,Aucune,cdi,Recherche,Moins de 20 ans,216.0,9.0
+2024-10,Aucune,Aucune,cdi,Recherche,Non défini,1407.0,123.0
+2024-10,Aucune,Aucune,cdi,Rééducation,20-30 ans,873.0,95.0
+2024-10,Aucune,Aucune,cdi,Rééducation,Non défini,2362.5,228.0
+2024-10,Aucune,Aucune,cdi,Soins infirmiers,20-30 ans,5447.5,494.0
+2024-10,Aucune,Aucune,cdi,Soins infirmiers,30-40 ans,2435.6,200.0
+2024-10,Aucune,Aucune,cdi,Soins infirmiers,40-50 ans,812.0,51.0
+2024-10,Aucune,Aucune,cdi,Soins infirmiers,Moins de 20 ans,1287.0,105.0
+2024-10,Aucune,Aucune,cdi,Soins infirmiers,Non défini,27360.92,2192.0
+2024-10,Aucune,Aucune,cdi,Sécurité,20-30 ans,522.0,36.0
+2024-10,Aucune,Aucune,cdi,Sécurité,Non défini,708.0,32.0
+2024-10,Aucune,Aucune,cdi,Techniques/bâtiment,20-30 ans,399.6,52.0
+2024-10,Aucune,Aucune,cdi,Techniques/bâtiment,Moins de 20 ans,144.6,18.0
+2024-10,Aucune,Aucune,cdi,Techniques/bâtiment,Non défini,1018.98,128.0
+2024-10,Autres,Formation,cdi,Soins infirmiers,Non défini,810.0,108.0
+2024-10,Maladie,Longue maladie,cdi,Médical,30-40 ans,1755.0,234.0
+2024-10,Maladie,Longue maladie,cdi,Médical,Non défini,1755.0,234.0
+2024-10,Maladie,Maladie,cdd,Logistique,30-40 ans,5940.0,792.0
+2024-10,Maladie,Maladie,cdd,Médical,20-30 ans,8208.0,1026.0
+2024-10,Maladie,Maladie,cdd,Médical,30-40 ans,8208.0,1026.0
+2024-10,Maladie,Maladie,cdd,Soins infirmiers,20-30 ans,5184.0,432.0
+2024-10,Maladie,Maladie,cdd,Soins infirmiers,60 ans et plus,12960.0,1728.0
+2024-10,Maladie,Maladie,cdd,Techniques/bâtiment,40-50 ans,2641.92,344.0
+2024-10,Maladie,Maladie,cdi,Administratif,Non défini,9560.0,1216.0
+2024-10,Maladie,Maladie,cdi,Administratif/médical,20-30 ans,51072.0,6384.0
+2024-10,Maladie,Maladie,cdi,Administratif/médical,Non défini,15120.0,2016.0
+2024-10,Maladie,Maladie,cdi,Bloc opératoire,20-30 ans,39285.0,4590.0
+2024-10,Maladie,Maladie,cdi,Bloc opératoire,30-40 ans,14904.0,1242.0
+2024-10,Maladie,Maladie,cdi,Bloc opératoire,Non défini,135429.0,16059.0
+2024-10,Maladie,Maladie,cdi,Information médicale,Non défini,8505.0,1134.0
+2024-10,Maladie,Maladie,cdi,Laboratoire,30-40 ans,92340.0,12312.0
+2024-10,Maladie,Maladie,cdi,Logistique,Moins de 20 ans,5940.0,792.0
+2024-10,Maladie,Maladie,cdi,Logistique,Non défini,3024.0,0.0
+2024-10,Maladie,Maladie,cdi,Médical,20-30 ans,11448.0,1458.0
+2024-10,Maladie,Maladie,cdi,Médical,30-40 ans,13473.0,1728.0
+2024-10,Maladie,Maladie,cdi,Médical,Non défini,27888.0,3650.0
+2024-10,Maladie,Maladie,cdi,Pharmacie,Non défini,6010.5,940.0
+2024-10,Maladie,Maladie,cdi,Psycho-social,Moins de 20 ans,2641.92,344.0
+2024-10,Maladie,Maladie,cdi,Psycho-social,Non défini,92340.0,12312.0
+2024-10,Maladie,Maladie,cdi,Pédiatrie/néonat,Non défini,3240.0,270.0
+2024-10,Maladie,Maladie,cdi,Rééducation,Non défini,8400.0,1120.0
+2024-10,Maladie,Maladie,cdi,Soins infirmiers,20-30 ans,25920.0,3348.0
+2024-10,Maladie,Maladie,cdi,Soins infirmiers,Non défini,118422.0,12918.0
+2024-10,Maladie,Maladie,cdi,Techniques/bâtiment,Non défini,2880.0,360.0
+2024-10,Événements familiaux,Décès,cdd,Soins infirmiers,50-60 ans,432.0,0.0
+2024-10,Événements familiaux,Décès,cdi,Administratif/médical,Non défini,3510.0,468.0
+2024-10,Événements familiaux,Décès,cdi,Bloc opératoire,Non défini,912.0,114.0
+2024-10,Événements familiaux,Décès,cdi,Médical,30-40 ans,3510.0,468.0
+2024-10,Événements familiaux,Décès,cdi,Médical,Non défini,3510.0,468.0
+2024-10,Événements familiaux,Déménagement,cdi,Administratif/médical,Non défini,3510.0,468.0
+2024-10,Événements familiaux,Déménagement,cdi,Médical,Non défini,1050.0,140.0
+2024-10,Événements familiaux,Enfant malade,cdd,Soins infirmiers,20-30 ans,1728.0,144.0
+2024-10,Événements familiaux,Enfant malade,cdd,Soins infirmiers,60 ans et plus,6480.0,864.0
+2024-10,Événements familiaux,Enfant malade,cdi,Bloc opératoire,30-40 ans,4968.0,414.0
+2024-10,Événements familiaux,Enfant malade,cdi,Bloc opératoire,Non défini,4968.0,414.0
+2024-10,Événements familiaux,Enfant malade,cdi,Médical,30-40 ans,3510.0,468.0
+2024-10,Événements familiaux,Enfant malade,cdi,Médical,Non défini,3510.0,468.0
+2024-10,Événements familiaux,Enfant malade,cdi,Pharmacie,Non défini,1755.0,572.0
+2024-10,Événements familiaux,Enfant malade,cdi,Rééducation,Non défini,3360.0,448.0
+2024-10,Événements familiaux,Enfant malade,cdi,Soins infirmiers,Non défini,5832.0,594.0
+2024-10,Événements familiaux,Mariage,cdi,Pharmacie,Non défini,608.0,76.0
+2024-10,Événements familiaux,Mariage,cdi,Soins infirmiers,20-30 ans,23760.0,3168.0
+2024-10,Événements familiaux,Mariage,cdi,Soins infirmiers,Non défini,11880.0,1584.0
+2024-11,Absences non payées,Divers,cdi,Administratif/médical,Non défini,4335.0,578.0
+2024-11,Accidentologie,Accident de travail,cdd,Médical,20-30 ans,2160.0,270.0
+2024-11,Accidentologie,Accident de travail,cdd,Médical,30-40 ans,2160.0,270.0
+2024-11,Accidentologie,Accident de travail,cdd,Techniques/bâtiment,40-50 ans,660.48,86.0
+2024-11,Accidentologie,Accident de travail,cdi,Administratif/médical,20-30 ans,10080.0,1260.0
+2024-11,Accidentologie,Accident de travail,cdi,Bloc opératoire,30-40 ans,1932.0,161.0
+2024-11,Accidentologie,Accident de travail,cdi,Bloc opératoire,Non défini,12012.0,1421.0
+2024-11,Accidentologie,Accident de travail,cdi,Information médicale,Non défini,1147.5,153.0
+2024-11,Accidentologie,Accident de travail,cdi,Médical,20-30 ans,3690.0,474.0
+2024-11,Accidentologie,Accident de travail,cdi,Médical,30-40 ans,3817.5,491.0
+2024-11,Accidentologie,Accident de travail,cdi,Médical,Non défini,5872.5,765.0
+2024-11,Accidentologie,Accident de travail,cdi,Psycho-social,Moins de 20 ans,660.48,86.0
+2024-11,Accidentologie,Accident de travail,cdi,Rééducation,Non défini,1680.0,224.0
+2024-11,Accidentologie,Accident de travail,cdi,Soins infirmiers,20-30 ans,1080.0,90.0
+2024-11,Accidentologie,Accident de travail,cdi,Soins infirmiers,Non défini,540.0,45.0
+2024-11,Accidentologie,Accident de travail,cdi,Techniques/bâtiment,Non défini,768.0,96.0
+2024-11,Accidentologie,Maladie professionnelle,cdd,Soins infirmiers,20-30 ans,864.0,72.0
+2024-11,Aucune,Aucune,apprenti,Administratif,20-30 ans,60.0,0.0
+2024-11,Aucune,Aucune,apprenti,Bloc opératoire,20-30 ans,351.0,29.0
+2024-11,Aucune,Aucune,apprenti,Hygiène/Hôtellerie,20-30 ans,130.0,13.0
+2024-11,Aucune,Aucune,apprenti,Laboratoire,20-30 ans,56.0,0.0
+2024-11,Aucune,Aucune,apprenti,Logistique,20-30 ans,127.5,17.0
+2024-11,Aucune,Aucune,apprenti,Médical,20-30 ans,149.2,15.0
+2024-11,Aucune,Aucune,apprenti,Soins infirmiers,20-30 ans,448.5,32.0
+2024-11,Aucune,Aucune,apprenti,Sécurité,20-30 ans,100.0,0.0
+2024-11,Aucune,Aucune,cdd,Administratif,20-30 ans,670.5,68.0
+2024-11,Aucune,Aucune,cdd,Administratif,30-40 ans,955.5,90.0
+2024-11,Aucune,Aucune,cdd,Administratif,40-50 ans,907.5,99.0
+2024-11,Aucune,Aucune,cdd,Administratif,50-60 ans,232.5,31.0
+2024-11,Aucune,Aucune,cdd,Administratif,60 ans et plus,240.0,32.0
+2024-11,Aucune,Aucune,cdd,Administratif,Moins de 20 ans,127.5,17.0
+2024-11,Aucune,Aucune,cdd,Administratif/médical,20-30 ans,255.0,34.0
+2024-11,Aucune,Aucune,cdd,Administratif/médical,30-40 ans,127.5,17.0
+2024-11,Aucune,Aucune,cdd,Administratif/médical,40-50 ans,232.5,31.0
+2024-11,Aucune,Aucune,cdd,Administratif/médical,60 ans et plus,127.5,17.0
+2024-11,Aucune,Aucune,cdd,Biomédical,20-30 ans,240.0,15.0
+2024-11,Aucune,Aucune,cdd,Bloc opératoire,20-30 ans,1024.0,99.0
+2024-11,Aucune,Aucune,cdd,Bloc opératoire,30-40 ans,112.5,15.0
+2024-11,Aucune,Aucune,cdd,Bloc opératoire,40-50 ans,874.5,81.0
+2024-11,Aucune,Aucune,cdd,Bloc opératoire,50-60 ans,627.0,72.0
+2024-11,Aucune,Aucune,cdd,Bloc opératoire,60 ans et plus,247.5,0.0
+2024-11,Aucune,Aucune,cdd,Direction,40-50 ans,120.0,15.0
+2024-11,Aucune,Aucune,cdd,Hygiène/Hôtellerie,40-50 ans,60.0,0.0
+2024-11,Aucune,Aucune,cdd,Hygiène/Hôtellerie,50-60 ans,130.0,0.0
+2024-11,Aucune,Aucune,cdd,Imagerie,20-30 ans,375.18,32.0
+2024-11,Aucune,Aucune,cdd,Imagerie,30-40 ans,204.0,9.0
+2024-11,Aucune,Aucune,cdd,Imagerie,40-50 ans,112.8,9.0
+2024-11,Aucune,Aucune,cdd,Imagerie,50-60 ans,127.5,17.0
+2024-11,Aucune,Aucune,cdd,Imagerie,60 ans et plus,117.6,1.0
+2024-11,Aucune,Aucune,cdd,Imagerie,Moins de 20 ans,56.0,7.0
+2024-11,Aucune,Aucune,cdd,Information médicale,20-30 ans,127.5,17.0
+2024-11,Aucune,Aucune,cdd,Information médicale,40-50 ans,347.5,40.0
+2024-11,Aucune,Aucune,cdd,Information médicale,60 ans et plus,127.5,17.0
+2024-11,Aucune,Aucune,cdd,Juridique,30-40 ans,120.0,15.0
+2024-11,Aucune,Aucune,cdd,Laboratoire,20-30 ans,307.5,39.0
+2024-11,Aucune,Aucune,cdd,Laboratoire,30-40 ans,337.0,43.0
+2024-11,Aucune,Aucune,cdd,Laboratoire,40-50 ans,328.5,31.0
+2024-11,Aucune,Aucune,cdd,Laboratoire,50-60 ans,187.5,24.0
+2024-11,Aucune,Aucune,cdd,Logistique,20-30 ans,260.0,0.0
+2024-11,Aucune,Aucune,cdd,Logistique,30-40 ans,187.5,17.0
+2024-11,Aucune,Aucune,cdd,Logistique,Moins de 20 ans,127.5,17.0
+2024-11,Aucune,Aucune,cdd,Médical,20-30 ans,598.0,47.0
+2024-11,Aucune,Aucune,cdd,Médical,30-40 ans,643.8,68.0
+2024-11,Aucune,Aucune,cdd,Médical,40-50 ans,904.6,82.0
+2024-11,Aucune,Aucune,cdd,Médical,50-60 ans,1120.0,119.0
+2024-11,Aucune,Aucune,cdd,Médical,60 ans et plus,255.0,34.0
+2024-11,Aucune,Aucune,cdd,Pharmacie,20-30 ans,360.0,31.0
+2024-11,Aucune,Aucune,cdd,Pharmacie,30-40 ans,200.0,0.0
+2024-11,Aucune,Aucune,cdd,Pharmacie,40-50 ans,105.0,14.0
+2024-11,Aucune,Aucune,cdd,Pharmacie,Moins de 20 ans,9.6,0.0
+2024-11,Aucune,Aucune,cdd,Psycho-social,40-50 ans,187.5,17.0
+2024-11,Aucune,Aucune,cdd,Pédiatrie/néonat,20-30 ans,9.6,1.0
+2024-11,Aucune,Aucune,cdd,Pédiatrie/néonat,Moins de 20 ans,127.5,17.0
+2024-11,Aucune,Aucune,cdd,Qualité,20-30 ans,192.0,24.0
+2024-11,Aucune,Aucune,cdd,Qualité,Moins de 20 ans,120.0,15.0
+2024-11,Aucune,Aucune,cdd,Recherche,30-40 ans,240.0,30.0
+2024-11,Aucune,Aucune,cdd,Rééducation,20-30 ans,127.5,17.0
+2024-11,Aucune,Aucune,cdd,Rééducation,50-60 ans,127.5,17.0
+2024-11,Aucune,Aucune,cdd,Rééducation,60 ans et plus,232.5,31.0
+2024-11,Aucune,Aucune,cdd,Rééducation,Moins de 20 ans,105.0,14.0
+2024-11,Aucune,Aucune,cdd,Soins infirmiers,20-30 ans,2818.5,267.0
+2024-11,Aucune,Aucune,cdd,Soins infirmiers,30-40 ans,1386.68,107.0
+2024-11,Aucune,Aucune,cdd,Soins infirmiers,40-50 ans,1203.5,94.0
+2024-11,Aucune,Aucune,cdd,Soins infirmiers,50-60 ans,1599.5,126.0
+2024-11,Aucune,Aucune,cdd,Soins infirmiers,60 ans et plus,525.0,39.0
+2024-11,Aucune,Aucune,cdd,Soins infirmiers,Moins de 20 ans,461.5,25.0
+2024-11,Aucune,Aucune,cdd,Sécurité,20-30 ans,120.0,0.0
+2024-11,Aucune,Aucune,cdd,Sécurité,60 ans et plus,100.0,0.0
+2024-11,Aucune,Aucune,cdd,Techniques/bâtiment,20-30 ans,141.9,18.0
+2024-11,Aucune,Aucune,cdd,Techniques/bâtiment,40-50 ans,255.0,34.0
+2024-11,Aucune,Aucune,cdi,Administratif,20-30 ans,3179.0,300.0
+2024-11,Aucune,Aucune,cdi,Administratif,30-40 ans,648.5,86.0
+2024-11,Aucune,Aucune,cdi,Administratif,40-50 ans,382.5,51.0
+2024-11,Aucune,Aucune,cdi,Administratif,Moins de 20 ans,315.6,40.0
+2024-11,Aucune,Aucune,cdi,Administratif,Non défini,8347.5,846.0
+2024-11,Aucune,Aucune,cdi,Administratif/médical,20-30 ans,382.5,51.0
+2024-11,Aucune,Aucune,cdi,Administratif/médical,30-40 ans,112.5,15.0
+2024-11,Aucune,Aucune,cdi,Administratif/médical,Moins de 20 ans,255.0,17.0
+2024-11,Aucune,Aucune,cdi,Administratif/médical,Non défini,1755.0,227.0
+2024-11,Aucune,Aucune,cdi,Biomédical,20-30 ans,799.5,65.0
+2024-11,Aucune,Aucune,cdi,Biomédical,30-40 ans,19.2,2.0
+2024-11,Aucune,Aucune,cdi,Biomédical,Non défini,1168.0,96.0
+2024-11,Aucune,Aucune,cdi,Bloc opératoire,20-30 ans,2153.1,192.0
+2024-11,Aucune,Aucune,cdi,Bloc opératoire,30-40 ans,393.6,55.0
+2024-11,Aucune,Aucune,cdi,Bloc opératoire,40-50 ans,112.5,15.0
+2024-11,Aucune,Aucune,cdi,Bloc opératoire,Moins de 20 ans,862.5,93.0
+2024-11,Aucune,Aucune,cdi,Bloc opératoire,Non défini,9549.6,876.0
+2024-11,Aucune,Aucune,cdi,Direction,Non défini,568.0,57.0
+2024-11,Aucune,Aucune,cdi,Hygiène/Hôtellerie,20-30 ans,400.5,31.0
+2024-11,Aucune,Aucune,cdi,Hygiène/Hôtellerie,30-40 ans,130.0,13.0
+2024-11,Aucune,Aucune,cdi,Hygiène/Hôtellerie,Moins de 20 ans,130.0,0.0
+2024-11,Aucune,Aucune,cdi,Hygiène/Hôtellerie,Non défini,1490.0,97.0
+2024-11,Aucune,Aucune,cdi,Imagerie,20-30 ans,814.5,83.0
+2024-11,Aucune,Aucune,cdi,Imagerie,30-40 ans,460.5,41.0
+2024-11,Aucune,Aucune,cdi,Imagerie,40-50 ans,165.9,4.0
+2024-11,Aucune,Aucune,cdi,Imagerie,Moins de 20 ans,164.0,7.0
+2024-11,Aucune,Aucune,cdi,Imagerie,Non défini,2483.0,185.0
+2024-11,Aucune,Aucune,cdi,Information médicale,20-30 ans,339.5,54.0
+2024-11,Aucune,Aucune,cdi,Information médicale,30-40 ans,120.0,15.0
+2024-11,Aucune,Aucune,cdi,Information médicale,Non défini,1692.0,226.0
+2024-11,Aucune,Aucune,cdi,Juridique,20-30 ans,96.0,8.0
+2024-11,Aucune,Aucune,cdi,Juridique,Non défini,240.0,30.0
+2024-11,Aucune,Aucune,cdi,Laboratoire,20-30 ans,1351.0,168.0
+2024-11,Aucune,Aucune,cdi,Laboratoire,30-40 ans,360.0,0.0
+2024-11,Aucune,Aucune,cdi,Laboratoire,40-50 ans,223.5,17.0
+2024-11,Aucune,Aucune,cdi,Laboratoire,Moins de 20 ans,114.6,0.0
+2024-11,Aucune,Aucune,cdi,Laboratoire,Non défini,4186.1,306.0
+2024-11,Aucune,Aucune,cdi,Logistique,20-30 ans,916.5,115.0
+2024-11,Aucune,Aucune,cdi,Logistique,Moins de 20 ans,105.0,14.0
+2024-11,Aucune,Aucune,cdi,Logistique,Non défini,2046.0,238.0
+2024-11,Aucune,Aucune,cdi,Maïeutique,20-30 ans,9.6,0.0
+2024-11,Aucune,Aucune,cdi,Maïeutique,Non défini,936.0,78.0
+2024-11,Aucune,Aucune,cdi,Médical,20-30 ans,3930.78,411.0
+2024-11,Aucune,Aucune,cdi,Médical,30-40 ans,1628.4,206.0
+2024-11,Aucune,Aucune,cdi,Médical,40-50 ans,255.0,34.0
+2024-11,Aucune,Aucune,cdi,Médical,Moins de 20 ans,300.0,29.0
+2024-11,Aucune,Aucune,cdi,Médical,Non défini,13707.44,1416.0
+2024-11,Aucune,Aucune,cdi,Pharmacie,20-30 ans,626.0,65.0
+2024-11,Aucune,Aucune,cdi,Pharmacie,Moins de 20 ans,645.18,85.0
+2024-11,Aucune,Aucune,cdi,Pharmacie,Non défini,4219.5,450.0
+2024-11,Aucune,Aucune,cdi,Psycho-social,20-30 ans,127.5,17.0
+2024-11,Aucune,Aucune,cdi,Psycho-social,Non défini,862.5,90.0
+2024-11,Aucune,Aucune,cdi,Pédiatrie/néonat,20-30 ans,223.5,17.0
+2024-11,Aucune,Aucune,cdi,Pédiatrie/néonat,30-40 ans,108.0,9.0
+2024-11,Aucune,Aucune,cdi,Pédiatrie/néonat,Non défini,312.0,9.0
+2024-11,Aucune,Aucune,cdi,Qualité,20-30 ans,120.0,15.0
+2024-11,Aucune,Aucune,cdi,Qualité,Moins de 20 ans,120.0,15.0
+2024-11,Aucune,Aucune,cdi,Qualité,Non défini,736.0,65.0
+2024-11,Aucune,Aucune,cdi,Recherche,20-30 ans,247.5,15.0
+2024-11,Aucune,Aucune,cdi,Recherche,30-40 ans,120.0,0.0
+2024-11,Aucune,Aucune,cdi,Recherche,Moins de 20 ans,192.0,8.0
+2024-11,Aucune,Aucune,cdi,Recherche,Non défini,1176.0,103.0
+2024-11,Aucune,Aucune,cdi,Rééducation,20-30 ans,819.0,91.0
+2024-11,Aucune,Aucune,cdi,Rééducation,Non défini,2280.0,220.0
+2024-11,Aucune,Aucune,cdi,Soins infirmiers,20-30 ans,5116.0,453.0
+2024-11,Aucune,Aucune,cdi,Soins infirmiers,30-40 ans,2253.6,181.0
+2024-11,Aucune,Aucune,cdi,Soins infirmiers,40-50 ans,744.0,48.0
+2024-11,Aucune,Aucune,cdi,Soins infirmiers,Moins de 20 ans,1216.5,97.0
+2024-11,Aucune,Aucune,cdi,Soins infirmiers,Non défini,25456.92,1989.0
+2024-11,Aucune,Aucune,cdi,Sécurité,20-30 ans,475.0,34.0
+2024-11,Aucune,Aucune,cdi,Sécurité,Non défini,666.0,31.0
+2024-11,Aucune,Aucune,cdi,Techniques/bâtiment,20-30 ans,360.6,47.0
+2024-11,Aucune,Aucune,cdi,Techniques/bâtiment,Moins de 20 ans,137.1,17.0
+2024-11,Aucune,Aucune,cdi,Techniques/bâtiment,Non défini,925.98,114.0
+2024-11,Autres,Formation,cdi,Soins infirmiers,Non défini,765.0,102.0
+2024-11,Maladie,Longue maladie,cdi,Médical,30-40 ans,1657.5,221.0
+2024-11,Maladie,Longue maladie,cdi,Médical,Non défini,1657.5,221.0
+2024-11,Maladie,Maladie,cdd,Logistique,30-40 ans,5610.0,748.0
+2024-11,Maladie,Maladie,cdd,Médical,20-30 ans,6480.0,810.0
+2024-11,Maladie,Maladie,cdd,Médical,30-40 ans,6480.0,810.0
+2024-11,Maladie,Maladie,cdd,Soins infirmiers,20-30 ans,5184.0,432.0
+2024-11,Maladie,Maladie,cdd,Soins infirmiers,60 ans et plus,12240.0,1632.0
+2024-11,Maladie,Maladie,cdd,Techniques/bâtiment,40-50 ans,2641.92,344.0
+2024-11,Maladie,Maladie,cdi,Administratif,Non défini,8280.0,1056.0
+2024-11,Maladie,Maladie,cdi,Administratif/médical,20-30 ans,40320.0,5040.0
+2024-11,Maladie,Maladie,cdi,Administratif/médical,Non défini,14280.0,1904.0
+2024-11,Maladie,Maladie,cdi,Bloc opératoire,20-30 ans,37822.5,4395.0
+2024-11,Maladie,Maladie,cdi,Bloc opératoire,30-40 ans,11592.0,966.0
+2024-11,Maladie,Maladie,cdi,Bloc opératoire,Non défini,117158.5,13739.0
+2024-11,Maladie,Maladie,cdi,Information médicale,Non défini,8032.5,1071.0
+2024-11,Maladie,Maladie,cdi,Laboratoire,30-40 ans,87210.0,11628.0
+2024-11,Maladie,Maladie,cdi,Logistique,Moins de 20 ans,5610.0,748.0
+2024-11,Maladie,Maladie,cdi,Logistique,Non défini,2352.0,0.0
+2024-11,Maladie,Maladie,cdi,Médical,20-30 ans,9540.0,1218.0
+2024-11,Maladie,Maladie,cdi,Médical,30-40 ans,11452.5,1473.0
+2024-11,Maladie,Maladie,cdi,Médical,Non défini,25125.0,3296.0
+2024-11,Maladie,Maladie,cdi,Pharmacie,Non défini,5062.5,781.0
+2024-11,Maladie,Maladie,cdi,Psycho-social,Moins de 20 ans,2641.92,344.0
+2024-11,Maladie,Maladie,cdi,Psycho-social,Non défini,87210.0,11628.0
+2024-11,Maladie,Maladie,cdi,Pédiatrie/néonat,Non défini,3240.0,270.0
+2024-11,Maladie,Maladie,cdi,Rééducation,Non défini,8400.0,1120.0
+2024-11,Maladie,Maladie,cdi,Soins infirmiers,20-30 ans,24600.0,3172.0
+2024-11,Maladie,Maladie,cdi,Soins infirmiers,Non défini,111177.0,12064.0
+2024-11,Maladie,Maladie,cdi,Techniques/bâtiment,Non défini,2304.0,288.0
+2024-11,Événements familiaux,Décès,cdd,Soins infirmiers,50-60 ans,384.0,0.0
+2024-11,Événements familiaux,Décès,cdi,Administratif/médical,Non défini,3315.0,442.0
+2024-11,Événements familiaux,Décès,cdi,Bloc opératoire,Non défini,720.0,90.0
+2024-11,Événements familiaux,Décès,cdi,Médical,30-40 ans,3315.0,442.0
+2024-11,Événements familiaux,Décès,cdi,Médical,Non défini,3315.0,442.0
+2024-11,Événements familiaux,Déménagement,cdi,Administratif/médical,Non défini,3315.0,442.0
+2024-11,Événements familiaux,Déménagement,cdi,Médical,Non défini,1050.0,140.0
+2024-11,Événements familiaux,Enfant malade,cdd,Soins infirmiers,20-30 ans,1728.0,144.0
+2024-11,Événements familiaux,Enfant malade,cdd,Soins infirmiers,60 ans et plus,6120.0,816.0
+2024-11,Événements familiaux,Enfant malade,cdi,Bloc opératoire,30-40 ans,3864.0,322.0
+2024-11,Événements familiaux,Enfant malade,cdi,Bloc opératoire,Non défini,3864.0,322.0
+2024-11,Événements familiaux,Enfant malade,cdi,Médical,30-40 ans,3315.0,442.0
+2024-11,Événements familiaux,Enfant malade,cdi,Médical,Non défini,3315.0,442.0
+2024-11,Événements familiaux,Enfant malade,cdi,Pharmacie,Non défini,1560.0,468.0
+2024-11,Événements familiaux,Enfant malade,cdi,Rééducation,Non défini,3360.0,448.0
+2024-11,Événements familiaux,Enfant malade,cdi,Soins infirmiers,Non défini,5712.0,578.0
+2024-11,Événements familiaux,Mariage,cdi,Pharmacie,Non défini,480.0,60.0
+2024-11,Événements familiaux,Mariage,cdi,Soins infirmiers,20-30 ans,22440.0,2992.0
+2024-11,Événements familiaux,Mariage,cdi,Soins infirmiers,Non défini,11220.0,1496.0
+2024-12,Absences non payées,Divers,cdi,Administratif/médical,Non défini,4590.0,612.0
+2024-12,Accidentologie,Accident de travail,cdd,Médical,20-30 ans,2448.0,306.0
+2024-12,Accidentologie,Accident de travail,cdd,Médical,30-40 ans,2448.0,306.0
+2024-12,Accidentologie,Accident de travail,cdd,Techniques/bâtiment,40-50 ans,660.48,86.0
+2024-12,Accidentologie,Accident de travail,cdi,Administratif/médical,20-30 ans,11424.0,1428.0
+2024-12,Accidentologie,Accident de travail,cdi,Bloc opératoire,30-40 ans,2760.0,230.0
+2024-12,Accidentologie,Accident de travail,cdi,Bloc opératoire,Non défini,14184.0,1658.0
+2024-12,Accidentologie,Accident de travail,cdi,Information médicale,Non défini,1215.0,162.0
+2024-12,Accidentologie,Accident de travail,cdi,Médical,20-30 ans,4068.0,522.0
+2024-12,Accidentologie,Accident de travail,cdi,Médical,30-40 ans,4203.0,540.0
+2024-12,Accidentologie,Accident de travail,cdi,Médical,Non défini,6348.0,826.0
+2024-12,Accidentologie,Accident de travail,cdi,Psycho-social,Moins de 20 ans,660.48,86.0
+2024-12,Accidentologie,Accident de travail,cdi,Rééducation,Non défini,1680.0,224.0
+2024-12,Accidentologie,Accident de travail,cdi,Soins infirmiers,20-30 ans,960.0,80.0
+2024-12,Accidentologie,Accident de travail,cdi,Soins infirmiers,Non défini,480.0,40.0
+2024-12,Accidentologie,Accident de travail,cdi,Techniques/bâtiment,Non défini,896.0,112.0
+2024-12,Accidentologie,Maladie professionnelle,cdd,Soins infirmiers,20-30 ans,768.0,64.0
+2024-12,Aucune,Aucune,apprenti,Administratif,20-30 ans,67.5,0.0
+2024-12,Aucune,Aucune,apprenti,Bloc opératoire,20-30 ans,382.0,32.0
+2024-12,Aucune,Aucune,apprenti,Hygiène/Hôtellerie,20-30 ans,130.0,13.0
+2024-12,Aucune,Aucune,apprenti,Laboratoire,20-30 ans,64.0,0.0
+2024-12,Aucune,Aucune,apprenti,Logistique,20-30 ans,135.0,18.0
+2024-12,Aucune,Aucune,apprenti,Médical,20-30 ans,149.2,15.0
+2024-12,Aucune,Aucune,apprenti,Soins infirmiers,20-30 ans,472.0,35.0
+2024-12,Aucune,Aucune,apprenti,Sécurité,20-30 ans,100.0,0.0
+2024-12,Aucune,Aucune,cdd,Administratif,20-30 ans,698.0,76.0
+2024-12,Aucune,Aucune,cdd,Administratif,30-40 ans,997.0,99.0
+2024-12,Aucune,Aucune,cdd,Administratif,40-50 ans,952.5,104.0
+2024-12,Aucune,Aucune,cdd,Administratif,50-60 ans,240.0,32.0
+2024-12,Aucune,Aucune,cdd,Administratif,60 ans et plus,255.0,38.0
+2024-12,Aucune,Aucune,cdd,Administratif,Moins de 20 ans,135.0,18.0
+2024-12,Aucune,Aucune,cdd,Administratif/médical,20-30 ans,270.0,36.0
+2024-12,Aucune,Aucune,cdd,Administratif/médical,30-40 ans,135.0,18.0
+2024-12,Aucune,Aucune,cdd,Administratif/médical,40-50 ans,240.0,32.0
+2024-12,Aucune,Aucune,cdd,Administratif/médical,60 ans et plus,135.0,18.0
+2024-12,Aucune,Aucune,cdd,Biomédical,20-30 ans,272.0,17.0
+2024-12,Aucune,Aucune,cdd,Bloc opératoire,20-30 ans,1059.0,104.0
+2024-12,Aucune,Aucune,cdd,Bloc opératoire,30-40 ans,120.0,20.0
+2024-12,Aucune,Aucune,cdd,Bloc opératoire,40-50 ans,917.0,85.0
+2024-12,Aucune,Aucune,cdd,Bloc opératoire,50-60 ans,682.0,78.0
+2024-12,Aucune,Aucune,cdd,Bloc opératoire,60 ans et plus,271.0,0.0
+2024-12,Aucune,Aucune,cdd,Direction,40-50 ans,136.0,17.0
+2024-12,Aucune,Aucune,cdd,Hygiène/Hôtellerie,40-50 ans,60.0,0.0
+2024-12,Aucune,Aucune,cdd,Hygiène/Hôtellerie,50-60 ans,130.0,0.0
+2024-12,Aucune,Aucune,cdd,Imagerie,20-30 ans,414.68,35.0
+2024-12,Aucune,Aucune,cdd,Imagerie,30-40 ans,208.0,8.0
+2024-12,Aucune,Aucune,cdd,Imagerie,40-50 ans,100.8,8.0
+2024-12,Aucune,Aucune,cdd,Imagerie,50-60 ans,135.0,18.0
+2024-12,Aucune,Aucune,cdd,Imagerie,60 ans et plus,105.6,1.0
+2024-12,Aucune,Aucune,cdd,Imagerie,Moins de 20 ans,64.0,8.0
+2024-12,Aucune,Aucune,cdd,Information médicale,20-30 ans,135.0,18.0
+2024-12,Aucune,Aucune,cdd,Information médicale,40-50 ans,351.0,41.0
+2024-12,Aucune,Aucune,cdd,Information médicale,60 ans et plus,135.0,18.0
+2024-12,Aucune,Aucune,cdd,Juridique,30-40 ans,136.0,17.0
+2024-12,Aucune,Aucune,cdd,Laboratoire,20-30 ans,331.0,42.0
+2024-12,Aucune,Aucune,cdd,Laboratoire,30-40 ans,369.0,47.0
+2024-12,Aucune,Aucune,cdd,Laboratoire,40-50 ans,336.0,32.0
+2024-12,Aucune,Aucune,cdd,Laboratoire,50-60 ans,195.0,25.0
+2024-12,Aucune,Aucune,cdd,Logistique,20-30 ans,260.0,0.0
+2024-12,Aucune,Aucune,cdd,Logistique,30-40 ans,195.0,18.0
+2024-12,Aucune,Aucune,cdd,Logistique,Moins de 20 ans,135.0,18.0
+2024-12,Aucune,Aucune,cdd,Médical,20-30 ans,601.0,49.0
+2024-12,Aucune,Aucune,cdd,Médical,30-40 ans,673.8,71.0
+2024-12,Aucune,Aucune,cdd,Médical,40-50 ans,949.6,86.0
+2024-12,Aucune,Aucune,cdd,Médical,50-60 ans,1180.0,126.0
+2024-12,Aucune,Aucune,cdd,Médical,60 ans et plus,270.0,36.0
+2024-12,Aucune,Aucune,cdd,Pharmacie,20-30 ans,375.0,32.0
+2024-12,Aucune,Aucune,cdd,Pharmacie,30-40 ans,200.0,0.0
+2024-12,Aucune,Aucune,cdd,Pharmacie,40-50 ans,105.0,14.0
+2024-12,Aucune,Aucune,cdd,Pharmacie,Moins de 20 ans,9.6,0.0
+2024-12,Aucune,Aucune,cdd,Psycho-social,40-50 ans,202.5,18.0
+2024-12,Aucune,Aucune,cdd,Pédiatrie/néonat,20-30 ans,9.6,1.0
+2024-12,Aucune,Aucune,cdd,Pédiatrie/néonat,Moins de 20 ans,135.0,18.0
+2024-12,Aucune,Aucune,cdd,Qualité,20-30 ans,216.0,27.0
+2024-12,Aucune,Aucune,cdd,Qualité,Moins de 20 ans,136.0,17.0
+2024-12,Aucune,Aucune,cdd,Recherche,30-40 ans,272.0,34.0
+2024-12,Aucune,Aucune,cdd,Rééducation,20-30 ans,135.0,18.0
+2024-12,Aucune,Aucune,cdd,Rééducation,50-60 ans,135.0,18.0
+2024-12,Aucune,Aucune,cdd,Rééducation,60 ans et plus,240.0,32.0
+2024-12,Aucune,Aucune,cdd,Rééducation,Moins de 20 ans,105.0,14.0
+2024-12,Aucune,Aucune,cdd,Soins infirmiers,20-30 ans,2823.0,281.0
+2024-12,Aucune,Aucune,cdd,Soins infirmiers,30-40 ans,1429.18,113.0
+2024-12,Aucune,Aucune,cdd,Soins infirmiers,40-50 ans,1135.0,90.0
+2024-12,Aucune,Aucune,cdd,Soins infirmiers,50-60 ans,1535.0,121.0
+2024-12,Aucune,Aucune,cdd,Soins infirmiers,60 ans et plus,505.0,38.0
+2024-12,Aucune,Aucune,cdd,Soins infirmiers,Moins de 20 ans,457.0,26.0
+2024-12,Aucune,Aucune,cdd,Sécurité,20-30 ans,136.0,0.0
+2024-12,Aucune,Aucune,cdd,Sécurité,60 ans et plus,100.0,0.0
+2024-12,Aucune,Aucune,cdd,Techniques/bâtiment,20-30 ans,149.4,19.0
+2024-12,Aucune,Aucune,cdd,Techniques/bâtiment,40-50 ans,270.0,36.0
+2024-12,Aucune,Aucune,cdi,Administratif,20-30 ans,3377.0,322.0
+2024-12,Aucune,Aucune,cdi,Administratif,30-40 ans,679.0,90.0
+2024-12,Aucune,Aucune,cdi,Administratif,40-50 ans,405.0,54.0
+2024-12,Aucune,Aucune,cdi,Administratif,Moins de 20 ans,331.6,42.0
+2024-12,Aucune,Aucune,cdi,Administratif,Non défini,8928.5,918.0
+2024-12,Aucune,Aucune,cdi,Administratif/médical,20-30 ans,405.0,54.0
+2024-12,Aucune,Aucune,cdi,Administratif/médical,30-40 ans,120.0,20.0
+2024-12,Aucune,Aucune,cdi,Administratif/médical,Moins de 20 ans,270.0,18.0
+2024-12,Aucune,Aucune,cdi,Administratif/médical,Non défini,1852.5,252.0
+2024-12,Aucune,Aucune,cdi,Biomédical,20-30 ans,847.0,68.0
+2024-12,Aucune,Aucune,cdi,Biomédical,30-40 ans,19.2,2.0
+2024-12,Aucune,Aucune,cdi,Biomédical,Non défini,1320.0,108.0
+2024-12,Aucune,Aucune,cdi,Bloc opératoire,20-30 ans,2193.1,201.0
+2024-12,Aucune,Aucune,cdi,Bloc opératoire,30-40 ans,469.1,64.0
+2024-12,Aucune,Aucune,cdi,Bloc opératoire,40-50 ans,120.0,20.0
+2024-12,Aucune,Aucune,cdi,Bloc opératoire,Moins de 20 ans,896.5,99.0
+2024-12,Aucune,Aucune,cdi,Bloc opératoire,Non défini,9931.1,932.0
+2024-12,Aucune,Aucune,cdi,Direction,Non défini,640.0,65.0
+2024-12,Aucune,Aucune,cdi,Hygiène/Hôtellerie,20-30 ans,456.0,36.0
+2024-12,Aucune,Aucune,cdi,Hygiène/Hôtellerie,30-40 ans,130.0,13.0
+2024-12,Aucune,Aucune,cdi,Hygiène/Hôtellerie,Moins de 20 ans,130.0,0.0
+2024-12,Aucune,Aucune,cdi,Hygiène/Hôtellerie,Non défini,1490.0,97.0
+2024-12,Aucune,Aucune,cdi,Imagerie,20-30 ans,829.0,87.0
+2024-12,Aucune,Aucune,cdi,Imagerie,30-40 ans,472.0,43.0
+2024-12,Aucune,Aucune,cdi,Imagerie,40-50 ans,173.4,4.0
+2024-12,Aucune,Aucune,cdi,Imagerie,Moins de 20 ans,160.0,8.0
+2024-12,Aucune,Aucune,cdi,Imagerie,Non défini,2550.0,195.0
+2024-12,Aucune,Aucune,cdi,Information médicale,20-30 ans,378.5,60.0
+2024-12,Aucune,Aucune,cdi,Information médicale,30-40 ans,136.0,17.0
+2024-12,Aucune,Aucune,cdi,Information médicale,Non défini,1847.0,246.0
+2024-12,Aucune,Aucune,cdi,Juridique,20-30 ans,96.0,8.0
+2024-12,Aucune,Aucune,cdi,Juridique,Non défini,272.0,34.0
+2024-12,Aucune,Aucune,cdi,Laboratoire,20-30 ans,1425.5,180.0
+2024-12,Aucune,Aucune,cdi,Laboratoire,30-40 ans,375.0,0.0
+2024-12,Aucune,Aucune,cdi,Laboratoire,40-50 ans,231.0,18.0
+2024-12,Aucune,Aucune,cdi,Laboratoire,Moins de 20 ans,114.6,0.0
+2024-12,Aucune,Aucune,cdi,Laboratoire,Non défini,4326.1,324.0
+2024-12,Aucune,Aucune,cdi,Logistique,20-30 ans,959.0,121.0
+2024-12,Aucune,Aucune,cdi,Logistique,Moins de 20 ans,105.0,14.0
+2024-12,Aucune,Aucune,cdi,Logistique,Non défini,2216.0,265.0
+2024-12,Aucune,Aucune,cdi,Maïeutique,20-30 ans,9.6,0.0
+2024-12,Aucune,Aucune,cdi,Maïeutique,Non défini,864.0,72.0
+2024-12,Aucune,Aucune,cdi,Médical,20-30 ans,4068.08,432.0
+2024-12,Aucune,Aucune,cdi,Médical,30-40 ans,1725.9,218.0
+2024-12,Aucune,Aucune,cdi,Médical,40-50 ans,270.0,36.0
+2024-12,Aucune,Aucune,cdi,Médical,Moins de 20 ans,316.0,31.0
+2024-12,Aucune,Aucune,cdi,Médical,Non défini,14365.44,1487.0
+2024-12,Aucune,Aucune,cdi,Pharmacie,20-30 ans,664.0,69.0
+2024-12,Aucune,Aucune,cdi,Pharmacie,Moins de 20 ans,682.68,90.0
+2024-12,Aucune,Aucune,cdi,Pharmacie,Non défini,4579.0,486.0
+2024-12,Aucune,Aucune,cdi,Psycho-social,20-30 ans,135.0,18.0
+2024-12,Aucune,Aucune,cdi,Psycho-social,Non défini,892.5,92.0
+2024-12,Aucune,Aucune,cdi,Pédiatrie/néonat,20-30 ans,231.0,18.0
+2024-12,Aucune,Aucune,cdi,Pédiatrie/néonat,30-40 ans,96.0,8.0
+2024-12,Aucune,Aucune,cdi,Pédiatrie/néonat,Non défini,288.0,8.0
+2024-12,Aucune,Aucune,cdi,Qualité,20-30 ans,136.0,17.0
+2024-12,Aucune,Aucune,cdi,Qualité,Moins de 20 ans,136.0,17.0
+2024-12,Aucune,Aucune,cdi,Qualité,Non défini,832.0,73.0
+2024-12,Aucune,Aucune,cdi,Recherche,20-30 ans,271.0,17.0
+2024-12,Aucune,Aucune,cdi,Recherche,30-40 ans,136.0,0.0
+2024-12,Aucune,Aucune,cdi,Recherche,Moins de 20 ans,192.0,8.0
+2024-12,Aucune,Aucune,cdi,Recherche,Non défini,1303.0,114.0
+2024-12,Aucune,Aucune,cdi,Rééducation,20-30 ans,853.0,94.0
+2024-12,Aucune,Aucune,cdi,Rééducation,Non défini,2362.5,228.0
+2024-12,Aucune,Aucune,cdi,Soins infirmiers,20-30 ans,5097.5,463.0
+2024-12,Aucune,Aucune,cdi,Soins infirmiers,30-40 ans,2239.6,186.0
+2024-12,Aucune,Aucune,cdi,Soins infirmiers,40-50 ans,728.0,46.0
+2024-12,Aucune,Aucune,cdi,Soins infirmiers,Moins de 20 ans,1243.0,101.0
+2024-12,Aucune,Aucune,cdi,Soins infirmiers,Non défini,25540.92,2042.0
+2024-12,Aucune,Aucune,cdi,Sécurité,20-30 ans,506.0,36.0
+2024-12,Aucune,Aucune,cdi,Sécurité,Non défini,658.0,29.0
+2024-12,Aucune,Aucune,cdi,Techniques/bâtiment,20-30 ans,391.6,51.0
+2024-12,Aucune,Aucune,cdi,Techniques/bâtiment,Moins de 20 ans,144.6,18.0
+2024-12,Aucune,Aucune,cdi,Techniques/bâtiment,Non défini,994.98,123.0
+2024-12,Autres,Formation,cdi,Soins infirmiers,Non défini,810.0,108.0
+2024-12,Maladie,Longue maladie,cdi,Médical,30-40 ans,1755.0,234.0
+2024-12,Maladie,Longue maladie,cdi,Médical,Non défini,1755.0,234.0
+2024-12,Maladie,Maladie,cdd,Logistique,30-40 ans,5940.0,792.0
+2024-12,Maladie,Maladie,cdd,Médical,20-30 ans,7344.0,918.0
+2024-12,Maladie,Maladie,cdd,Médical,30-40 ans,7344.0,918.0
+2024-12,Maladie,Maladie,cdd,Soins infirmiers,20-30 ans,4608.0,384.0
+2024-12,Maladie,Maladie,cdd,Soins infirmiers,60 ans et plus,12960.0,1728.0
+2024-12,Maladie,Maladie,cdd,Techniques/bâtiment,40-50 ans,2641.92,344.0
+2024-12,Maladie,Maladie,cdi,Administratif,Non défini,8920.0,1136.0
+2024-12,Maladie,Maladie,cdi,Administratif/médical,20-30 ans,45696.0,5712.0
+2024-12,Maladie,Maladie,cdi,Administratif/médical,Non défini,15120.0,2016.0
+2024-12,Maladie,Maladie,cdi,Bloc opératoire,20-30 ans,37845.0,4470.0
+2024-12,Maladie,Maladie,cdi,Bloc opératoire,30-40 ans,16560.0,1380.0
+2024-12,Maladie,Maladie,cdi,Bloc opératoire,Non défini,127457.0,15010.0
+2024-12,Maladie,Maladie,cdi,Information médicale,Non défini,8505.0,1134.0
+2024-12,Maladie,Maladie,cdi,Laboratoire,30-40 ans,92340.0,12312.0
+2024-12,Maladie,Maladie,cdi,Logistique,Moins de 20 ans,5940.0,792.0
+2024-12,Maladie,Maladie,cdi,Logistique,Non défini,2688.0,0.0
+2024-12,Maladie,Maladie,cdi,Médical,20-30 ans,10584.0,1350.0
+2024-12,Maladie,Maladie,cdi,Médical,30-40 ans,12609.0,1620.0
+2024-12,Maladie,Maladie,cdi,Médical,Non défini,27024.0,3542.0
+2024-12,Maladie,Maladie,cdi,Pharmacie,Non défini,5626.5,866.0
+2024-12,Maladie,Maladie,cdi,Psycho-social,Moins de 20 ans,2641.92,344.0
+2024-12,Maladie,Maladie,cdi,Psycho-social,Non défini,92340.0,12312.0
+2024-12,Maladie,Maladie,cdi,Pédiatrie/néonat,Non défini,2880.0,240.0
+2024-12,Maladie,Maladie,cdi,Rééducation,Non défini,8400.0,1120.0
+2024-12,Maladie,Maladie,cdi,Soins infirmiers,20-30 ans,25680.0,3328.0
+2024-12,Maladie,Maladie,cdi,Soins infirmiers,Non défini,112506.0,12359.0
+2024-12,Maladie,Maladie,cdi,Techniques/bâtiment,Non défini,2688.0,336.0
+2024-12,Événements familiaux,Décès,cdd,Soins infirmiers,50-60 ans,384.0,0.0
+2024-12,Événements familiaux,Décès,cdi,Administratif/médical,Non défini,3510.0,468.0
+2024-12,Événements familiaux,Décès,cdi,Bloc opératoire,Non défini,816.0,102.0
+2024-12,Événements familiaux,Décès,cdi,Médical,30-40 ans,3510.0,468.0
+2024-12,Événements familiaux,Décès,cdi,Médical,Non défini,3510.0,468.0
+2024-12,Événements familiaux,Déménagement,cdi,Administratif/médical,Non défini,3510.0,468.0
+2024-12,Événements familiaux,Déménagement,cdi,Médical,Non défini,1050.0,140.0
+2024-12,Événements familiaux,Enfant malade,cdd,Soins infirmiers,20-30 ans,1536.0,128.0
+2024-12,Événements familiaux,Enfant malade,cdd,Soins infirmiers,60 ans et plus,6480.0,864.0
+2024-12,Événements familiaux,Enfant malade,cdi,Bloc opératoire,30-40 ans,5520.0,460.0
+2024-12,Événements familiaux,Enfant malade,cdi,Bloc opératoire,Non défini,5520.0,460.0
+2024-12,Événements familiaux,Enfant malade,cdi,Médical,30-40 ans,3510.0,468.0
+2024-12,Événements familiaux,Enfant malade,cdi,Médical,Non défini,3510.0,468.0
+2024-12,Événements familiaux,Enfant malade,cdi,Pharmacie,Non défini,1755.0,520.0
+2024-12,Événements familiaux,Enfant malade,cdi,Rééducation,Non défini,3360.0,448.0
+2024-12,Événements familiaux,Enfant malade,cdi,Soins infirmiers,Non défini,5424.0,560.0
+2024-12,Événements familiaux,Mariage,cdi,Pharmacie,Non défini,544.0,68.0
+2024-12,Événements familiaux,Mariage,cdi,Soins infirmiers,20-30 ans,23760.0,3168.0
+2024-12,Événements familiaux,Mariage,cdi,Soins infirmiers,Non défini,11880.0,1584.0
+2025-01,Absences non payées,Divers,cdi,Administratif/médical,Non défini,4590.0,612.0
+2025-01,Accidentologie,Accident de travail,cdd,Médical,20-30 ans,2592.0,324.0
+2025-01,Accidentologie,Accident de travail,cdd,Médical,30-40 ans,2592.0,324.0
+2025-01,Accidentologie,Accident de travail,cdd,Techniques/bâtiment,40-50 ans,660.48,86.0
+2025-01,Accidentologie,Accident de travail,cdi,Administratif/médical,20-30 ans,12096.0,1512.0
+2025-01,Accidentologie,Accident de travail,cdi,Bloc opératoire,30-40 ans,2208.0,184.0
+2025-01,Accidentologie,Accident de travail,cdi,Bloc opératoire,Non défini,14304.0,1696.0
+2025-01,Accidentologie,Accident de travail,cdi,Information médicale,Non défini,1215.0,162.0
+2025-01,Accidentologie,Accident de travail,cdi,Médical,20-30 ans,4212.0,540.0
+2025-01,Accidentologie,Accident de travail,cdi,Médical,30-40 ans,4347.0,558.0
+2025-01,Accidentologie,Accident de travail,cdi,Médical,Non défini,6492.0,844.0
+2025-01,Accidentologie,Accident de travail,cdi,Psycho-social,Moins de 20 ans,660.48,86.0
+2025-01,Accidentologie,Accident de travail,cdi,Rééducation,Non défini,1680.0,224.0
+2025-01,Accidentologie,Accident de travail,cdi,Soins infirmiers,20-30 ans,1200.0,100.0
+2025-01,Accidentologie,Accident de travail,cdi,Soins infirmiers,Non défini,600.0,50.0
+2025-01,Accidentologie,Accident de travail,cdi,Techniques/bâtiment,Non défini,896.0,112.0
+2025-01,Accidentologie,Maladie professionnelle,cdd,Soins infirmiers,20-30 ans,960.0,80.0
+2025-01,Aucune,Aucune,apprenti,Administratif,20-30 ans,67.5,0.0
+2025-01,Aucune,Aucune,apprenti,Bloc opératoire,20-30 ans,382.0,32.0
+2025-01,Aucune,Aucune,apprenti,Hygiène/Hôtellerie,20-30 ans,130.0,13.0
+2025-01,Aucune,Aucune,apprenti,Laboratoire,20-30 ans,72.0,0.0
+2025-01,Aucune,Aucune,apprenti,Logistique,20-30 ans,135.0,18.0
+2025-01,Aucune,Aucune,apprenti,Médical,20-30 ans,149.2,15.0
+2025-01,Aucune,Aucune,apprenti,Soins infirmiers,20-30 ans,492.0,36.0
+2025-01,Aucune,Aucune,apprenti,Sécurité,20-30 ans,100.0,0.0
+2025-01,Aucune,Aucune,cdd,Administratif,20-30 ans,738.0,81.0
+2025-01,Aucune,Aucune,cdd,Administratif,30-40 ans,1029.0,103.0
+2025-01,Aucune,Aucune,cdd,Administratif,40-50 ans,952.5,104.0
+2025-01,Aucune,Aucune,cdd,Administratif,50-60 ans,240.0,32.0
+2025-01,Aucune,Aucune,cdd,Administratif,60 ans et plus,255.0,39.0
+2025-01,Aucune,Aucune,cdd,Administratif,Moins de 20 ans,135.0,18.0
+2025-01,Aucune,Aucune,cdd,Administratif/médical,20-30 ans,270.0,36.0
+2025-01,Aucune,Aucune,cdd,Administratif/médical,30-40 ans,135.0,18.0
+2025-01,Aucune,Aucune,cdd,Administratif/médical,40-50 ans,240.0,32.0
+2025-01,Aucune,Aucune,cdd,Administratif/médical,60 ans et plus,135.0,18.0
+2025-01,Aucune,Aucune,cdd,Biomédical,20-30 ans,288.0,18.0
+2025-01,Aucune,Aucune,cdd,Bloc opératoire,20-30 ans,1091.0,105.0
+2025-01,Aucune,Aucune,cdd,Bloc opératoire,30-40 ans,120.0,21.0
+2025-01,Aucune,Aucune,cdd,Bloc opératoire,40-50 ans,977.0,89.0
+2025-01,Aucune,Aucune,cdd,Bloc opératoire,50-60 ans,690.0,81.0
+2025-01,Aucune,Aucune,cdd,Bloc opératoire,60 ans et plus,279.0,0.0
+2025-01,Aucune,Aucune,cdd,Direction,40-50 ans,144.0,18.0
+2025-01,Aucune,Aucune,cdd,Hygiène/Hôtellerie,40-50 ans,60.0,0.0
+2025-01,Aucune,Aucune,cdd,Hygiène/Hôtellerie,50-60 ans,130.0,0.0
+2025-01,Aucune,Aucune,cdd,Imagerie,20-30 ans,430.68,36.0
+2025-01,Aucune,Aucune,cdd,Imagerie,30-40 ans,232.0,10.0
+2025-01,Aucune,Aucune,cdd,Imagerie,40-50 ans,124.8,10.0
+2025-01,Aucune,Aucune,cdd,Imagerie,50-60 ans,135.0,18.0
+2025-01,Aucune,Aucune,cdd,Imagerie,60 ans et plus,129.6,1.0
+2025-01,Aucune,Aucune,cdd,Imagerie,Moins de 20 ans,72.0,9.0
+2025-01,Aucune,Aucune,cdd,Information médicale,20-30 ans,135.0,18.0
+2025-01,Aucune,Aucune,cdd,Information médicale,40-50 ans,383.0,44.0
+2025-01,Aucune,Aucune,cdd,Information médicale,60 ans et plus,135.0,18.0
+2025-01,Aucune,Aucune,cdd,Juridique,30-40 ans,144.0,18.0
+2025-01,Aucune,Aucune,cdd,Laboratoire,20-30 ans,339.0,45.0
+2025-01,Aucune,Aucune,cdd,Laboratoire,30-40 ans,393.0,50.0
+2025-01,Aucune,Aucune,cdd,Laboratoire,40-50 ans,348.0,32.0
+2025-01,Aucune,Aucune,cdd,Laboratoire,50-60 ans,195.0,27.0
+2025-01,Aucune,Aucune,cdd,Logistique,20-30 ans,260.0,0.0
+2025-01,Aucune,Aucune,cdd,Logistique,30-40 ans,195.0,18.0
+2025-01,Aucune,Aucune,cdd,Logistique,Moins de 20 ans,135.0,18.0
+2025-01,Aucune,Aucune,cdd,Médical,20-30 ans,625.0,49.0
+2025-01,Aucune,Aucune,cdd,Médical,30-40 ans,673.8,71.0
+2025-01,Aucune,Aucune,cdd,Médical,40-50 ans,949.6,86.0
+2025-01,Aucune,Aucune,cdd,Médical,50-60 ans,1180.0,126.0
+2025-01,Aucune,Aucune,cdd,Médical,60 ans et plus,270.0,36.0
+2025-01,Aucune,Aucune,cdd,Pharmacie,20-30 ans,375.0,32.0
+2025-01,Aucune,Aucune,cdd,Pharmacie,30-40 ans,200.0,0.0
+2025-01,Aucune,Aucune,cdd,Pharmacie,40-50 ans,105.0,14.0
+2025-01,Aucune,Aucune,cdd,Pharmacie,Moins de 20 ans,9.6,0.0
+2025-01,Aucune,Aucune,cdd,Psycho-social,40-50 ans,202.5,18.0
+2025-01,Aucune,Aucune,cdd,Pédiatrie/néonat,20-30 ans,9.6,1.0
+2025-01,Aucune,Aucune,cdd,Pédiatrie/néonat,Moins de 20 ans,135.0,18.0
+2025-01,Aucune,Aucune,cdd,Qualité,20-30 ans,232.0,29.0
+2025-01,Aucune,Aucune,cdd,Qualité,Moins de 20 ans,144.0,18.0
+2025-01,Aucune,Aucune,cdd,Recherche,30-40 ans,288.0,36.0
+2025-01,Aucune,Aucune,cdd,Rééducation,20-30 ans,135.0,18.0
+2025-01,Aucune,Aucune,cdd,Rééducation,50-60 ans,135.0,18.0
+2025-01,Aucune,Aucune,cdd,Rééducation,60 ans et plus,240.0,32.0
+2025-01,Aucune,Aucune,cdd,Rééducation,Moins de 20 ans,105.0,14.0
+2025-01,Aucune,Aucune,cdd,Soins infirmiers,20-30 ans,3103.0,306.0
+2025-01,Aucune,Aucune,cdd,Soins infirmiers,30-40 ans,1533.18,122.0
+2025-01,Aucune,Aucune,cdd,Soins infirmiers,40-50 ans,1335.0,105.0
+2025-01,Aucune,Aucune,cdd,Soins infirmiers,50-60 ans,1767.0,139.0
+2025-01,Aucune,Aucune,cdd,Soins infirmiers,60 ans et plus,577.0,44.0
+2025-01,Aucune,Aucune,cdd,Soins infirmiers,Moins de 20 ans,493.0,27.0
+2025-01,Aucune,Aucune,cdd,Sécurité,20-30 ans,144.0,0.0
+2025-01,Aucune,Aucune,cdd,Sécurité,60 ans et plus,100.0,0.0
+2025-01,Aucune,Aucune,cdd,Techniques/bâtiment,20-30 ans,149.4,19.0
+2025-01,Aucune,Aucune,cdd,Techniques/bâtiment,40-50 ans,270.0,36.0
+2025-01,Aucune,Aucune,cdi,Administratif,20-30 ans,3465.0,331.0
+2025-01,Aucune,Aucune,cdi,Administratif,30-40 ans,687.0,91.0
+2025-01,Aucune,Aucune,cdi,Administratif,40-50 ans,405.0,54.0
+2025-01,Aucune,Aucune,cdi,Administratif,Moins de 20 ans,331.6,42.0
+2025-01,Aucune,Aucune,cdi,Administratif,Non défini,9072.5,936.0
+2025-01,Aucune,Aucune,cdi,Administratif/médical,20-30 ans,405.0,54.0
+2025-01,Aucune,Aucune,cdi,Administratif/médical,30-40 ans,120.0,21.0
+2025-01,Aucune,Aucune,cdi,Administratif/médical,Moins de 20 ans,270.0,18.0
+2025-01,Aucune,Aucune,cdi,Administratif/médical,Non défini,1852.5,256.0
+2025-01,Aucune,Aucune,cdi,Biomédical,20-30 ans,919.0,74.0
+2025-01,Aucune,Aucune,cdi,Biomédical,30-40 ans,19.2,2.0
+2025-01,Aucune,Aucune,cdi,Biomédical,Non défini,1384.0,115.0
+2025-01,Aucune,Aucune,cdi,Bloc opératoire,20-30 ans,2353.1,211.0
+2025-01,Aucune,Aucune,cdi,Bloc opératoire,30-40 ans,461.1,65.0
+2025-01,Aucune,Aucune,cdi,Bloc opératoire,40-50 ans,120.0,21.0
+2025-01,Aucune,Aucune,cdi,Bloc opératoire,Moins de 20 ans,952.5,103.0
+2025-01,Aucune,Aucune,cdi,Bloc opératoire,Non défini,10567.1,985.0
+2025-01,Aucune,Aucune,cdi,Direction,Non défini,672.0,68.0
+2025-01,Aucune,Aucune,cdi,Hygiène/Hôtellerie,20-30 ans,432.0,34.0
+2025-01,Aucune,Aucune,cdi,Hygiène/Hôtellerie,30-40 ans,130.0,13.0
+2025-01,Aucune,Aucune,cdi,Hygiène/Hôtellerie,Moins de 20 ans,130.0,0.0
+2025-01,Aucune,Aucune,cdi,Hygiène/Hôtellerie,Non défini,1490.0,98.0
+2025-01,Aucune,Aucune,cdi,Imagerie,20-30 ans,897.0,91.0
+2025-01,Aucune,Aucune,cdi,Imagerie,30-40 ans,504.0,46.0
+2025-01,Aucune,Aucune,cdi,Imagerie,40-50 ans,173.4,4.0
+2025-01,Aucune,Aucune,cdi,Imagerie,Moins de 20 ans,192.0,9.0
+2025-01,Aucune,Aucune,cdi,Imagerie,Non défini,2842.0,214.0
+2025-01,Aucune,Aucune,cdi,Information médicale,20-30 ans,386.5,62.0
+2025-01,Aucune,Aucune,cdi,Information médicale,30-40 ans,144.0,18.0
+2025-01,Aucune,Aucune,cdi,Information médicale,Non défini,1871.0,250.0
+2025-01,Aucune,Aucune,cdi,Juridique,20-30 ans,108.0,9.0
+2025-01,Aucune,Aucune,cdi,Juridique,Non défini,288.0,36.0
+2025-01,Aucune,Aucune,cdi,Laboratoire,20-30 ans,1545.5,193.0
+2025-01,Aucune,Aucune,cdi,Laboratoire,30-40 ans,375.0,0.0
+2025-01,Aucune,Aucune,cdi,Laboratoire,40-50 ans,243.0,18.0
+2025-01,Aucune,Aucune,cdi,Laboratoire,Moins de 20 ans,114.6,0.0
+2025-01,Aucune,Aucune,cdi,Laboratoire,Non défini,4594.1,342.0
+2025-01,Aucune,Aucune,cdi,Logistique,20-30 ans,991.0,124.0
+2025-01,Aucune,Aucune,cdi,Logistique,Moins de 20 ans,105.0,14.0
+2025-01,Aucune,Aucune,cdi,Logistique,Non défini,2248.0,271.0
+2025-01,Aucune,Aucune,cdi,Maïeutique,20-30 ans,9.6,0.0
+2025-01,Aucune,Aucune,cdi,Maïeutique,Non défini,1044.0,87.0
+2025-01,Aucune,Aucune,cdi,Médical,20-30 ans,4172.08,439.0
+2025-01,Aucune,Aucune,cdi,Médical,30-40 ans,1725.9,218.0
+2025-01,Aucune,Aucune,cdi,Médical,40-50 ans,270.0,36.0
+2025-01,Aucune,Aucune,cdi,Médical,Moins de 20 ans,324.0,32.0
+2025-01,Aucune,Aucune,cdi,Médical,Non défini,14413.44,1493.0
+2025-01,Aucune,Aucune,cdi,Pharmacie,20-30 ans,672.0,72.0
+2025-01,Aucune,Aucune,cdi,Pharmacie,Moins de 20 ans,682.68,90.0
+2025-01,Aucune,Aucune,cdi,Pharmacie,Non défini,4659.0,494.0
+2025-01,Aucune,Aucune,cdi,Psycho-social,20-30 ans,135.0,18.0
+2025-01,Aucune,Aucune,cdi,Psycho-social,Non défini,892.5,92.0
+2025-01,Aucune,Aucune,cdi,Pédiatrie/néonat,20-30 ans,243.0,18.0
+2025-01,Aucune,Aucune,cdi,Pédiatrie/néonat,30-40 ans,120.0,10.0
+2025-01,Aucune,Aucune,cdi,Pédiatrie/néonat,Non défini,348.0,10.0
+2025-01,Aucune,Aucune,cdi,Qualité,20-30 ans,144.0,18.0
+2025-01,Aucune,Aucune,cdi,Qualité,Moins de 20 ans,144.0,18.0
+2025-01,Aucune,Aucune,cdi,Qualité,Non défini,872.0,77.0
+2025-01,Aucune,Aucune,cdi,Recherche,20-30 ans,279.0,18.0
+2025-01,Aucune,Aucune,cdi,Recherche,30-40 ans,144.0,0.0
+2025-01,Aucune,Aucune,cdi,Recherche,Moins de 20 ans,216.0,9.0
+2025-01,Aucune,Aucune,cdi,Recherche,Non défini,1351.0,118.0
+2025-01,Aucune,Aucune,cdi,Rééducation,20-30 ans,877.0,96.0
+2025-01,Aucune,Aucune,cdi,Rééducation,Non défini,2362.5,228.0
+2025-01,Aucune,Aucune,cdi,Soins infirmiers,20-30 ans,5585.5,502.0
+2025-01,Aucune,Aucune,cdi,Soins infirmiers,30-40 ans,2511.6,204.0
+2025-01,Aucune,Aucune,cdi,Soins infirmiers,40-50 ans,844.0,54.0
+2025-01,Aucune,Aucune,cdi,Soins infirmiers,Moins de 20 ans,1303.0,106.0
+2025-01,Aucune,Aucune,cdi,Soins infirmiers,Non défini,27972.92,2216.0
+2025-01,Aucune,Aucune,cdi,Sécurité,20-30 ans,514.0,36.0
+2025-01,Aucune,Aucune,cdi,Sécurité,Non défini,714.0,33.0
+2025-01,Aucune,Aucune,cdi,Techniques/bâtiment,20-30 ans,391.6,51.0
+2025-01,Aucune,Aucune,cdi,Techniques/bâtiment,Moins de 20 ans,144.6,18.0
+2025-01,Aucune,Aucune,cdi,Techniques/bâtiment,Non défini,1010.98,126.0
+2025-01,Autres,Formation,cdi,Soins infirmiers,Non défini,810.0,108.0
+2025-01,Maladie,Longue maladie,cdi,Médical,30-40 ans,1755.0,234.0
+2025-01,Maladie,Longue maladie,cdi,Médical,Non défini,1755.0,234.0
+2025-01,Maladie,Maladie,cdd,Logistique,30-40 ans,5940.0,792.0
+2025-01,Maladie,Maladie,cdd,Médical,20-30 ans,7776.0,972.0
+2025-01,Maladie,Maladie,cdd,Médical,30-40 ans,7776.0,972.0
+2025-01,Maladie,Maladie,cdd,Soins infirmiers,20-30 ans,5760.0,480.0
+2025-01,Maladie,Maladie,cdd,Soins infirmiers,60 ans et plus,12960.0,1728.0
+2025-01,Maladie,Maladie,cdd,Techniques/bâtiment,40-50 ans,2641.92,344.0
+2025-01,Maladie,Maladie,cdi,Administratif,Non défini,9560.0,1216.0
+2025-01,Maladie,Maladie,cdi,Administratif/médical,20-30 ans,48384.0,6048.0
+2025-01,Maladie,Maladie,cdi,Administratif/médical,Non défini,15120.0,2016.0
+2025-01,Maladie,Maladie,cdi,Bloc opératoire,20-30 ans,40725.0,4710.0
+2025-01,Maladie,Maladie,cdi,Bloc opératoire,30-40 ans,13248.0,1104.0
+2025-01,Maladie,Maladie,cdi,Bloc opératoire,Non défini,133533.0,15717.0
+2025-01,Maladie,Maladie,cdi,Information médicale,Non défini,8505.0,1134.0
+2025-01,Maladie,Maladie,cdi,Laboratoire,30-40 ans,92340.0,12312.0
+2025-01,Maladie,Maladie,cdi,Logistique,Moins de 20 ans,5940.0,792.0
+2025-01,Maladie,Maladie,cdi,Logistique,Non défini,3024.0,0.0
+2025-01,Maladie,Maladie,cdi,Médical,20-30 ans,11016.0,1404.0
+2025-01,Maladie,Maladie,cdi,Médical,30-40 ans,13041.0,1674.0
+2025-01,Maladie,Maladie,cdi,Médical,Non défini,27456.0,3596.0
+2025-01,Maladie,Maladie,cdi,Pharmacie,Non défini,5818.5,903.0
+2025-01,Maladie,Maladie,cdi,Psycho-social,Moins de 20 ans,2641.92,344.0
+2025-01,Maladie,Maladie,cdi,Psycho-social,Non défini,92340.0,12312.0
+2025-01,Maladie,Maladie,cdi,Pédiatrie/néonat,Non défini,3600.0,300.0
+2025-01,Maladie,Maladie,cdi,Rééducation,Non défini,8400.0,1120.0
+2025-01,Maladie,Maladie,cdi,Soins infirmiers,20-30 ans,26160.0,3368.0
+2025-01,Maladie,Maladie,cdi,Soins infirmiers,Non défini,121722.0,13174.0
+2025-01,Maladie,Maladie,cdi,Techniques/bâtiment,Non défini,2688.0,336.0
+2025-01,Événements familiaux,Décès,cdd,Soins infirmiers,50-60 ans,432.0,0.0
+2025-01,Événements familiaux,Décès,cdi,Administratif/médical,Non défini,3510.0,468.0
+2025-01,Événements familiaux,Décès,cdi,Bloc opératoire,Non défini,864.0,108.0
+2025-01,Événements familiaux,Décès,cdi,Médical,30-40 ans,3510.0,468.0
+2025-01,Événements familiaux,Décès,cdi,Médical,Non défini,3510.0,468.0
+2025-01,Événements familiaux,Déménagement,cdi,Administratif/médical,Non défini,3510.0,468.0
+2025-01,Événements familiaux,Déménagement,cdi,Médical,Non défini,1050.0,140.0
+2025-01,Événements familiaux,Enfant malade,cdd,Soins infirmiers,20-30 ans,1920.0,160.0
+2025-01,Événements familiaux,Enfant malade,cdd,Soins infirmiers,60 ans et plus,6480.0,864.0
+2025-01,Événements familiaux,Enfant malade,cdi,Bloc opératoire,30-40 ans,4416.0,368.0
+2025-01,Événements familiaux,Enfant malade,cdi,Bloc opératoire,Non défini,4416.0,368.0
+2025-01,Événements familiaux,Enfant malade,cdi,Médical,30-40 ans,3510.0,468.0
+2025-01,Événements familiaux,Enfant malade,cdi,Médical,Non défini,3510.0,468.0
+2025-01,Événements familiaux,Enfant malade,cdi,Pharmacie,Non défini,1755.0,546.0
+2025-01,Événements familiaux,Enfant malade,cdi,Rééducation,Non défini,3360.0,448.0
+2025-01,Événements familiaux,Enfant malade,cdi,Soins infirmiers,Non défini,6240.0,628.0
+2025-01,Événements familiaux,Mariage,cdi,Pharmacie,Non défini,576.0,72.0
+2025-01,Événements familiaux,Mariage,cdi,Soins infirmiers,20-30 ans,23760.0,3168.0
+2025-01,Événements familiaux,Mariage,cdi,Soins infirmiers,Non défini,11880.0,1584.0
+2025-02,Absences non payées,Divers,cdi,Administratif/médical,Non défini,4080.0,544.0
+2025-02,Accidentologie,Accident de travail,cdd,Médical,20-30 ans,2304.0,288.0
+2025-02,Accidentologie,Accident de travail,cdd,Médical,30-40 ans,2304.0,288.0
+2025-02,Accidentologie,Accident de travail,cdd,Techniques/bâtiment,40-50 ans,660.48,86.0
+2025-02,Accidentologie,Accident de travail,cdi,Administratif/médical,20-30 ans,10752.0,1344.0
+2025-02,Accidentologie,Accident de travail,cdi,Bloc opératoire,30-40 ans,2208.0,184.0
+2025-02,Accidentologie,Accident de travail,cdi,Bloc opératoire,Non défini,12960.0,1528.0
+2025-02,Accidentologie,Accident de travail,cdi,Information médicale,Non défini,1080.0,144.0
+2025-02,Accidentologie,Accident de travail,cdi,Médical,20-30 ans,3744.0,480.0
+2025-02,Accidentologie,Accident de travail,cdi,Médical,30-40 ans,3864.0,496.0
+2025-02,Accidentologie,Accident de travail,cdi,Médical,Non défini,5791.5,753.0
+2025-02,Accidentologie,Accident de travail,cdi,Psycho-social,Moins de 20 ans,660.48,86.0
+2025-02,Accidentologie,Accident de travail,cdi,Rééducation,Non défini,1560.0,208.0
+2025-02,Accidentologie,Accident de travail,cdi,Soins infirmiers,20-30 ans,960.0,80.0
+2025-02,Accidentologie,Accident de travail,cdi,Soins infirmiers,Non défini,480.0,40.0
+2025-02,Accidentologie,Accident de travail,cdi,Techniques/bâtiment,Non défini,832.0,104.0
+2025-02,Accidentologie,Maladie professionnelle,cdd,Soins infirmiers,20-30 ans,768.0,64.0
+2025-02,Aucune,Aucune,apprenti,Administratif,20-30 ans,60.0,0.0
+2025-02,Aucune,Aucune,apprenti,Bloc opératoire,20-30 ans,344.0,29.0
+2025-02,Aucune,Aucune,apprenti,Hygiène/Hôtellerie,20-30 ans,110.0,11.0
+2025-02,Aucune,Aucune,apprenti,Laboratoire,20-30 ans,64.0,0.0
+2025-02,Aucune,Aucune,apprenti,Logistique,20-30 ans,120.0,16.0
+2025-02,Aucune,Aucune,apprenti,Médical,20-30 ans,129.2,13.0
+2025-02,Aucune,Aucune,apprenti,Soins infirmiers,20-30 ans,441.5,32.0
+2025-02,Aucune,Aucune,apprenti,Sécurité,20-30 ans,90.0,0.0
+2025-02,Aucune,Aucune,cdd,Administratif,20-30 ans,652.0,72.0
+2025-02,Aucune,Aucune,cdd,Administratif,30-40 ans,906.5,91.0
+2025-02,Aucune,Aucune,cdd,Administratif,40-50 ans,855.0,93.0
+2025-02,Aucune,Aucune,cdd,Administratif,50-60 ans,217.5,29.0
+2025-02,Aucune,Aucune,cdd,Administratif,60 ans et plus,225.0,35.0
+2025-02,Aucune,Aucune,cdd,Administratif,Moins de 20 ans,120.0,16.0
+2025-02,Aucune,Aucune,cdd,Administratif/médical,20-30 ans,240.0,32.0
+2025-02,Aucune,Aucune,cdd,Administratif/médical,30-40 ans,120.0,16.0
+2025-02,Aucune,Aucune,cdd,Administratif/médical,40-50 ans,217.5,29.0
+2025-02,Aucune,Aucune,cdd,Administratif/médical,60 ans et plus,120.0,16.0
+2025-02,Aucune,Aucune,cdd,Biomédical,20-30 ans,256.0,16.0
+2025-02,Aucune,Aucune,cdd,Bloc opératoire,20-30 ans,970.5,95.0
+2025-02,Aucune,Aucune,cdd,Bloc opératoire,30-40 ans,105.0,19.0
+2025-02,Aucune,Aucune,cdd,Bloc opératoire,40-50 ans,864.0,79.0
+2025-02,Aucune,Aucune,cdd,Bloc opératoire,50-60 ans,620.0,69.0
+2025-02,Aucune,Aucune,cdd,Bloc opératoire,60 ans et plus,248.0,0.0
+2025-02,Aucune,Aucune,cdd,Direction,40-50 ans,128.0,16.0
+2025-02,Aucune,Aucune,cdd,Hygiène/Hôtellerie,40-50 ans,60.0,0.0
+2025-02,Aucune,Aucune,cdd,Hygiène/Hôtellerie,50-60 ans,110.0,0.0
+2025-02,Aucune,Aucune,cdd,Imagerie,20-30 ans,383.68,32.0
+2025-02,Aucune,Aucune,cdd,Imagerie,30-40 ans,200.0,8.0
+2025-02,Aucune,Aucune,cdd,Imagerie,40-50 ans,100.8,8.0
+2025-02,Aucune,Aucune,cdd,Imagerie,50-60 ans,120.0,16.0
+2025-02,Aucune,Aucune,cdd,Imagerie,60 ans et plus,105.6,1.0
+2025-02,Aucune,Aucune,cdd,Imagerie,Moins de 20 ans,64.0,8.0
+2025-02,Aucune,Aucune,cdd,Information médicale,20-30 ans,120.0,16.0
+2025-02,Aucune,Aucune,cdd,Information médicale,40-50 ans,336.0,39.0
+2025-02,Aucune,Aucune,cdd,Information médicale,60 ans et plus,120.0,16.0
+2025-02,Aucune,Aucune,cdd,Juridique,30-40 ans,128.0,16.0
+2025-02,Aucune,Aucune,cdd,Laboratoire,20-30 ans,308.0,37.0
+2025-02,Aucune,Aucune,cdd,Laboratoire,30-40 ans,353.5,45.0
+2025-02,Aucune,Aucune,cdd,Laboratoire,40-50 ans,313.5,29.0
+2025-02,Aucune,Aucune,cdd,Laboratoire,50-60 ans,180.0,21.0
+2025-02,Aucune,Aucune,cdd,Logistique,20-30 ans,220.0,0.0
+2025-02,Aucune,Aucune,cdd,Logistique,30-40 ans,180.0,16.0
+2025-02,Aucune,Aucune,cdd,Logistique,Moins de 20 ans,120.0,16.0
+2025-02,Aucune,Aucune,cdd,Médical,20-30 ans,543.5,43.0
+2025-02,Aucune,Aucune,cdd,Médical,30-40 ans,606.3,64.0
+2025-02,Aucune,Aucune,cdd,Médical,40-50 ans,839.6,76.0
+2025-02,Aucune,Aucune,cdd,Médical,50-60 ans,1050.0,112.0
+2025-02,Aucune,Aucune,cdd,Médical,60 ans et plus,240.0,32.0
+2025-02,Aucune,Aucune,cdd,Pharmacie,20-30 ans,337.5,29.0
+2025-02,Aucune,Aucune,cdd,Pharmacie,30-40 ans,180.0,0.0
+2025-02,Aucune,Aucune,cdd,Pharmacie,40-50 ans,97.5,13.0
+2025-02,Aucune,Aucune,cdd,Pharmacie,Moins de 20 ans,9.6,0.0
+2025-02,Aucune,Aucune,cdd,Psycho-social,40-50 ans,180.0,16.0
+2025-02,Aucune,Aucune,cdd,Pédiatrie/néonat,20-30 ans,9.6,1.0
+2025-02,Aucune,Aucune,cdd,Pédiatrie/néonat,Moins de 20 ans,120.0,16.0
+2025-02,Aucune,Aucune,cdd,Qualité,20-30 ans,208.0,26.0
+2025-02,Aucune,Aucune,cdd,Qualité,Moins de 20 ans,128.0,16.0
+2025-02,Aucune,Aucune,cdd,Recherche,30-40 ans,256.0,32.0
+2025-02,Aucune,Aucune,cdd,Rééducation,20-30 ans,120.0,16.0
+2025-02,Aucune,Aucune,cdd,Rééducation,50-60 ans,120.0,16.0
+2025-02,Aucune,Aucune,cdd,Rééducation,60 ans et plus,217.5,29.0
+2025-02,Aucune,Aucune,cdd,Rééducation,Moins de 20 ans,97.5,13.0
+2025-02,Aucune,Aucune,cdd,Soins infirmiers,20-30 ans,2694.0,264.0
+2025-02,Aucune,Aucune,cdd,Soins infirmiers,30-40 ans,1355.68,94.0
+2025-02,Aucune,Aucune,cdd,Soins infirmiers,40-50 ans,1120.0,88.0
+2025-02,Aucune,Aucune,cdd,Soins infirmiers,50-60 ans,1497.0,125.0
+2025-02,Aucune,Aucune,cdd,Soins infirmiers,60 ans et plus,489.5,37.0
+2025-02,Aucune,Aucune,cdd,Soins infirmiers,Moins de 20 ans,422.0,24.0
+2025-02,Aucune,Aucune,cdd,Sécurité,20-30 ans,128.0,0.0
+2025-02,Aucune,Aucune,cdd,Sécurité,60 ans et plus,90.0,0.0
+2025-02,Aucune,Aucune,cdd,Techniques/bâtiment,20-30 ans,134.4,17.0
+2025-02,Aucune,Aucune,cdd,Techniques/bâtiment,40-50 ans,240.0,32.0
+2025-02,Aucune,Aucune,cdi,Administratif,20-30 ans,3096.0,297.0
+2025-02,Aucune,Aucune,cdi,Administratif,30-40 ans,619.0,82.0
+2025-02,Aucune,Aucune,cdi,Administratif,40-50 ans,360.0,48.0
+2025-02,Aucune,Aucune,cdi,Administratif,Moins de 20 ans,308.6,39.0
+2025-02,Aucune,Aucune,cdi,Administratif,Non défini,8125.0,829.0
+2025-02,Aucune,Aucune,cdi,Administratif/médical,20-30 ans,360.0,48.0
+2025-02,Aucune,Aucune,cdi,Administratif/médical,30-40 ans,105.0,19.0
+2025-02,Aucune,Aucune,cdi,Administratif/médical,Moins de 20 ans,240.0,16.0
+2025-02,Aucune,Aucune,cdi,Administratif/médical,Non défini,1650.0,219.0
+2025-02,Aucune,Aucune,cdi,Biomédical,20-30 ans,800.0,64.0
+2025-02,Aucune,Aucune,cdi,Biomédical,30-40 ans,19.2,2.0
+2025-02,Aucune,Aucune,cdi,Biomédical,Non défini,1256.0,103.0
+2025-02,Aucune,Aucune,cdi,Bloc opératoire,20-30 ans,2058.1,175.0
+2025-02,Aucune,Aucune,cdi,Bloc opératoire,30-40 ans,421.6,48.0
+2025-02,Aucune,Aucune,cdi,Bloc opératoire,40-50 ans,105.0,19.0
+2025-02,Aucune,Aucune,cdi,Bloc opératoire,Moins de 20 ans,836.0,80.0
+2025-02,Aucune,Aucune,cdi,Bloc opératoire,Non défini,9290.6,859.0
+2025-02,Aucune,Aucune,cdi,Direction,Non défini,608.0,61.0
+2025-02,Aucune,Aucune,cdi,Hygiène/Hôtellerie,20-30 ans,409.5,32.0
+2025-02,Aucune,Aucune,cdi,Hygiène/Hôtellerie,30-40 ans,110.0,11.0
+2025-02,Aucune,Aucune,cdi,Hygiène/Hôtellerie,Moins de 20 ans,110.0,0.0
+2025-02,Aucune,Aucune,cdi,Hygiène/Hôtellerie,Non défini,1290.0,79.0
+2025-02,Aucune,Aucune,cdi,Imagerie,20-30 ans,776.0,80.0
+2025-02,Aucune,Aucune,cdi,Imagerie,30-40 ans,441.5,40.0
+2025-02,Aucune,Aucune,cdi,Imagerie,40-50 ans,158.4,4.0
+2025-02,Aucune,Aucune,cdi,Imagerie,Moins de 20 ans,160.0,8.0
+2025-02,Aucune,Aucune,cdi,Imagerie,Non défini,2448.0,186.0
+2025-02,Aucune,Aucune,cdi,Information médicale,20-30 ans,348.0,45.0
+2025-02,Aucune,Aucune,cdi,Information médicale,30-40 ans,128.0,16.0
+2025-02,Aucune,Aucune,cdi,Information médicale,Non défini,1672.0,202.0
+2025-02,Aucune,Aucune,cdi,Juridique,20-30 ans,96.0,8.0
+2025-02,Aucune,Aucune,cdi,Juridique,Non défini,256.0,32.0
+2025-02,Aucune,Aucune,cdi,Laboratoire,20-30 ans,1348.0,159.0
+2025-02,Aucune,Aucune,cdi,Laboratoire,30-40 ans,337.5,0.0
+2025-02,Aucune,Aucune,cdi,Laboratoire,40-50 ans,216.0,16.0
+2025-02,Aucune,Aucune,cdi,Laboratoire,Moins de 20 ans,107.1,0.0
+2025-02,Aucune,Aucune,cdi,Laboratoire,Non défini,4038.1,290.0
+2025-02,Aucune,Aucune,cdi,Logistique,20-30 ans,883.0,111.0
+2025-02,Aucune,Aucune,cdi,Logistique,Moins de 20 ans,97.5,13.0
+2025-02,Aucune,Aucune,cdi,Logistique,Non défini,2003.5,232.0
+2025-02,Aucune,Aucune,cdi,Maïeutique,20-30 ans,9.6,0.0
+2025-02,Aucune,Aucune,cdi,Maïeutique,Non défini,864.0,72.0
+2025-02,Aucune,Aucune,cdi,Médical,20-30 ans,3684.58,389.0
+2025-02,Aucune,Aucune,cdi,Médical,30-40 ans,1538.4,194.0
+2025-02,Aucune,Aucune,cdi,Médical,40-50 ans,240.0,32.0
+2025-02,Aucune,Aucune,cdi,Médical,Moins de 20 ans,293.0,29.0
+2025-02,Aucune,Aucune,cdi,Médical,Non défini,12874.44,1311.0
+2025-02,Aucune,Aucune,cdi,Pharmacie,20-30 ans,604.0,61.0
+2025-02,Aucune,Aucune,cdi,Pharmacie,Moins de 20 ans,607.68,80.0
+2025-02,Aucune,Aucune,cdi,Pharmacie,Non défini,4182.0,443.0
+2025-02,Aucune,Aucune,cdi,Psycho-social,20-30 ans,120.0,16.0
+2025-02,Aucune,Aucune,cdi,Psycho-social,Non défini,810.0,84.0
+2025-02,Aucune,Aucune,cdi,Pédiatrie/néonat,20-30 ans,216.0,16.0
+2025-02,Aucune,Aucune,cdi,Pédiatrie/néonat,30-40 ans,96.0,8.0
+2025-02,Aucune,Aucune,cdi,Pédiatrie/néonat,Non défini,288.0,8.0
+2025-02,Aucune,Aucune,cdi,Qualité,20-30 ans,128.0,16.0
+2025-02,Aucune,Aucune,cdi,Qualité,Moins de 20 ans,128.0,16.0
+2025-02,Aucune,Aucune,cdi,Qualité,Non défini,792.0,70.0
+2025-02,Aucune,Aucune,cdi,Recherche,20-30 ans,248.0,16.0
+2025-02,Aucune,Aucune,cdi,Recherche,30-40 ans,128.0,0.0
+2025-02,Aucune,Aucune,cdi,Recherche,Moins de 20 ans,192.0,8.0
+2025-02,Aucune,Aucune,cdi,Recherche,Non défini,1209.5,106.0
+2025-02,Aucune,Aucune,cdi,Rééducation,20-30 ans,777.5,85.0
+2025-02,Aucune,Aucune,cdi,Rééducation,Non défini,2137.5,206.0
+2025-02,Aucune,Aucune,cdi,Soins infirmiers,20-30 ans,4843.5,445.0
+2025-02,Aucune,Aucune,cdi,Soins infirmiers,30-40 ans,2140.1,176.0
+2025-02,Aucune,Aucune,cdi,Soins infirmiers,40-50 ans,712.0,45.0
+2025-02,Aucune,Aucune,cdi,Soins infirmiers,Moins de 20 ans,1163.0,93.0
+2025-02,Aucune,Aucune,cdi,Soins infirmiers,Non défini,24367.42,1921.0
+2025-02,Aucune,Aucune,cdi,Sécurité,20-30 ans,458.0,32.0
+2025-02,Aucune,Aucune,cdi,Sécurité,Non défini,610.0,27.0
+2025-02,Aucune,Aucune,cdi,Techniques/bâtiment,20-30 ans,353.6,46.0
+2025-02,Aucune,Aucune,cdi,Techniques/bâtiment,Moins de 20 ans,129.6,16.0
+2025-02,Aucune,Aucune,cdi,Techniques/bâtiment,Non défini,904.48,102.0
+2025-02,Autres,Formation,cdi,Soins infirmiers,Non défini,720.0,96.0
+2025-02,Maladie,Longue maladie,cdi,Médical,30-40 ans,1560.0,208.0
+2025-02,Maladie,Longue maladie,cdi,Médical,Non défini,1560.0,208.0
+2025-02,Maladie,Maladie,cdd,Logistique,30-40 ans,5280.0,704.0
+2025-02,Maladie,Maladie,cdd,Médical,20-30 ans,6912.0,864.0
+2025-02,Maladie,Maladie,cdd,Médical,30-40 ans,6912.0,864.0
+2025-02,Maladie,Maladie,cdd,Soins infirmiers,20-30 ans,4608.0,384.0
+2025-02,Maladie,Maladie,cdd,Soins infirmiers,60 ans et plus,11520.0,1536.0
+2025-02,Maladie,Maladie,cdd,Techniques/bâtiment,40-50 ans,2641.92,344.0
+2025-02,Maladie,Maladie,cdi,Administratif,Non défini,8740.0,1112.0
+2025-02,Maladie,Maladie,cdi,Administratif/médical,20-30 ans,43008.0,5376.0
+2025-02,Maladie,Maladie,cdi,Administratif/médical,Non défini,13440.0,1792.0
+2025-02,Maladie,Maladie,cdi,Bloc opératoire,20-30 ans,34920.0,4080.0
+2025-02,Maladie,Maladie,cdi,Bloc opératoire,30-40 ans,13248.0,1104.0
+2025-02,Maladie,Maladie,cdi,Bloc opératoire,Non défini,117992.0,13144.0
+2025-02,Maladie,Maladie,cdi,Information médicale,Non défini,7560.0,1008.0
+2025-02,Maladie,Maladie,cdi,Laboratoire,30-40 ans,82080.0,10944.0
+2025-02,Maladie,Maladie,cdi,Logistique,Moins de 20 ans,5280.0,704.0
+2025-02,Maladie,Maladie,cdi,Logistique,Non défini,2688.0,0.0
+2025-02,Maladie,Maladie,cdi,Médical,20-30 ans,9792.0,1248.0
+2025-02,Maladie,Maladie,cdi,Médical,30-40 ans,11592.0,1488.0
+2025-02,Maladie,Maladie,cdi,Médical,Non défini,24447.0,3202.0
+2025-02,Maladie,Maladie,cdi,Pharmacie,Non défini,5172.0,664.0
+2025-02,Maladie,Maladie,cdi,Psycho-social,Moins de 20 ans,2641.92,344.0
+2025-02,Maladie,Maladie,cdi,Psycho-social,Non défini,82080.0,10944.0
+2025-02,Maladie,Maladie,cdi,Pédiatrie/néonat,Non défini,2880.0,240.0
+2025-02,Maladie,Maladie,cdi,Rééducation,Non défini,7800.0,1040.0
+2025-02,Maladie,Maladie,cdi,Soins infirmiers,20-30 ans,23040.0,2976.0
+2025-02,Maladie,Maladie,cdi,Soins infirmiers,Non défini,104952.0,11390.0
+2025-02,Maladie,Maladie,cdi,Techniques/bâtiment,Non défini,2496.0,312.0
+2025-02,Événements familiaux,Décès,cdd,Soins infirmiers,50-60 ans,384.0,0.0
+2025-02,Événements familiaux,Décès,cdi,Administratif/médical,Non défini,3120.0,416.0
+2025-02,Événements familiaux,Décès,cdi,Bloc opératoire,Non défini,768.0,96.0
+2025-02,Événements familiaux,Décès,cdi,Médical,30-40 ans,3120.0,416.0
+2025-02,Événements familiaux,Décès,cdi,Médical,Non défini,3120.0,416.0
+2025-02,Événements familiaux,Déménagement,cdi,Administratif/médical,Non défini,3120.0,416.0
+2025-02,Événements familiaux,Déménagement,cdi,Médical,Non défini,975.0,130.0
+2025-02,Événements familiaux,Enfant malade,cdd,Soins infirmiers,20-30 ans,1536.0,128.0
+2025-02,Événements familiaux,Enfant malade,cdd,Soins infirmiers,60 ans et plus,5760.0,768.0
+2025-02,Événements familiaux,Enfant malade,cdi,Bloc opératoire,30-40 ans,4416.0,368.0
+2025-02,Événements familiaux,Enfant malade,cdi,Bloc opératoire,Non défini,4416.0,368.0
+2025-02,Événements familiaux,Enfant malade,cdi,Médical,30-40 ans,3120.0,416.0
+2025-02,Événements familiaux,Enfant malade,cdi,Médical,Non défini,3120.0,416.0
+2025-02,Événements familiaux,Enfant malade,cdi,Pharmacie,Non défini,1560.0,208.0
+2025-02,Événements familiaux,Enfant malade,cdi,Rééducation,Non défini,3120.0,416.0
+2025-02,Événements familiaux,Enfant malade,cdi,Soins infirmiers,Non défini,5184.0,528.0
+2025-02,Événements familiaux,Mariage,cdi,Pharmacie,Non défini,512.0,64.0
+2025-02,Événements familiaux,Mariage,cdi,Soins infirmiers,20-30 ans,21120.0,2816.0
+2025-02,Événements familiaux,Mariage,cdi,Soins infirmiers,Non défini,10560.0,1408.0
+2025-03,Absences non payées,Divers,cdi,Administratif/médical,Non défini,4590.0,612.0
+2025-03,Accidentologie,Accident de travail,cdd,Médical,20-30 ans,2448.0,306.0
+2025-03,Accidentologie,Accident de travail,cdd,Médical,30-40 ans,2448.0,306.0
+2025-03,Accidentologie,Accident de travail,cdd,Techniques/bâtiment,40-50 ans,660.48,86.0
+2025-03,Accidentologie,Accident de travail,cdi,Administratif/médical,20-30 ans,11424.0,1428.0
+2025-03,Accidentologie,Accident de travail,cdi,Bloc opératoire,30-40 ans,2484.0,207.0
+2025-03,Accidentologie,Accident de travail,cdi,Bloc opératoire,Non défini,13908.0,1635.0
+2025-03,Accidentologie,Accident de travail,cdi,Information médicale,Non défini,1215.0,162.0
+2025-03,Accidentologie,Accident de travail,cdi,Médical,20-30 ans,4068.0,522.0
+2025-03,Accidentologie,Accident de travail,cdi,Médical,30-40 ans,4203.0,540.0
+2025-03,Accidentologie,Accident de travail,cdi,Médical,Non défini,6348.0,826.0
+2025-03,Accidentologie,Accident de travail,cdi,Psycho-social,Moins de 20 ans,660.48,86.0
+2025-03,Accidentologie,Accident de travail,cdi,Rééducation,Non défini,1680.0,224.0
+2025-03,Accidentologie,Accident de travail,cdi,Soins infirmiers,20-30 ans,960.0,80.0
+2025-03,Accidentologie,Accident de travail,cdi,Soins infirmiers,Non défini,480.0,40.0
+2025-03,Accidentologie,Accident de travail,cdi,Techniques/bâtiment,Non défini,896.0,112.0
+2025-03,Accidentologie,Maladie professionnelle,cdd,Soins infirmiers,20-30 ans,768.0,64.0
+2025-03,Aucune,Aucune,apprenti,Administratif,20-30 ans,67.5,0.0
+2025-03,Aucune,Aucune,apprenti,Bloc opératoire,20-30 ans,382.0,32.0
+2025-03,Aucune,Aucune,apprenti,Hygiène/Hôtellerie,20-30 ans,130.0,13.0
+2025-03,Aucune,Aucune,apprenti,Laboratoire,20-30 ans,64.0,0.0
+2025-03,Aucune,Aucune,apprenti,Logistique,20-30 ans,135.0,18.0
+2025-03,Aucune,Aucune,apprenti,Médical,20-30 ans,149.2,15.0
+2025-03,Aucune,Aucune,apprenti,Soins infirmiers,20-30 ans,472.0,35.0
+2025-03,Aucune,Aucune,apprenti,Sécurité,20-30 ans,100.0,0.0
+2025-03,Aucune,Aucune,cdd,Administratif,20-30 ans,698.0,76.0
+2025-03,Aucune,Aucune,cdd,Administratif,30-40 ans,997.0,99.0
+2025-03,Aucune,Aucune,cdd,Administratif,40-50 ans,952.5,104.0
+2025-03,Aucune,Aucune,cdd,Administratif,50-60 ans,240.0,32.0
+2025-03,Aucune,Aucune,cdd,Administratif,60 ans et plus,255.0,38.0
+2025-03,Aucune,Aucune,cdd,Administratif,Moins de 20 ans,135.0,18.0
+2025-03,Aucune,Aucune,cdd,Administratif/médical,20-30 ans,270.0,36.0
+2025-03,Aucune,Aucune,cdd,Administratif/médical,30-40 ans,135.0,18.0
+2025-03,Aucune,Aucune,cdd,Administratif/médical,40-50 ans,240.0,32.0
+2025-03,Aucune,Aucune,cdd,Administratif/médical,60 ans et plus,135.0,18.0
+2025-03,Aucune,Aucune,cdd,Biomédical,20-30 ans,272.0,17.0
+2025-03,Aucune,Aucune,cdd,Bloc opératoire,20-30 ans,1059.0,104.0
+2025-03,Aucune,Aucune,cdd,Bloc opératoire,30-40 ans,120.0,20.0
+2025-03,Aucune,Aucune,cdd,Bloc opératoire,40-50 ans,917.0,85.0
+2025-03,Aucune,Aucune,cdd,Bloc opératoire,50-60 ans,670.0,77.0
+2025-03,Aucune,Aucune,cdd,Bloc opératoire,60 ans et plus,271.0,0.0
+2025-03,Aucune,Aucune,cdd,Direction,40-50 ans,136.0,17.0
+2025-03,Aucune,Aucune,cdd,Hygiène/Hôtellerie,40-50 ans,60.0,0.0
+2025-03,Aucune,Aucune,cdd,Hygiène/Hôtellerie,50-60 ans,130.0,0.0
+2025-03,Aucune,Aucune,cdd,Imagerie,20-30 ans,414.68,35.0
+2025-03,Aucune,Aucune,cdd,Imagerie,30-40 ans,208.0,8.0
+2025-03,Aucune,Aucune,cdd,Imagerie,40-50 ans,100.8,8.0
+2025-03,Aucune,Aucune,cdd,Imagerie,50-60 ans,135.0,18.0
+2025-03,Aucune,Aucune,cdd,Imagerie,60 ans et plus,105.6,1.0
+2025-03,Aucune,Aucune,cdd,Imagerie,Moins de 20 ans,64.0,8.0
+2025-03,Aucune,Aucune,cdd,Information médicale,20-30 ans,135.0,18.0
+2025-03,Aucune,Aucune,cdd,Information médicale,40-50 ans,351.0,41.0
+2025-03,Aucune,Aucune,cdd,Information médicale,60 ans et plus,135.0,18.0
+2025-03,Aucune,Aucune,cdd,Juridique,30-40 ans,136.0,17.0
+2025-03,Aucune,Aucune,cdd,Laboratoire,20-30 ans,331.0,42.0
+2025-03,Aucune,Aucune,cdd,Laboratoire,30-40 ans,369.0,47.0
+2025-03,Aucune,Aucune,cdd,Laboratoire,40-50 ans,336.0,32.0
+2025-03,Aucune,Aucune,cdd,Laboratoire,50-60 ans,195.0,25.0
+2025-03,Aucune,Aucune,cdd,Logistique,20-30 ans,260.0,0.0
+2025-03,Aucune,Aucune,cdd,Logistique,30-40 ans,195.0,18.0
+2025-03,Aucune,Aucune,cdd,Logistique,Moins de 20 ans,135.0,18.0
+2025-03,Aucune,Aucune,cdd,Médical,20-30 ans,601.0,49.0
+2025-03,Aucune,Aucune,cdd,Médical,30-40 ans,673.8,71.0
+2025-03,Aucune,Aucune,cdd,Médical,40-50 ans,949.6,86.0
+2025-03,Aucune,Aucune,cdd,Médical,50-60 ans,1180.0,126.0
+2025-03,Aucune,Aucune,cdd,Médical,60 ans et plus,270.0,36.0
+2025-03,Aucune,Aucune,cdd,Pharmacie,20-30 ans,375.0,32.0
+2025-03,Aucune,Aucune,cdd,Pharmacie,30-40 ans,200.0,0.0
+2025-03,Aucune,Aucune,cdd,Pharmacie,40-50 ans,105.0,14.0
+2025-03,Aucune,Aucune,cdd,Pharmacie,Moins de 20 ans,9.6,0.0
+2025-03,Aucune,Aucune,cdd,Psycho-social,40-50 ans,202.5,18.0
+2025-03,Aucune,Aucune,cdd,Pédiatrie/néonat,20-30 ans,9.6,1.0
+2025-03,Aucune,Aucune,cdd,Pédiatrie/néonat,Moins de 20 ans,135.0,18.0
+2025-03,Aucune,Aucune,cdd,Qualité,20-30 ans,216.0,27.0
+2025-03,Aucune,Aucune,cdd,Qualité,Moins de 20 ans,136.0,17.0
+2025-03,Aucune,Aucune,cdd,Recherche,30-40 ans,272.0,34.0
+2025-03,Aucune,Aucune,cdd,Rééducation,20-30 ans,135.0,18.0
+2025-03,Aucune,Aucune,cdd,Rééducation,50-60 ans,135.0,18.0
+2025-03,Aucune,Aucune,cdd,Rééducation,60 ans et plus,240.0,32.0
+2025-03,Aucune,Aucune,cdd,Rééducation,Moins de 20 ans,105.0,14.0
+2025-03,Aucune,Aucune,cdd,Soins infirmiers,20-30 ans,2823.0,281.0
+2025-03,Aucune,Aucune,cdd,Soins infirmiers,30-40 ans,1417.18,112.0
+2025-03,Aucune,Aucune,cdd,Soins infirmiers,40-50 ans,1135.0,90.0
+2025-03,Aucune,Aucune,cdd,Soins infirmiers,50-60 ans,1535.0,121.0
+2025-03,Aucune,Aucune,cdd,Soins infirmiers,60 ans et plus,505.0,38.0
+2025-03,Aucune,Aucune,cdd,Soins infirmiers,Moins de 20 ans,457.0,26.0
+2025-03,Aucune,Aucune,cdd,Sécurité,20-30 ans,136.0,0.0
+2025-03,Aucune,Aucune,cdd,Sécurité,60 ans et plus,100.0,0.0
+2025-03,Aucune,Aucune,cdd,Techniques/bâtiment,20-30 ans,149.4,19.0
+2025-03,Aucune,Aucune,cdd,Techniques/bâtiment,40-50 ans,270.0,36.0
+2025-03,Aucune,Aucune,cdi,Administratif,20-30 ans,3377.0,322.0
+2025-03,Aucune,Aucune,cdi,Administratif,30-40 ans,679.0,90.0
+2025-03,Aucune,Aucune,cdi,Administratif,40-50 ans,405.0,54.0
+2025-03,Aucune,Aucune,cdi,Administratif,Moins de 20 ans,331.6,42.0
+2025-03,Aucune,Aucune,cdi,Administratif,Non défini,8928.5,918.0
+2025-03,Aucune,Aucune,cdi,Administratif/médical,20-30 ans,405.0,54.0
+2025-03,Aucune,Aucune,cdi,Administratif/médical,30-40 ans,120.0,20.0
+2025-03,Aucune,Aucune,cdi,Administratif/médical,Moins de 20 ans,270.0,18.0
+2025-03,Aucune,Aucune,cdi,Administratif/médical,Non défini,1852.5,252.0
+2025-03,Aucune,Aucune,cdi,Biomédical,20-30 ans,847.0,68.0
+2025-03,Aucune,Aucune,cdi,Biomédical,30-40 ans,19.2,2.0
+2025-03,Aucune,Aucune,cdi,Biomédical,Non défini,1320.0,108.0
+2025-03,Aucune,Aucune,cdi,Bloc opératoire,20-30 ans,2193.1,201.0
+2025-03,Aucune,Aucune,cdi,Bloc opératoire,30-40 ans,457.1,63.0
+2025-03,Aucune,Aucune,cdi,Bloc opératoire,40-50 ans,120.0,20.0
+2025-03,Aucune,Aucune,cdi,Bloc opératoire,Moins de 20 ans,896.5,99.0
+2025-03,Aucune,Aucune,cdi,Bloc opératoire,Non défini,9931.1,932.0
+2025-03,Aucune,Aucune,cdi,Direction,Non défini,640.0,65.0
+2025-03,Aucune,Aucune,cdi,Hygiène/Hôtellerie,20-30 ans,456.0,36.0
+2025-03,Aucune,Aucune,cdi,Hygiène/Hôtellerie,30-40 ans,130.0,13.0
+2025-03,Aucune,Aucune,cdi,Hygiène/Hôtellerie,Moins de 20 ans,130.0,0.0
+2025-03,Aucune,Aucune,cdi,Hygiène/Hôtellerie,Non défini,1490.0,97.0
+2025-03,Aucune,Aucune,cdi,Imagerie,20-30 ans,829.0,87.0
+2025-03,Aucune,Aucune,cdi,Imagerie,30-40 ans,472.0,43.0
+2025-03,Aucune,Aucune,cdi,Imagerie,40-50 ans,173.4,4.0
+2025-03,Aucune,Aucune,cdi,Imagerie,Moins de 20 ans,160.0,8.0
+2025-03,Aucune,Aucune,cdi,Imagerie,Non défini,2550.0,195.0
+2025-03,Aucune,Aucune,cdi,Information médicale,20-30 ans,378.5,60.0
+2025-03,Aucune,Aucune,cdi,Information médicale,30-40 ans,136.0,17.0
+2025-03,Aucune,Aucune,cdi,Information médicale,Non défini,1847.0,246.0
+2025-03,Aucune,Aucune,cdi,Juridique,20-30 ans,96.0,8.0
+2025-03,Aucune,Aucune,cdi,Juridique,Non défini,272.0,34.0
+2025-03,Aucune,Aucune,cdi,Laboratoire,20-30 ans,1425.5,180.0
+2025-03,Aucune,Aucune,cdi,Laboratoire,30-40 ans,375.0,0.0
+2025-03,Aucune,Aucune,cdi,Laboratoire,40-50 ans,231.0,18.0
+2025-03,Aucune,Aucune,cdi,Laboratoire,Moins de 20 ans,114.6,0.0
+2025-03,Aucune,Aucune,cdi,Laboratoire,Non défini,4326.1,324.0
+2025-03,Aucune,Aucune,cdi,Logistique,20-30 ans,959.0,121.0
+2025-03,Aucune,Aucune,cdi,Logistique,Moins de 20 ans,105.0,14.0
+2025-03,Aucune,Aucune,cdi,Logistique,Non défini,2216.0,265.0
+2025-03,Aucune,Aucune,cdi,Maïeutique,20-30 ans,9.6,0.0
+2025-03,Aucune,Aucune,cdi,Maïeutique,Non défini,864.0,72.0
+2025-03,Aucune,Aucune,cdi,Médical,20-30 ans,4068.08,432.0
+2025-03,Aucune,Aucune,cdi,Médical,30-40 ans,1725.9,218.0
+2025-03,Aucune,Aucune,cdi,Médical,40-50 ans,270.0,36.0
+2025-03,Aucune,Aucune,cdi,Médical,Moins de 20 ans,316.0,31.0
+2025-03,Aucune,Aucune,cdi,Médical,Non défini,14365.44,1487.0
+2025-03,Aucune,Aucune,cdi,Pharmacie,20-30 ans,664.0,69.0
+2025-03,Aucune,Aucune,cdi,Pharmacie,Moins de 20 ans,682.68,90.0
+2025-03,Aucune,Aucune,cdi,Pharmacie,Non défini,4579.0,486.0
+2025-03,Aucune,Aucune,cdi,Psycho-social,20-30 ans,135.0,18.0
+2025-03,Aucune,Aucune,cdi,Psycho-social,Non défini,892.5,92.0
+2025-03,Aucune,Aucune,cdi,Pédiatrie/néonat,20-30 ans,231.0,18.0
+2025-03,Aucune,Aucune,cdi,Pédiatrie/néonat,30-40 ans,96.0,8.0
+2025-03,Aucune,Aucune,cdi,Pédiatrie/néonat,Non défini,288.0,8.0
+2025-03,Aucune,Aucune,cdi,Qualité,20-30 ans,136.0,17.0
+2025-03,Aucune,Aucune,cdi,Qualité,Moins de 20 ans,136.0,17.0
+2025-03,Aucune,Aucune,cdi,Qualité,Non défini,832.0,73.0
+2025-03,Aucune,Aucune,cdi,Recherche,20-30 ans,271.0,17.0
+2025-03,Aucune,Aucune,cdi,Recherche,30-40 ans,136.0,0.0
+2025-03,Aucune,Aucune,cdi,Recherche,Moins de 20 ans,192.0,8.0
+2025-03,Aucune,Aucune,cdi,Recherche,Non défini,1303.0,114.0
+2025-03,Aucune,Aucune,cdi,Rééducation,20-30 ans,853.0,94.0
+2025-03,Aucune,Aucune,cdi,Rééducation,Non défini,2362.5,228.0
+2025-03,Aucune,Aucune,cdi,Soins infirmiers,20-30 ans,5097.5,463.0
+2025-03,Aucune,Aucune,cdi,Soins infirmiers,30-40 ans,2239.6,186.0
+2025-03,Aucune,Aucune,cdi,Soins infirmiers,40-50 ans,728.0,46.0
+2025-03,Aucune,Aucune,cdi,Soins infirmiers,Moins de 20 ans,1243.0,101.0
+2025-03,Aucune,Aucune,cdi,Soins infirmiers,Non défini,25516.92,2039.0
+2025-03,Aucune,Aucune,cdi,Sécurité,20-30 ans,506.0,36.0
+2025-03,Aucune,Aucune,cdi,Sécurité,Non défini,658.0,29.0
+2025-03,Aucune,Aucune,cdi,Techniques/bâtiment,20-30 ans,391.6,51.0
+2025-03,Aucune,Aucune,cdi,Techniques/bâtiment,Moins de 20 ans,144.6,18.0
+2025-03,Aucune,Aucune,cdi,Techniques/bâtiment,Non défini,994.98,123.0
+2025-03,Autres,Formation,cdi,Soins infirmiers,Non défini,810.0,108.0
+2025-03,Maladie,Longue maladie,cdi,Médical,30-40 ans,1755.0,234.0
+2025-03,Maladie,Longue maladie,cdi,Médical,Non défini,1755.0,234.0
+2025-03,Maladie,Maladie,cdd,Logistique,30-40 ans,5940.0,792.0
+2025-03,Maladie,Maladie,cdd,Médical,20-30 ans,7344.0,918.0
+2025-03,Maladie,Maladie,cdd,Médical,30-40 ans,7344.0,918.0
+2025-03,Maladie,Maladie,cdd,Soins infirmiers,20-30 ans,4608.0,384.0
+2025-03,Maladie,Maladie,cdd,Soins infirmiers,60 ans et plus,12960.0,1728.0
+2025-03,Maladie,Maladie,cdd,Techniques/bâtiment,40-50 ans,2641.92,344.0
+2025-03,Maladie,Maladie,cdi,Administratif,Non défini,8920.0,1136.0
+2025-03,Maladie,Maladie,cdi,Administratif/médical,20-30 ans,45696.0,5712.0
+2025-03,Maladie,Maladie,cdi,Administratif/médical,Non défini,15120.0,2016.0
+2025-03,Maladie,Maladie,cdi,Bloc opératoire,20-30 ans,37845.0,4470.0
+2025-03,Maladie,Maladie,cdi,Bloc opératoire,30-40 ans,14904.0,1242.0
+2025-03,Maladie,Maladie,cdi,Bloc opératoire,Non défini,125801.0,14872.0
+2025-03,Maladie,Maladie,cdi,Information médicale,Non défini,8505.0,1134.0
+2025-03,Maladie,Maladie,cdi,Laboratoire,30-40 ans,92340.0,12312.0
+2025-03,Maladie,Maladie,cdi,Logistique,Moins de 20 ans,5940.0,792.0
+2025-03,Maladie,Maladie,cdi,Logistique,Non défini,2688.0,0.0
+2025-03,Maladie,Maladie,cdi,Médical,20-30 ans,10584.0,1350.0
+2025-03,Maladie,Maladie,cdi,Médical,30-40 ans,12609.0,1620.0
+2025-03,Maladie,Maladie,cdi,Médical,Non défini,27024.0,3542.0
+2025-03,Maladie,Maladie,cdi,Pharmacie,Non défini,5626.5,866.0
+2025-03,Maladie,Maladie,cdi,Psycho-social,Moins de 20 ans,2641.92,344.0
+2025-03,Maladie,Maladie,cdi,Psycho-social,Non défini,92340.0,12312.0
+2025-03,Maladie,Maladie,cdi,Pédiatrie/néonat,Non défini,2880.0,240.0
+2025-03,Maladie,Maladie,cdi,Rééducation,Non défini,8400.0,1120.0
+2025-03,Maladie,Maladie,cdi,Soins infirmiers,20-30 ans,25680.0,3328.0
+2025-03,Maladie,Maladie,cdi,Soins infirmiers,Non défini,112506.0,12359.0
+2025-03,Maladie,Maladie,cdi,Techniques/bâtiment,Non défini,2688.0,336.0
+2025-03,Événements familiaux,Décès,cdd,Soins infirmiers,50-60 ans,384.0,0.0
+2025-03,Événements familiaux,Décès,cdi,Administratif/médical,Non défini,3510.0,468.0
+2025-03,Événements familiaux,Décès,cdi,Bloc opératoire,Non défini,816.0,102.0
+2025-03,Événements familiaux,Décès,cdi,Médical,30-40 ans,3510.0,468.0
+2025-03,Événements familiaux,Décès,cdi,Médical,Non défini,3510.0,468.0
+2025-03,Événements familiaux,Déménagement,cdi,Administratif/médical,Non défini,3510.0,468.0
+2025-03,Événements familiaux,Déménagement,cdi,Médical,Non défini,1050.0,140.0
+2025-03,Événements familiaux,Enfant malade,cdd,Soins infirmiers,20-30 ans,1536.0,128.0
+2025-03,Événements familiaux,Enfant malade,cdd,Soins infirmiers,60 ans et plus,6480.0,864.0
+2025-03,Événements familiaux,Enfant malade,cdi,Bloc opératoire,30-40 ans,4968.0,414.0
+2025-03,Événements familiaux,Enfant malade,cdi,Bloc opératoire,Non défini,4968.0,414.0
+2025-03,Événements familiaux,Enfant malade,cdi,Médical,30-40 ans,3510.0,468.0
+2025-03,Événements familiaux,Enfant malade,cdi,Médical,Non défini,3510.0,468.0
+2025-03,Événements familiaux,Enfant malade,cdi,Pharmacie,Non défini,1755.0,520.0
+2025-03,Événements familiaux,Enfant malade,cdi,Rééducation,Non défini,3360.0,448.0
+2025-03,Événements familiaux,Enfant malade,cdi,Soins infirmiers,Non défini,5424.0,560.0
+2025-03,Événements familiaux,Mariage,cdi,Pharmacie,Non défini,544.0,68.0
+2025-03,Événements familiaux,Mariage,cdi,Soins infirmiers,20-30 ans,23760.0,3168.0
+2025-03,Événements familiaux,Mariage,cdi,Soins infirmiers,Non défini,11880.0,1584.0
+2025-04,Absences non payées,Divers,cdi,Administratif/médical,Non défini,4335.0,578.0
+2025-04,Accidentologie,Accident de travail,cdd,Médical,20-30 ans,2448.0,306.0
+2025-04,Accidentologie,Accident de travail,cdd,Médical,30-40 ans,2448.0,306.0
+2025-04,Accidentologie,Accident de travail,cdd,Techniques/bâtiment,40-50 ans,660.48,86.0
+2025-04,Accidentologie,Accident de travail,cdi,Administratif/médical,20-30 ans,11424.0,1428.0
+2025-04,Accidentologie,Accident de travail,cdi,Bloc opératoire,30-40 ans,2208.0,184.0
+2025-04,Accidentologie,Accident de travail,cdi,Bloc opératoire,Non défini,13632.0,1612.0
+2025-04,Accidentologie,Accident de travail,cdi,Information médicale,Non défini,1147.5,153.0
+2025-04,Accidentologie,Accident de travail,cdi,Médical,20-30 ans,3978.0,510.0
+2025-04,Accidentologie,Accident de travail,cdi,Médical,30-40 ans,4105.5,527.0
+2025-04,Accidentologie,Accident de travail,cdi,Médical,Non défini,6160.5,801.0
+2025-04,Accidentologie,Accident de travail,cdi,Psycho-social,Moins de 20 ans,660.48,86.0
+2025-04,Accidentologie,Accident de travail,cdi,Rééducation,Non défini,1680.0,224.0
+2025-04,Accidentologie,Accident de travail,cdi,Soins infirmiers,20-30 ans,960.0,80.0
+2025-04,Accidentologie,Accident de travail,cdi,Soins infirmiers,Non défini,480.0,40.0
+2025-04,Accidentologie,Accident de travail,cdi,Techniques/bâtiment,Non défini,896.0,112.0
+2025-04,Accidentologie,Maladie professionnelle,cdd,Soins infirmiers,20-30 ans,768.0,64.0
+2025-04,Aucune,Aucune,apprenti,Administratif,20-30 ans,60.0,0.0
+2025-04,Aucune,Aucune,apprenti,Bloc opératoire,20-30 ans,367.0,31.0
+2025-04,Aucune,Aucune,apprenti,Hygiène/Hôtellerie,20-30 ans,130.0,13.0
+2025-04,Aucune,Aucune,apprenti,Laboratoire,20-30 ans,64.0,0.0
+2025-04,Aucune,Aucune,apprenti,Logistique,20-30 ans,127.5,17.0
+2025-04,Aucune,Aucune,apprenti,Médical,20-30 ans,149.2,15.0
+2025-04,Aucune,Aucune,apprenti,Soins infirmiers,20-30 ans,464.5,34.0
+2025-04,Aucune,Aucune,apprenti,Sécurité,20-30 ans,100.0,0.0
+2025-04,Aucune,Aucune,cdd,Administratif,20-30 ans,690.5,71.0
+2025-04,Aucune,Aucune,cdd,Administratif,30-40 ans,959.5,91.0
+2025-04,Aucune,Aucune,cdd,Administratif,40-50 ans,907.5,99.0
+2025-04,Aucune,Aucune,cdd,Administratif,50-60 ans,232.5,31.0
+2025-04,Aucune,Aucune,cdd,Administratif,60 ans et plus,240.0,32.0
+2025-04,Aucune,Aucune,cdd,Administratif,Moins de 20 ans,127.5,17.0
+2025-04,Aucune,Aucune,cdd,Administratif/médical,20-30 ans,255.0,34.0
+2025-04,Aucune,Aucune,cdd,Administratif/médical,30-40 ans,127.5,17.0
+2025-04,Aucune,Aucune,cdd,Administratif/médical,40-50 ans,232.5,31.0
+2025-04,Aucune,Aucune,cdd,Administratif/médical,60 ans et plus,127.5,17.0
+2025-04,Aucune,Aucune,cdd,Biomédical,20-30 ans,272.0,17.0
+2025-04,Aucune,Aucune,cdd,Bloc opératoire,20-30 ans,1044.0,103.0
+2025-04,Aucune,Aucune,cdd,Bloc opératoire,30-40 ans,112.5,15.0
+2025-04,Aucune,Aucune,cdd,Bloc opératoire,40-50 ans,894.5,82.0
+2025-04,Aucune,Aucune,cdd,Bloc opératoire,50-60 ans,643.0,75.0
+2025-04,Aucune,Aucune,cdd,Bloc opératoire,60 ans et plus,263.5,0.0
+2025-04,Aucune,Aucune,cdd,Direction,40-50 ans,136.0,17.0
+2025-04,Aucune,Aucune,cdd,Hygiène/Hôtellerie,40-50 ans,60.0,0.0
+2025-04,Aucune,Aucune,cdd,Hygiène/Hôtellerie,50-60 ans,130.0,0.0
+2025-04,Aucune,Aucune,cdd,Imagerie,20-30 ans,407.18,34.0
+2025-04,Aucune,Aucune,cdd,Imagerie,30-40 ans,208.0,8.0
+2025-04,Aucune,Aucune,cdd,Imagerie,40-50 ans,100.8,8.0
+2025-04,Aucune,Aucune,cdd,Imagerie,50-60 ans,127.5,17.0
+2025-04,Aucune,Aucune,cdd,Imagerie,60 ans et plus,105.6,1.0
+2025-04,Aucune,Aucune,cdd,Imagerie,Moins de 20 ans,64.0,8.0
+2025-04,Aucune,Aucune,cdd,Information médicale,20-30 ans,127.5,17.0
+2025-04,Aucune,Aucune,cdd,Information médicale,40-50 ans,343.5,40.0
+2025-04,Aucune,Aucune,cdd,Information médicale,60 ans et plus,127.5,17.0
+2025-04,Aucune,Aucune,cdd,Juridique,30-40 ans,136.0,17.0
+2025-04,Aucune,Aucune,cdd,Laboratoire,20-30 ans,323.5,42.0
+2025-04,Aucune,Aucune,cdd,Laboratoire,30-40 ans,369.0,47.0
+2025-04,Aucune,Aucune,cdd,Laboratoire,40-50 ans,328.5,31.0
+2025-04,Aucune,Aucune,cdd,Laboratoire,50-60 ans,187.5,25.0
+2025-04,Aucune,Aucune,cdd,Logistique,20-30 ans,260.0,0.0
+2025-04,Aucune,Aucune,cdd,Logistique,30-40 ans,187.5,17.0
+2025-04,Aucune,Aucune,cdd,Logistique,Moins de 20 ans,127.5,17.0
+2025-04,Aucune,Aucune,cdd,Médical,20-30 ans,586.0,47.0
+2025-04,Aucune,Aucune,cdd,Médical,30-40 ans,643.8,68.0
+2025-04,Aucune,Aucune,cdd,Médical,40-50 ans,904.6,82.0
+2025-04,Aucune,Aucune,cdd,Médical,50-60 ans,1120.0,119.0
+2025-04,Aucune,Aucune,cdd,Médical,60 ans et plus,255.0,34.0
+2025-04,Aucune,Aucune,cdd,Pharmacie,20-30 ans,360.0,31.0
+2025-04,Aucune,Aucune,cdd,Pharmacie,30-40 ans,200.0,0.0
+2025-04,Aucune,Aucune,cdd,Pharmacie,40-50 ans,105.0,14.0
+2025-04,Aucune,Aucune,cdd,Pharmacie,Moins de 20 ans,9.6,0.0
+2025-04,Aucune,Aucune,cdd,Psycho-social,40-50 ans,187.5,17.0
+2025-04,Aucune,Aucune,cdd,Pédiatrie/néonat,20-30 ans,9.6,1.0
+2025-04,Aucune,Aucune,cdd,Pédiatrie/néonat,Moins de 20 ans,127.5,17.0
+2025-04,Aucune,Aucune,cdd,Qualité,20-30 ans,216.0,27.0
+2025-04,Aucune,Aucune,cdd,Qualité,Moins de 20 ans,136.0,17.0
+2025-04,Aucune,Aucune,cdd,Recherche,30-40 ans,272.0,34.0
+2025-04,Aucune,Aucune,cdd,Rééducation,20-30 ans,127.5,17.0
+2025-04,Aucune,Aucune,cdd,Rééducation,50-60 ans,127.5,17.0
+2025-04,Aucune,Aucune,cdd,Rééducation,60 ans et plus,232.5,31.0
+2025-04,Aucune,Aucune,cdd,Rééducation,Moins de 20 ans,105.0,14.0
+2025-04,Aucune,Aucune,cdd,Soins infirmiers,20-30 ans,2770.5,267.0
+2025-04,Aucune,Aucune,cdd,Soins infirmiers,30-40 ans,1370.68,110.0
+2025-04,Aucune,Aucune,cdd,Soins infirmiers,40-50 ans,1127.5,89.0
+2025-04,Aucune,Aucune,cdd,Soins infirmiers,50-60 ans,1527.5,121.0
+2025-04,Aucune,Aucune,cdd,Soins infirmiers,60 ans et plus,505.0,38.0
+2025-04,Aucune,Aucune,cdd,Soins infirmiers,Moins de 20 ans,449.5,25.0
+2025-04,Aucune,Aucune,cdd,Sécurité,20-30 ans,136.0,0.0
+2025-04,Aucune,Aucune,cdd,Sécurité,60 ans et plus,100.0,0.0
+2025-04,Aucune,Aucune,cdd,Techniques/bâtiment,20-30 ans,141.9,18.0
+2025-04,Aucune,Aucune,cdd,Techniques/bâtiment,40-50 ans,255.0,34.0
+2025-04,Aucune,Aucune,cdi,Administratif,20-30 ans,3287.0,311.0
+2025-04,Aucune,Aucune,cdi,Administratif,30-40 ans,656.5,87.0
+2025-04,Aucune,Aucune,cdi,Administratif,40-50 ans,382.5,51.0
+2025-04,Aucune,Aucune,cdi,Administratif,Moins de 20 ans,331.6,42.0
+2025-04,Aucune,Aucune,cdi,Administratif,Non défini,8643.5,878.0
+2025-04,Aucune,Aucune,cdi,Administratif/médical,20-30 ans,382.5,51.0
+2025-04,Aucune,Aucune,cdi,Administratif/médical,30-40 ans,112.5,15.0
+2025-04,Aucune,Aucune,cdi,Administratif/médical,Moins de 20 ans,255.0,17.0
+2025-04,Aucune,Aucune,cdi,Administratif/médical,Non défini,1755.0,229.0
+2025-04,Aucune,Aucune,cdi,Biomédical,20-30 ans,839.5,67.0
+2025-04,Aucune,Aucune,cdi,Biomédical,30-40 ans,19.2,2.0
+2025-04,Aucune,Aucune,cdi,Biomédical,Non défini,1320.0,108.0
+2025-04,Aucune,Aucune,cdi,Bloc opératoire,20-30 ans,2133.1,194.0
+2025-04,Aucune,Aucune,cdi,Bloc opératoire,30-40 ans,437.6,62.0
+2025-04,Aucune,Aucune,cdi,Bloc opératoire,40-50 ans,112.5,15.0
+2025-04,Aucune,Aucune,cdi,Bloc opératoire,Moins de 20 ans,866.5,96.0
+2025-04,Aucune,Aucune,cdi,Bloc opératoire,Non défini,9713.6,900.0
+2025-04,Aucune,Aucune,cdi,Direction,Non défini,640.0,65.0
+2025-04,Aucune,Aucune,cdi,Hygiène/Hôtellerie,20-30 ans,424.5,33.0
+2025-04,Aucune,Aucune,cdi,Hygiène/Hôtellerie,30-40 ans,130.0,13.0
+2025-04,Aucune,Aucune,cdi,Hygiène/Hôtellerie,Moins de 20 ans,130.0,0.0
+2025-04,Aucune,Aucune,cdi,Hygiène/Hôtellerie,Non défini,1490.0,97.0
+2025-04,Aucune,Aucune,cdi,Imagerie,20-30 ans,806.5,84.0
+2025-04,Aucune,Aucune,cdi,Imagerie,30-40 ans,464.5,42.0
+2025-04,Aucune,Aucune,cdi,Imagerie,40-50 ans,165.9,4.0
+2025-04,Aucune,Aucune,cdi,Imagerie,Moins de 20 ans,160.0,8.0
+2025-04,Aucune,Aucune,cdi,Imagerie,Non défini,2535.0,194.0
+2025-04,Aucune,Aucune,cdi,Information médicale,20-30 ans,363.5,59.0
+2025-04,Aucune,Aucune,cdi,Information médicale,30-40 ans,136.0,17.0
+2025-04,Aucune,Aucune,cdi,Information médicale,Non défini,1772.0,238.0
+2025-04,Aucune,Aucune,cdi,Juridique,20-30 ans,96.0,8.0
+2025-04,Aucune,Aucune,cdi,Juridique,Non défini,272.0,34.0
+2025-04,Aucune,Aucune,cdi,Laboratoire,20-30 ans,1403.0,178.0
+2025-04,Aucune,Aucune,cdi,Laboratoire,30-40 ans,360.0,0.0
+2025-04,Aucune,Aucune,cdi,Laboratoire,40-50 ans,223.5,17.0
+2025-04,Aucune,Aucune,cdi,Laboratoire,Moins de 20 ans,114.6,0.0
+2025-04,Aucune,Aucune,cdi,Laboratoire,Non défini,4206.1,316.0
+2025-04,Aucune,Aucune,cdi,Logistique,20-30 ans,936.5,118.0
+2025-04,Aucune,Aucune,cdi,Logistique,Moins de 20 ans,105.0,14.0
+2025-04,Aucune,Aucune,cdi,Logistique,Non défini,2126.0,248.0
+2025-04,Aucune,Aucune,cdi,Maïeutique,20-30 ans,9.6,0.0
+2025-04,Aucune,Aucune,cdi,Maïeutique,Non défini,864.0,72.0
+2025-04,Aucune,Aucune,cdi,Médical,20-30 ans,3895.58,412.0
+2025-04,Aucune,Aucune,cdi,Médical,30-40 ans,1628.4,206.0
+2025-04,Aucune,Aucune,cdi,Médical,40-50 ans,255.0,34.0
+2025-04,Aucune,Aucune,cdi,Médical,Moins de 20 ans,316.0,31.0
+2025-04,Aucune,Aucune,cdi,Médical,Non défini,13735.44,1422.0
+2025-04,Aucune,Aucune,cdi,Pharmacie,20-30 ans,634.0,67.0
+2025-04,Aucune,Aucune,cdi,Pharmacie,Moins de 20 ans,645.18,85.0
+2025-04,Aucune,Aucune,cdi,Pharmacie,Non défini,4451.5,472.0
+2025-04,Aucune,Aucune,cdi,Psycho-social,20-30 ans,127.5,17.0
+2025-04,Aucune,Aucune,cdi,Psycho-social,Non défini,862.5,90.0
+2025-04,Aucune,Aucune,cdi,Pédiatrie/néonat,20-30 ans,223.5,17.0
+2025-04,Aucune,Aucune,cdi,Pédiatrie/néonat,30-40 ans,96.0,8.0
+2025-04,Aucune,Aucune,cdi,Pédiatrie/néonat,Non défini,288.0,8.0
+2025-04,Aucune,Aucune,cdi,Qualité,20-30 ans,136.0,17.0
+2025-04,Aucune,Aucune,cdi,Qualité,Moins de 20 ans,136.0,17.0
+2025-04,Aucune,Aucune,cdi,Qualité,Non défini,832.0,73.0
+2025-04,Aucune,Aucune,cdi,Recherche,20-30 ans,263.5,17.0
+2025-04,Aucune,Aucune,cdi,Recherche,30-40 ans,136.0,0.0
+2025-04,Aucune,Aucune,cdi,Recherche,Moins de 20 ans,192.0,8.0
+2025-04,Aucune,Aucune,cdi,Recherche,Non défini,1288.0,113.0
+2025-04,Aucune,Aucune,cdi,Rééducation,20-30 ans,823.0,90.0
+2025-04,Aucune,Aucune,cdi,Rééducation,Non défini,2280.0,220.0
+2025-04,Aucune,Aucune,cdi,Soins infirmiers,20-30 ans,5000.0,448.0
+2025-04,Aucune,Aucune,cdi,Soins infirmiers,30-40 ans,2209.6,178.0
+2025-04,Aucune,Aucune,cdi,Soins infirmiers,40-50 ans,728.0,46.0
+2025-04,Aucune,Aucune,cdi,Soins infirmiers,Moins de 20 ans,1208.5,97.0
+2025-04,Aucune,Aucune,cdi,Soins infirmiers,Non défini,25108.92,1999.0
+2025-04,Aucune,Aucune,cdi,Sécurité,20-30 ans,491.0,34.0
+2025-04,Aucune,Aucune,cdi,Sécurité,Non défini,658.0,29.0
+2025-04,Aucune,Aucune,cdi,Techniques/bâtiment,20-30 ans,376.6,49.0
+2025-04,Aucune,Aucune,cdi,Techniques/bâtiment,Moins de 20 ans,137.1,17.0
+2025-04,Aucune,Aucune,cdi,Techniques/bâtiment,Non défini,949.98,119.0
+2025-04,Autres,Formation,cdi,Soins infirmiers,Non défini,765.0,102.0
+2025-04,Maladie,Longue maladie,cdi,Médical,30-40 ans,1657.5,221.0
+2025-04,Maladie,Longue maladie,cdi,Médical,Non défini,1657.5,221.0
+2025-04,Maladie,Maladie,cdd,Logistique,30-40 ans,5610.0,748.0
+2025-04,Maladie,Maladie,cdd,Médical,20-30 ans,7344.0,918.0
+2025-04,Maladie,Maladie,cdd,Médical,30-40 ans,7344.0,918.0
+2025-04,Maladie,Maladie,cdd,Soins infirmiers,20-30 ans,4608.0,384.0
+2025-04,Maladie,Maladie,cdd,Soins infirmiers,60 ans et plus,12240.0,1632.0
+2025-04,Maladie,Maladie,cdd,Techniques/bâtiment,40-50 ans,2641.92,344.0
+2025-04,Maladie,Maladie,cdi,Administratif,Non défini,8920.0,1136.0
+2025-04,Maladie,Maladie,cdi,Administratif/médical,20-30 ans,45696.0,5712.0
+2025-04,Maladie,Maladie,cdi,Administratif/médical,Non défini,14280.0,1904.0
+2025-04,Maladie,Maladie,cdi,Bloc opératoire,20-30 ans,36382.5,4275.0
+2025-04,Maladie,Maladie,cdi,Bloc opératoire,30-40 ans,13248.0,1104.0
+2025-04,Maladie,Maladie,cdi,Bloc opératoire,Non défini,122142.5,14539.0
+2025-04,Maladie,Maladie,cdi,Information médicale,Non défini,8032.5,1071.0
+2025-04,Maladie,Maladie,cdi,Laboratoire,30-40 ans,87210.0,11628.0
+2025-04,Maladie,Maladie,cdi,Logistique,Moins de 20 ans,5610.0,748.0
+2025-04,Maladie,Maladie,cdi,Logistique,Non défini,2688.0,0.0
+2025-04,Maladie,Maladie,cdi,Médical,20-30 ans,10404.0,1326.0
+2025-04,Maladie,Maladie,cdi,Médical,30-40 ans,12316.5,1581.0
+2025-04,Maladie,Maladie,cdi,Médical,Non défini,25989.0,3404.0
+2025-04,Maladie,Maladie,cdi,Pharmacie,Non défini,5446.5,855.0
+2025-04,Maladie,Maladie,cdi,Psycho-social,Moins de 20 ans,2641.92,344.0
+2025-04,Maladie,Maladie,cdi,Psycho-social,Non défini,87210.0,11628.0
+2025-04,Maladie,Maladie,cdi,Pédiatrie/néonat,Non défini,2880.0,240.0
+2025-04,Maladie,Maladie,cdi,Rééducation,Non défini,8400.0,1120.0
+2025-04,Maladie,Maladie,cdi,Soins infirmiers,20-30 ans,24360.0,3152.0
+2025-04,Maladie,Maladie,cdi,Soins infirmiers,Non défini,108333.0,11879.0
+2025-04,Maladie,Maladie,cdi,Techniques/bâtiment,Non défini,2688.0,336.0
+2025-04,Événements familiaux,Décès,cdd,Soins infirmiers,50-60 ans,384.0,0.0
+2025-04,Événements familiaux,Décès,cdi,Administratif/médical,Non défini,3315.0,442.0
+2025-04,Événements familiaux,Décès,cdi,Bloc opératoire,Non défini,816.0,102.0
+2025-04,Événements familiaux,Décès,cdi,Médical,30-40 ans,3315.0,442.0
+2025-04,Événements familiaux,Décès,cdi,Médical,Non défini,3315.0,442.0
+2025-04,Événements familiaux,Déménagement,cdi,Administratif/médical,Non défini,3315.0,442.0
+2025-04,Événements familiaux,Déménagement,cdi,Médical,Non défini,1050.0,140.0
+2025-04,Événements familiaux,Enfant malade,cdd,Soins infirmiers,20-30 ans,1536.0,128.0
+2025-04,Événements familiaux,Enfant malade,cdd,Soins infirmiers,60 ans et plus,6120.0,816.0
+2025-04,Événements familiaux,Enfant malade,cdi,Bloc opératoire,30-40 ans,4416.0,368.0
+2025-04,Événements familiaux,Enfant malade,cdi,Bloc opératoire,Non défini,4416.0,368.0
+2025-04,Événements familiaux,Enfant malade,cdi,Médical,30-40 ans,3315.0,442.0
+2025-04,Événements familiaux,Enfant malade,cdi,Médical,Non défini,3315.0,442.0
+2025-04,Événements familiaux,Enfant malade,cdi,Pharmacie,Non défini,1560.0,520.0
+2025-04,Événements familiaux,Enfant malade,cdi,Rééducation,Non défini,3360.0,448.0
+2025-04,Événements familiaux,Enfant malade,cdi,Soins infirmiers,Non défini,5304.0,544.0
+2025-04,Événements familiaux,Mariage,cdi,Pharmacie,Non défini,544.0,68.0
+2025-04,Événements familiaux,Mariage,cdi,Soins infirmiers,20-30 ans,22440.0,2992.0
+2025-04,Événements familiaux,Mariage,cdi,Soins infirmiers,Non défini,11220.0,1496.0
+2025-05,Absences non payées,Divers,cdi,Administratif/médical,Non défini,4590.0,612.0
+2025-05,Accidentologie,Accident de travail,cdd,Médical,20-30 ans,2160.0,270.0
+2025-05,Accidentologie,Accident de travail,cdd,Médical,30-40 ans,2160.0,270.0
+2025-05,Accidentologie,Accident de travail,cdd,Techniques/bâtiment,40-50 ans,660.48,86.0
+2025-05,Accidentologie,Accident de travail,cdi,Administratif/médical,20-30 ans,10080.0,1260.0
+2025-05,Accidentologie,Accident de travail,cdi,Bloc opératoire,30-40 ans,2208.0,184.0
+2025-05,Accidentologie,Accident de travail,cdi,Bloc opératoire,Non défini,12288.0,1444.0
+2025-05,Accidentologie,Accident de travail,cdi,Information médicale,Non défini,1215.0,162.0
+2025-05,Accidentologie,Accident de travail,cdi,Médical,20-30 ans,3780.0,486.0
+2025-05,Accidentologie,Accident de travail,cdi,Médical,30-40 ans,3915.0,504.0
+2025-05,Accidentologie,Accident de travail,cdi,Médical,Non défini,6060.0,790.0
+2025-05,Accidentologie,Accident de travail,cdi,Psycho-social,Moins de 20 ans,660.48,86.0
+2025-05,Accidentologie,Accident de travail,cdi,Rééducation,Non défini,1680.0,224.0
+2025-05,Accidentologie,Accident de travail,cdi,Soins infirmiers,20-30 ans,1200.0,100.0
+2025-05,Accidentologie,Accident de travail,cdi,Soins infirmiers,Non défini,600.0,50.0
+2025-05,Accidentologie,Accident de travail,cdi,Techniques/bâtiment,Non défini,768.0,96.0
+2025-05,Accidentologie,Maladie professionnelle,cdd,Soins infirmiers,20-30 ans,960.0,80.0
+2025-05,Aucune,Aucune,apprenti,Administratif,20-30 ans,67.5,0.0
+2025-05,Aucune,Aucune,apprenti,Bloc opératoire,20-30 ans,366.0,30.0
+2025-05,Aucune,Aucune,apprenti,Hygiène/Hôtellerie,20-30 ans,140.0,14.0
+2025-05,Aucune,Aucune,apprenti,Laboratoire,20-30 ans,56.0,0.0
+2025-05,Aucune,Aucune,apprenti,Logistique,20-30 ans,135.0,18.0
+2025-05,Aucune,Aucune,apprenti,Médical,20-30 ans,159.2,16.0
+2025-05,Aucune,Aucune,apprenti,Soins infirmiers,20-30 ans,468.0,33.0
+2025-05,Aucune,Aucune,apprenti,Sécurité,20-30 ans,100.0,0.0
+2025-05,Aucune,Aucune,cdd,Administratif,20-30 ans,690.0,72.0
+2025-05,Aucune,Aucune,cdd,Administratif,30-40 ans,1005.0,97.0
+2025-05,Aucune,Aucune,cdd,Administratif,40-50 ans,952.5,104.0
+2025-05,Aucune,Aucune,cdd,Administratif,50-60 ans,240.0,32.0
+2025-05,Aucune,Aucune,cdd,Administratif,60 ans et plus,255.0,36.0
+2025-05,Aucune,Aucune,cdd,Administratif,Moins de 20 ans,135.0,18.0
+2025-05,Aucune,Aucune,cdd,Administratif/médical,20-30 ans,270.0,36.0
+2025-05,Aucune,Aucune,cdd,Administratif/médical,30-40 ans,135.0,18.0
+2025-05,Aucune,Aucune,cdd,Administratif/médical,40-50 ans,240.0,32.0
+2025-05,Aucune,Aucune,cdd,Administratif/médical,60 ans et plus,135.0,18.0
+2025-05,Aucune,Aucune,cdd,Biomédical,20-30 ans,240.0,15.0
+2025-05,Aucune,Aucune,cdd,Bloc opératoire,20-30 ans,1061.0,101.0
+2025-05,Aucune,Aucune,cdd,Bloc opératoire,30-40 ans,120.0,18.0
+2025-05,Aucune,Aucune,cdd,Bloc opératoire,40-50 ans,921.0,85.0
+2025-05,Aucune,Aucune,cdd,Bloc opératoire,50-60 ans,666.0,77.0
+2025-05,Aucune,Aucune,cdd,Bloc opératoire,60 ans et plus,255.0,0.0
+2025-05,Aucune,Aucune,cdd,Direction,40-50 ans,120.0,15.0
+2025-05,Aucune,Aucune,cdd,Hygiène/Hôtellerie,40-50 ans,60.0,0.0
+2025-05,Aucune,Aucune,cdd,Hygiène/Hôtellerie,50-60 ans,140.0,0.0
+2025-05,Aucune,Aucune,cdd,Imagerie,20-30 ans,382.68,33.0
+2025-05,Aucune,Aucune,cdd,Imagerie,30-40 ans,216.0,10.0
+2025-05,Aucune,Aucune,cdd,Imagerie,40-50 ans,124.8,10.0
+2025-05,Aucune,Aucune,cdd,Imagerie,50-60 ans,135.0,18.0
+2025-05,Aucune,Aucune,cdd,Imagerie,60 ans et plus,129.6,1.0
+2025-05,Aucune,Aucune,cdd,Imagerie,Moins de 20 ans,56.0,7.0
+2025-05,Aucune,Aucune,cdd,Information médicale,20-30 ans,135.0,18.0
+2025-05,Aucune,Aucune,cdd,Information médicale,40-50 ans,367.0,42.0
+2025-05,Aucune,Aucune,cdd,Information médicale,60 ans et plus,135.0,18.0
+2025-05,Aucune,Aucune,cdd,Juridique,30-40 ans,120.0,15.0
+2025-05,Aucune,Aucune,cdd,Laboratoire,20-30 ans,315.0,41.0
+2025-05,Aucune,Aucune,cdd,Laboratoire,30-40 ans,337.0,43.0
+2025-05,Aucune,Aucune,cdd,Laboratoire,40-50 ans,348.0,32.0
+2025-05,Aucune,Aucune,cdd,Laboratoire,50-60 ans,195.0,26.0
+2025-05,Aucune,Aucune,cdd,Logistique,20-30 ans,280.0,0.0
+2025-05,Aucune,Aucune,cdd,Logistique,30-40 ans,195.0,18.0
+2025-05,Aucune,Aucune,cdd,Logistique,Moins de 20 ans,135.0,18.0
+2025-05,Aucune,Aucune,cdd,Médical,20-30 ans,635.0,50.0
+2025-05,Aucune,Aucune,cdd,Médical,30-40 ans,673.8,71.0
+2025-05,Aucune,Aucune,cdd,Médical,40-50 ans,959.6,87.0
+2025-05,Aucune,Aucune,cdd,Médical,50-60 ans,1180.0,126.0
+2025-05,Aucune,Aucune,cdd,Médical,60 ans et plus,270.0,36.0
+2025-05,Aucune,Aucune,cdd,Pharmacie,20-30 ans,375.0,32.0
+2025-05,Aucune,Aucune,cdd,Pharmacie,30-40 ans,200.0,0.0
+2025-05,Aucune,Aucune,cdd,Pharmacie,40-50 ans,105.0,14.0
+2025-05,Aucune,Aucune,cdd,Pharmacie,Moins de 20 ans,9.6,0.0
+2025-05,Aucune,Aucune,cdd,Psycho-social,40-50 ans,202.5,18.0
+2025-05,Aucune,Aucune,cdd,Pédiatrie/néonat,20-30 ans,9.6,1.0
+2025-05,Aucune,Aucune,cdd,Pédiatrie/néonat,Moins de 20 ans,135.0,18.0
+2025-05,Aucune,Aucune,cdd,Qualité,20-30 ans,192.0,24.0
+2025-05,Aucune,Aucune,cdd,Qualité,Moins de 20 ans,120.0,15.0
+2025-05,Aucune,Aucune,cdd,Recherche,30-40 ans,240.0,30.0
+2025-05,Aucune,Aucune,cdd,Rééducation,20-30 ans,135.0,18.0
+2025-05,Aucune,Aucune,cdd,Rééducation,50-60 ans,135.0,18.0
+2025-05,Aucune,Aucune,cdd,Rééducation,60 ans et plus,240.0,32.0
+2025-05,Aucune,Aucune,cdd,Rééducation,Moins de 20 ans,105.0,14.0
+2025-05,Aucune,Aucune,cdd,Soins infirmiers,20-30 ans,3039.0,291.0
+2025-05,Aucune,Aucune,cdd,Soins infirmiers,30-40 ans,1517.18,116.0
+2025-05,Aucune,Aucune,cdd,Soins infirmiers,40-50 ans,1319.0,103.0
+2025-05,Aucune,Aucune,cdd,Soins infirmiers,50-60 ans,1727.0,136.0
+2025-05,Aucune,Aucune,cdd,Soins infirmiers,60 ans et plus,561.0,42.0
+2025-05,Aucune,Aucune,cdd,Soins infirmiers,Moins de 20 ans,503.0,27.0
+2025-05,Aucune,Aucune,cdd,Sécurité,20-30 ans,120.0,0.0
+2025-05,Aucune,Aucune,cdd,Sécurité,60 ans et plus,100.0,0.0
+2025-05,Aucune,Aucune,cdd,Techniques/bâtiment,20-30 ans,149.4,19.0
+2025-05,Aucune,Aucune,cdd,Techniques/bâtiment,40-50 ans,270.0,36.0
+2025-05,Aucune,Aucune,cdi,Administratif,20-30 ans,3281.0,310.0
+2025-05,Aucune,Aucune,cdi,Administratif,30-40 ans,671.0,89.0
+2025-05,Aucune,Aucune,cdi,Administratif,40-50 ans,405.0,54.0
+2025-05,Aucune,Aucune,cdi,Administratif,Moins de 20 ans,315.6,40.0
+2025-05,Aucune,Aucune,cdi,Administratif,Non défini,8632.5,880.0
+2025-05,Aucune,Aucune,cdi,Administratif/médical,20-30 ans,405.0,54.0
+2025-05,Aucune,Aucune,cdi,Administratif/médical,30-40 ans,120.0,18.0
+2025-05,Aucune,Aucune,cdi,Administratif/médical,Moins de 20 ans,270.0,18.0
+2025-05,Aucune,Aucune,cdi,Administratif/médical,Non défini,1852.5,244.0
+2025-05,Aucune,Aucune,cdi,Biomédical,20-30 ans,831.0,68.0
+2025-05,Aucune,Aucune,cdi,Biomédical,30-40 ans,19.2,2.0
+2025-05,Aucune,Aucune,cdi,Biomédical,Non défini,1168.0,96.0
+2025-05,Aucune,Aucune,cdi,Bloc opératoire,20-30 ans,2273.1,202.0
+2025-05,Aucune,Aucune,cdi,Bloc opératoire,30-40 ans,413.1,56.0
+2025-05,Aucune,Aucune,cdi,Bloc opératoire,40-50 ans,120.0,18.0
+2025-05,Aucune,Aucune,cdi,Bloc opératoire,Moins de 20 ans,928.5,97.0
+2025-05,Aucune,Aucune,cdi,Bloc opératoire,Non défini,10055.1,921.0
+2025-05,Aucune,Aucune,cdi,Direction,Non défini,568.0,57.0
+2025-05,Aucune,Aucune,cdi,Hygiène/Hôtellerie,20-30 ans,432.0,34.0
+2025-05,Aucune,Aucune,cdi,Hygiène/Hôtellerie,30-40 ans,140.0,14.0
+2025-05,Aucune,Aucune,cdi,Hygiène/Hôtellerie,Moins de 20 ans,140.0,0.0
+2025-05,Aucune,Aucune,cdi,Hygiène/Hôtellerie,Non défini,1580.0,102.0
+2025-05,Aucune,Aucune,cdi,Imagerie,20-30 ans,873.0,88.0
+2025-05,Aucune,Aucune,cdi,Imagerie,30-40 ans,480.0,43.0
+2025-05,Aucune,Aucune,cdi,Imagerie,40-50 ans,173.4,4.0
+2025-05,Aucune,Aucune,cdi,Imagerie,Moins de 20 ans,176.0,7.0
+2025-05,Aucune,Aucune,cdi,Imagerie,Non défini,2618.0,193.0
+2025-05,Aucune,Aucune,cdi,Information médicale,20-30 ans,354.5,55.0
+2025-05,Aucune,Aucune,cdi,Information médicale,30-40 ans,120.0,15.0
+2025-05,Aucune,Aucune,cdi,Information médicale,Non défini,1767.0,234.0
+2025-05,Aucune,Aucune,cdi,Juridique,20-30 ans,108.0,9.0
+2025-05,Aucune,Aucune,cdi,Juridique,Non défini,240.0,30.0
+2025-05,Aucune,Aucune,cdi,Laboratoire,20-30 ans,1409.5,173.0
+2025-05,Aucune,Aucune,cdi,Laboratoire,30-40 ans,375.0,0.0
+2025-05,Aucune,Aucune,cdi,Laboratoire,40-50 ans,243.0,18.0
+2025-05,Aucune,Aucune,cdi,Laboratoire,Moins de 20 ans,114.6,0.0
+2025-05,Aucune,Aucune,cdi,Laboratoire,Non défini,4450.1,321.0
+2025-05,Aucune,Aucune,cdi,Logistique,20-30 ans,951.0,119.0
+2025-05,Aucune,Aucune,cdi,Logistique,Moins de 20 ans,105.0,14.0
+2025-05,Aucune,Aucune,cdi,Logistique,Non défini,2136.0,251.0
+2025-05,Aucune,Aucune,cdi,Maïeutique,20-30 ans,9.6,0.0
+2025-05,Aucune,Aucune,cdi,Maïeutique,Non défini,1044.0,87.0
+2025-05,Aucune,Aucune,cdi,Médical,20-30 ans,4132.08,434.0
+2025-05,Aucune,Aucune,cdi,Médical,30-40 ans,1725.9,218.0
+2025-05,Aucune,Aucune,cdi,Médical,40-50 ans,270.0,36.0
+2025-05,Aucune,Aucune,cdi,Médical,Moins de 20 ans,300.0,29.0
+2025-05,Aucune,Aucune,cdi,Médical,Non défini,14399.44,1486.0
+2025-05,Aucune,Aucune,cdi,Pharmacie,20-30 ans,656.0,69.0
+2025-05,Aucune,Aucune,cdi,Pharmacie,Moins de 20 ans,682.68,90.0
+2025-05,Aucune,Aucune,cdi,Pharmacie,Non défini,4347.0,464.0
+2025-05,Aucune,Aucune,cdi,Psycho-social,20-30 ans,135.0,18.0
+2025-05,Aucune,Aucune,cdi,Psycho-social,Non défini,892.5,92.0
+2025-05,Aucune,Aucune,cdi,Pédiatrie/néonat,20-30 ans,243.0,18.0
+2025-05,Aucune,Aucune,cdi,Pédiatrie/néonat,30-40 ans,120.0,10.0
+2025-05,Aucune,Aucune,cdi,Pédiatrie/néonat,Non défini,348.0,10.0
+2025-05,Aucune,Aucune,cdi,Qualité,20-30 ans,120.0,15.0
+2025-05,Aucune,Aucune,cdi,Qualité,Moins de 20 ans,120.0,15.0
+2025-05,Aucune,Aucune,cdi,Qualité,Non défini,736.0,65.0
+2025-05,Aucune,Aucune,cdi,Recherche,20-30 ans,255.0,15.0
+2025-05,Aucune,Aucune,cdi,Recherche,30-40 ans,120.0,0.0
+2025-05,Aucune,Aucune,cdi,Recherche,Moins de 20 ans,216.0,9.0
+2025-05,Aucune,Aucune,cdi,Recherche,Non défini,1191.0,104.0
+2025-05,Aucune,Aucune,cdi,Rééducation,20-30 ans,861.0,96.0
+2025-05,Aucune,Aucune,cdi,Rééducation,Non défini,2362.5,228.0
+2025-05,Aucune,Aucune,cdi,Soins infirmiers,20-30 ans,5499.5,486.0
+2025-05,Aucune,Aucune,cdi,Soins infirmiers,30-40 ans,2415.6,195.0
+2025-05,Aucune,Aucune,cdi,Soins infirmiers,40-50 ans,804.0,52.0
+2025-05,Aucune,Aucune,cdi,Soins infirmiers,Moins de 20 ans,1287.0,104.0
+2025-05,Aucune,Aucune,cdi,Soins infirmiers,Non défini,27268.92,2125.0
+2025-05,Aucune,Aucune,cdi,Sécurité,20-30 ans,490.0,36.0
+2025-05,Aucune,Aucune,cdi,Sécurité,Non défini,700.0,34.0
+2025-05,Aucune,Aucune,cdi,Techniques/bâtiment,20-30 ans,375.6,49.0
+2025-05,Aucune,Aucune,cdi,Techniques/bâtiment,Moins de 20 ans,144.6,18.0
+2025-05,Aucune,Aucune,cdi,Techniques/bâtiment,Non défini,970.98,118.0
+2025-05,Autres,Formation,cdi,Soins infirmiers,Non défini,810.0,108.0
+2025-05,Maladie,Longue maladie,cdi,Médical,30-40 ans,1755.0,234.0
+2025-05,Maladie,Longue maladie,cdi,Médical,Non défini,1755.0,234.0
+2025-05,Maladie,Maladie,cdd,Logistique,30-40 ans,5940.0,792.0
+2025-05,Maladie,Maladie,cdd,Médical,20-30 ans,6480.0,810.0
+2025-05,Maladie,Maladie,cdd,Médical,30-40 ans,6480.0,810.0
+2025-05,Maladie,Maladie,cdd,Soins infirmiers,20-30 ans,5760.0,480.0
+2025-05,Maladie,Maladie,cdd,Soins infirmiers,60 ans et plus,12960.0,1728.0
+2025-05,Maladie,Maladie,cdd,Techniques/bâtiment,40-50 ans,2641.92,344.0
+2025-05,Maladie,Maladie,cdi,Administratif,Non défini,8280.0,1056.0
+2025-05,Maladie,Maladie,cdi,Administratif/médical,20-30 ans,40320.0,5040.0
+2025-05,Maladie,Maladie,cdi,Administratif/médical,Non défini,15120.0,2016.0
+2025-05,Maladie,Maladie,cdi,Bloc opératoire,20-30 ans,40725.0,4710.0
+2025-05,Maladie,Maladie,cdi,Bloc opératoire,30-40 ans,13248.0,1104.0
+2025-05,Maladie,Maladie,cdi,Bloc opératoire,Non défini,124669.0,14393.0
+2025-05,Maladie,Maladie,cdi,Information médicale,Non défini,8505.0,1134.0
+2025-05,Maladie,Maladie,cdi,Laboratoire,30-40 ans,92340.0,12312.0
+2025-05,Maladie,Maladie,cdi,Logistique,Moins de 20 ans,5940.0,792.0
+2025-05,Maladie,Maladie,cdi,Logistique,Non défini,2352.0,0.0
+2025-05,Maladie,Maladie,cdi,Médical,20-30 ans,9720.0,1242.0
+2025-05,Maladie,Maladie,cdi,Médical,30-40 ans,11745.0,1512.0
+2025-05,Maladie,Maladie,cdi,Médical,Non défini,26160.0,3434.0
+2025-05,Maladie,Maladie,cdi,Pharmacie,Non défini,5242.5,792.0
+2025-05,Maladie,Maladie,cdi,Psycho-social,Moins de 20 ans,2641.92,344.0
+2025-05,Maladie,Maladie,cdi,Psycho-social,Non défini,92340.0,12312.0
+2025-05,Maladie,Maladie,cdi,Pédiatrie/néonat,Non défini,3600.0,300.0
+2025-05,Maladie,Maladie,cdi,Rééducation,Non défini,8400.0,1120.0
+2025-05,Maladie,Maladie,cdi,Soins infirmiers,20-30 ans,26160.0,3368.0
+2025-05,Maladie,Maladie,cdi,Soins infirmiers,Non défini,120354.0,12989.0
+2025-05,Maladie,Maladie,cdi,Techniques/bâtiment,Non défini,2304.0,288.0
+2025-05,Événements familiaux,Décès,cdd,Soins infirmiers,50-60 ans,432.0,0.0
+2025-05,Événements familiaux,Décès,cdi,Administratif/médical,Non défini,3510.0,468.0
+2025-05,Événements familiaux,Décès,cdi,Bloc opératoire,Non défini,720.0,90.0
+2025-05,Événements familiaux,Décès,cdi,Médical,30-40 ans,3510.0,468.0
+2025-05,Événements familiaux,Décès,cdi,Médical,Non défini,3510.0,468.0
+2025-05,Événements familiaux,Déménagement,cdi,Administratif/médical,Non défini,3510.0,468.0
+2025-05,Événements familiaux,Déménagement,cdi,Médical,Non défini,1050.0,140.0
+2025-05,Événements familiaux,Enfant malade,cdd,Soins infirmiers,20-30 ans,1920.0,160.0
+2025-05,Événements familiaux,Enfant malade,cdd,Soins infirmiers,60 ans et plus,6480.0,864.0
+2025-05,Événements familiaux,Enfant malade,cdi,Bloc opératoire,30-40 ans,4416.0,368.0
+2025-05,Événements familiaux,Enfant malade,cdi,Bloc opératoire,Non défini,4416.0,368.0
+2025-05,Événements familiaux,Enfant malade,cdi,Médical,30-40 ans,3510.0,468.0
+2025-05,Événements familiaux,Enfant malade,cdi,Médical,Non défini,3510.0,468.0
+2025-05,Événements familiaux,Enfant malade,cdi,Pharmacie,Non défini,1755.0,468.0
+2025-05,Événements familiaux,Enfant malade,cdi,Rééducation,Non défini,3360.0,448.0
+2025-05,Événements familiaux,Enfant malade,cdi,Soins infirmiers,Non défini,6240.0,628.0
+2025-05,Événements familiaux,Mariage,cdi,Pharmacie,Non défini,480.0,60.0
+2025-05,Événements familiaux,Mariage,cdi,Soins infirmiers,20-30 ans,23760.0,3168.0
+2025-05,Événements familiaux,Mariage,cdi,Soins infirmiers,Non défini,11880.0,1584.0
+2025-06,Absences non payées,Divers,cdi,Administratif/médical,Non défini,4335.0,578.0
+2025-06,Accidentologie,Accident de travail,cdd,Médical,20-30 ans,2304.0,288.0
+2025-06,Accidentologie,Accident de travail,cdd,Médical,30-40 ans,2304.0,288.0
+2025-06,Accidentologie,Accident de travail,cdd,Techniques/bâtiment,40-50 ans,660.48,86.0
+2025-06,Accidentologie,Accident de travail,cdi,Administratif/médical,20-30 ans,10752.0,1344.0
+2025-06,Accidentologie,Accident de travail,cdi,Bloc opératoire,30-40 ans,2208.0,184.0
+2025-06,Accidentologie,Accident de travail,cdi,Bloc opératoire,Non défini,12960.0,1528.0
+2025-06,Accidentologie,Accident de travail,cdi,Information médicale,Non défini,1147.5,153.0
+2025-06,Accidentologie,Accident de travail,cdi,Médical,20-30 ans,3834.0,492.0
+2025-06,Accidentologie,Accident de travail,cdi,Médical,30-40 ans,3961.5,509.0
+2025-06,Accidentologie,Accident de travail,cdi,Médical,Non défini,6016.5,783.0
+2025-06,Accidentologie,Accident de travail,cdi,Psycho-social,Moins de 20 ans,660.48,86.0
+2025-06,Accidentologie,Accident de travail,cdi,Rééducation,Non défini,1680.0,224.0
+2025-06,Accidentologie,Accident de travail,cdi,Soins infirmiers,20-30 ans,960.0,80.0
+2025-06,Accidentologie,Accident de travail,cdi,Soins infirmiers,Non défini,480.0,40.0
+2025-06,Accidentologie,Accident de travail,cdi,Techniques/bâtiment,Non défini,832.0,104.0
+2025-06,Accidentologie,Maladie professionnelle,cdd,Soins infirmiers,20-30 ans,768.0,64.0
+2025-06,Aucune,Aucune,apprenti,Administratif,20-30 ans,60.0,0.0
+2025-06,Aucune,Aucune,apprenti,Bloc opératoire,20-30 ans,359.0,30.0
+2025-06,Aucune,Aucune,apprenti,Hygiène/Hôtellerie,20-30 ans,120.0,12.0
+2025-06,Aucune,Aucune,apprenti,Laboratoire,20-30 ans,64.0,0.0
+2025-06,Aucune,Aucune,apprenti,Logistique,20-30 ans,127.5,17.0
+2025-06,Aucune,Aucune,apprenti,Médical,20-30 ans,139.2,14.0
+2025-06,Aucune,Aucune,apprenti,Soins infirmiers,20-30 ans,456.5,33.0
+2025-06,Aucune,Aucune,apprenti,Sécurité,20-30 ans,100.0,0.0
+2025-06,Aucune,Aucune,cdd,Administratif,20-30 ans,674.5,69.0
+2025-06,Aucune,Aucune,cdd,Administratif,30-40 ans,951.5,90.0
+2025-06,Aucune,Aucune,cdd,Administratif,40-50 ans,907.5,99.0
+2025-06,Aucune,Aucune,cdd,Administratif,50-60 ans,232.5,31.0
+2025-06,Aucune,Aucune,cdd,Administratif,60 ans et plus,240.0,32.0
+2025-06,Aucune,Aucune,cdd,Administratif,Moins de 20 ans,127.5,17.0
+2025-06,Aucune,Aucune,cdd,Administratif/médical,20-30 ans,255.0,34.0
+2025-06,Aucune,Aucune,cdd,Administratif/médical,30-40 ans,127.5,17.0
+2025-06,Aucune,Aucune,cdd,Administratif/médical,40-50 ans,232.5,31.0
+2025-06,Aucune,Aucune,cdd,Administratif/médical,60 ans et plus,127.5,17.0
+2025-06,Aucune,Aucune,cdd,Biomédical,20-30 ans,256.0,16.0
+2025-06,Aucune,Aucune,cdd,Bloc opératoire,20-30 ans,1018.0,100.0
+2025-06,Aucune,Aucune,cdd,Bloc opératoire,30-40 ans,112.5,15.0
+2025-06,Aucune,Aucune,cdd,Bloc opératoire,40-50 ans,886.5,82.0
+2025-06,Aucune,Aucune,cdd,Bloc opératoire,50-60 ans,635.0,73.0
+2025-06,Aucune,Aucune,cdd,Bloc opératoire,60 ans et plus,255.5,0.0
+2025-06,Aucune,Aucune,cdd,Direction,40-50 ans,128.0,16.0
+2025-06,Aucune,Aucune,cdd,Hygiène/Hôtellerie,40-50 ans,60.0,0.0
+2025-06,Aucune,Aucune,cdd,Hygiène/Hôtellerie,50-60 ans,120.0,0.0
+2025-06,Aucune,Aucune,cdd,Imagerie,20-30 ans,391.18,33.0
+2025-06,Aucune,Aucune,cdd,Imagerie,30-40 ans,200.0,8.0
+2025-06,Aucune,Aucune,cdd,Imagerie,40-50 ans,100.8,8.0
+2025-06,Aucune,Aucune,cdd,Imagerie,50-60 ans,127.5,17.0
+2025-06,Aucune,Aucune,cdd,Imagerie,60 ans et plus,105.6,1.0
+2025-06,Aucune,Aucune,cdd,Imagerie,Moins de 20 ans,64.0,8.0
+2025-06,Aucune,Aucune,cdd,Information médicale,20-30 ans,127.5,17.0
+2025-06,Aucune,Aucune,cdd,Information médicale,40-50 ans,343.5,40.0
+2025-06,Aucune,Aucune,cdd,Information médicale,60 ans et plus,127.5,17.0
+2025-06,Aucune,Aucune,cdd,Juridique,30-40 ans,128.0,16.0
+2025-06,Aucune,Aucune,cdd,Laboratoire,20-30 ans,315.5,40.0
+2025-06,Aucune,Aucune,cdd,Laboratoire,30-40 ans,361.0,46.0
+2025-06,Aucune,Aucune,cdd,Laboratoire,40-50 ans,328.5,31.0
+2025-06,Aucune,Aucune,cdd,Laboratoire,50-60 ans,187.5,24.0
+2025-06,Aucune,Aucune,cdd,Logistique,20-30 ans,240.0,0.0
+2025-06,Aucune,Aucune,cdd,Logistique,30-40 ans,187.5,17.0
+2025-06,Aucune,Aucune,cdd,Logistique,Moins de 20 ans,127.5,17.0
+2025-06,Aucune,Aucune,cdd,Médical,20-30 ans,576.0,46.0
+2025-06,Aucune,Aucune,cdd,Médical,30-40 ans,643.8,68.0
+2025-06,Aucune,Aucune,cdd,Médical,40-50 ans,894.6,81.0
+2025-06,Aucune,Aucune,cdd,Médical,50-60 ans,1120.0,119.0
+2025-06,Aucune,Aucune,cdd,Médical,60 ans et plus,255.0,34.0
+2025-06,Aucune,Aucune,cdd,Pharmacie,20-30 ans,360.0,31.0
+2025-06,Aucune,Aucune,cdd,Pharmacie,30-40 ans,200.0,0.0
+2025-06,Aucune,Aucune,cdd,Pharmacie,40-50 ans,105.0,14.0
+2025-06,Aucune,Aucune,cdd,Pharmacie,Moins de 20 ans,9.6,0.0
+2025-06,Aucune,Aucune,cdd,Psycho-social,40-50 ans,187.5,17.0
+2025-06,Aucune,Aucune,cdd,Pédiatrie/néonat,20-30 ans,9.6,1.0
+2025-06,Aucune,Aucune,cdd,Pédiatrie/néonat,Moins de 20 ans,127.5,17.0
+2025-06,Aucune,Aucune,cdd,Qualité,20-30 ans,208.0,26.0
+2025-06,Aucune,Aucune,cdd,Qualité,Moins de 20 ans,128.0,16.0
+2025-06,Aucune,Aucune,cdd,Recherche,30-40 ans,256.0,32.0
+2025-06,Aucune,Aucune,cdd,Rééducation,20-30 ans,127.5,17.0
+2025-06,Aucune,Aucune,cdd,Rééducation,50-60 ans,127.5,17.0
+2025-06,Aucune,Aucune,cdd,Rééducation,60 ans et plus,232.5,31.0
+2025-06,Aucune,Aucune,cdd,Rééducation,Moins de 20 ans,105.0,14.0
+2025-06,Aucune,Aucune,cdd,Soins infirmiers,20-30 ans,2746.5,263.0
+2025-06,Aucune,Aucune,cdd,Soins infirmiers,30-40 ans,1370.68,108.0
+2025-06,Aucune,Aucune,cdd,Soins infirmiers,40-50 ans,1127.5,89.0
+2025-06,Aucune,Aucune,cdd,Soins infirmiers,50-60 ans,1519.5,120.0
+2025-06,Aucune,Aucune,cdd,Soins infirmiers,60 ans et plus,497.0,37.0
+2025-06,Aucune,Aucune,cdd,Soins infirmiers,Moins de 20 ans,439.5,25.0
+2025-06,Aucune,Aucune,cdd,Sécurité,20-30 ans,128.0,0.0
+2025-06,Aucune,Aucune,cdd,Sécurité,60 ans et plus,100.0,0.0
+2025-06,Aucune,Aucune,cdd,Techniques/bâtiment,20-30 ans,141.9,18.0
+2025-06,Aucune,Aucune,cdd,Techniques/bâtiment,40-50 ans,255.0,34.0
+2025-06,Aucune,Aucune,cdi,Administratif,20-30 ans,3231.0,305.0
+2025-06,Aucune,Aucune,cdi,Administratif,30-40 ans,656.5,87.0
+2025-06,Aucune,Aucune,cdi,Administratif,40-50 ans,382.5,51.0
+2025-06,Aucune,Aucune,cdi,Administratif,Moins de 20 ans,323.6,41.0
+2025-06,Aucune,Aucune,cdi,Administratif,Non défini,8507.5,863.0
+2025-06,Aucune,Aucune,cdi,Administratif/médical,20-30 ans,382.5,51.0
+2025-06,Aucune,Aucune,cdi,Administratif/médical,30-40 ans,112.5,15.0
+2025-06,Aucune,Aucune,cdi,Administratif/médical,Moins de 20 ans,255.0,17.0
+2025-06,Aucune,Aucune,cdi,Administratif/médical,Non défini,1755.0,228.0
+2025-06,Aucune,Aucune,cdi,Biomédical,20-30 ans,807.5,65.0
+2025-06,Aucune,Aucune,cdi,Biomédical,30-40 ans,19.2,2.0
+2025-06,Aucune,Aucune,cdi,Biomédical,Non défini,1256.0,103.0
+2025-06,Aucune,Aucune,cdi,Bloc opératoire,20-30 ans,2133.1,193.0
+2025-06,Aucune,Aucune,cdi,Bloc opératoire,30-40 ans,421.6,59.0
+2025-06,Aucune,Aucune,cdi,Bloc opératoire,40-50 ans,112.5,15.0
+2025-06,Aucune,Aucune,cdi,Bloc opératoire,Moins de 20 ans,858.5,94.0
+2025-06,Aucune,Aucune,cdi,Bloc opératoire,Non défini,9545.6,882.0
+2025-06,Aucune,Aucune,cdi,Direction,Non défini,608.0,61.0
+2025-06,Aucune,Aucune,cdi,Hygiène/Hôtellerie,20-30 ans,424.5,33.0
+2025-06,Aucune,Aucune,cdi,Hygiène/Hôtellerie,30-40 ans,120.0,12.0
+2025-06,Aucune,Aucune,cdi,Hygiène/Hôtellerie,Moins de 20 ans,120.0,0.0
+2025-06,Aucune,Aucune,cdi,Hygiène/Hôtellerie,Non défini,1400.0,92.0
+2025-06,Aucune,Aucune,cdi,Imagerie,20-30 ans,798.5,83.0
+2025-06,Aucune,Aucune,cdi,Imagerie,30-40 ans,456.5,41.0
+2025-06,Aucune,Aucune,cdi,Imagerie,40-50 ans,165.9,4.0
+2025-06,Aucune,Aucune,cdi,Imagerie,Moins de 20 ans,160.0,8.0
+2025-06,Aucune,Aucune,cdi,Imagerie,Non défini,2463.0,187.0
+2025-06,Aucune,Aucune,cdi,Information médicale,20-30 ans,355.5,57.0
+2025-06,Aucune,Aucune,cdi,Information médicale,30-40 ans,128.0,16.0
+2025-06,Aucune,Aucune,cdi,Information médicale,Non défini,1732.0,232.0
+2025-06,Aucune,Aucune,cdi,Juridique,20-30 ans,96.0,8.0
+2025-06,Aucune,Aucune,cdi,Juridique,Non défini,256.0,32.0
+2025-06,Aucune,Aucune,cdi,Laboratoire,20-30 ans,1363.0,172.0
+2025-06,Aucune,Aucune,cdi,Laboratoire,30-40 ans,360.0,0.0
+2025-06,Aucune,Aucune,cdi,Laboratoire,40-50 ans,223.5,17.0
+2025-06,Aucune,Aucune,cdi,Laboratoire,Moins de 20 ans,114.6,0.0
+2025-06,Aucune,Aucune,cdi,Laboratoire,Non défini,4158.1,309.0
+2025-06,Aucune,Aucune,cdi,Logistique,20-30 ans,920.5,116.0
+2025-06,Aucune,Aucune,cdi,Logistique,Moins de 20 ans,105.0,14.0
+2025-06,Aucune,Aucune,cdi,Logistique,Non défini,2086.0,243.0
+2025-06,Aucune,Aucune,cdi,Maïeutique,20-30 ans,9.6,0.0
+2025-06,Aucune,Aucune,cdi,Maïeutique,Non défini,864.0,72.0
+2025-06,Aucune,Aucune,cdi,Médical,20-30 ans,3879.58,410.0
+2025-06,Aucune,Aucune,cdi,Médical,30-40 ans,1628.4,206.0
+2025-06,Aucune,Aucune,cdi,Médical,40-50 ans,255.0,34.0
+2025-06,Aucune,Aucune,cdi,Médical,Moins de 20 ans,308.0,30.0
+2025-06,Aucune,Aucune,cdi,Médical,Non défini,13669.44,1415.0
+2025-06,Aucune,Aucune,cdi,Pharmacie,20-30 ans,634.0,66.0
+2025-06,Aucune,Aucune,cdi,Pharmacie,Moins de 20 ans,645.18,85.0
+2025-06,Aucune,Aucune,cdi,Pharmacie,Non défini,4339.5,461.0
+2025-06,Aucune,Aucune,cdi,Psycho-social,20-30 ans,127.5,17.0
+2025-06,Aucune,Aucune,cdi,Psycho-social,Non défini,862.5,90.0
+2025-06,Aucune,Aucune,cdi,Pédiatrie/néonat,20-30 ans,223.5,17.0
+2025-06,Aucune,Aucune,cdi,Pédiatrie/néonat,30-40 ans,96.0,8.0
+2025-06,Aucune,Aucune,cdi,Pédiatrie/néonat,Non défini,288.0,8.0
+2025-06,Aucune,Aucune,cdi,Qualité,20-30 ans,128.0,16.0
+2025-06,Aucune,Aucune,cdi,Qualité,Moins de 20 ans,128.0,16.0
+2025-06,Aucune,Aucune,cdi,Qualité,Non défini,792.0,70.0
+2025-06,Aucune,Aucune,cdi,Recherche,20-30 ans,255.5,16.0
+2025-06,Aucune,Aucune,cdi,Recherche,30-40 ans,128.0,0.0
+2025-06,Aucune,Aucune,cdi,Recherche,Moins de 20 ans,192.0,8.0
+2025-06,Aucune,Aucune,cdi,Recherche,Non défini,1232.0,108.0
+2025-06,Aucune,Aucune,cdi,Rééducation,20-30 ans,815.0,90.0
+2025-06,Aucune,Aucune,cdi,Rééducation,Non défini,2280.0,220.0
+2025-06,Aucune,Aucune,cdi,Soins infirmiers,20-30 ans,4966.0,444.0
+2025-06,Aucune,Aucune,cdi,Soins infirmiers,30-40 ans,2177.6,176.0
+2025-06,Aucune,Aucune,cdi,Soins infirmiers,40-50 ans,712.0,45.0
+2025-06,Aucune,Aucune,cdi,Soins infirmiers,Moins de 20 ans,1200.5,96.0
+2025-06,Aucune,Aucune,cdi,Soins infirmiers,Non défini,24884.92,1967.0
+2025-06,Aucune,Aucune,cdi,Sécurité,20-30 ans,483.0,34.0
+2025-06,Aucune,Aucune,cdi,Sécurité,Non défini,640.0,28.0
+2025-06,Aucune,Aucune,cdi,Techniques/bâtiment,20-30 ans,368.6,48.0
+2025-06,Aucune,Aucune,cdi,Techniques/bâtiment,Moins de 20 ans,137.1,17.0
+2025-06,Aucune,Aucune,cdi,Techniques/bâtiment,Non défini,941.98,117.0
+2025-06,Autres,Formation,cdi,Soins infirmiers,Non défini,765.0,102.0
+2025-06,Maladie,Longue maladie,cdi,Médical,30-40 ans,1657.5,221.0
+2025-06,Maladie,Longue maladie,cdi,Médical,Non défini,1657.5,221.0
+2025-06,Maladie,Maladie,cdd,Logistique,30-40 ans,5610.0,748.0
+2025-06,Maladie,Maladie,cdd,Médical,20-30 ans,6912.0,864.0
+2025-06,Maladie,Maladie,cdd,Médical,30-40 ans,6912.0,864.0
+2025-06,Maladie,Maladie,cdd,Soins infirmiers,20-30 ans,4608.0,384.0
+2025-06,Maladie,Maladie,cdd,Soins infirmiers,60 ans et plus,12240.0,1632.0
+2025-06,Maladie,Maladie,cdd,Techniques/bâtiment,40-50 ans,2641.92,344.0
+2025-06,Maladie,Maladie,cdi,Administratif,Non défini,8920.0,1136.0
+2025-06,Maladie,Maladie,cdi,Administratif/médical,20-30 ans,43008.0,5376.0
+2025-06,Maladie,Maladie,cdi,Administratif/médical,Non défini,14280.0,1904.0
+2025-06,Maladie,Maladie,cdi,Bloc opératoire,20-30 ans,36382.5,4275.0
+2025-06,Maladie,Maladie,cdi,Bloc opératoire,30-40 ans,13248.0,1104.0
+2025-06,Maladie,Maladie,cdi,Bloc opératoire,Non défini,119454.5,14131.0
+2025-06,Maladie,Maladie,cdi,Information médicale,Non défini,8032.5,1071.0
+2025-06,Maladie,Maladie,cdi,Laboratoire,30-40 ans,87210.0,11628.0
+2025-06,Maladie,Maladie,cdi,Logistique,Moins de 20 ans,5610.0,748.0
+2025-06,Maladie,Maladie,cdi,Logistique,Non défini,2688.0,0.0
+2025-06,Maladie,Maladie,cdi,Médical,20-30 ans,9972.0,1272.0
+2025-06,Maladie,Maladie,cdi,Médical,30-40 ans,11884.5,1527.0
+2025-06,Maladie,Maladie,cdi,Médical,Non défini,25557.0,3350.0
+2025-06,Maladie,Maladie,cdi,Pharmacie,Non défini,5254.5,818.0
+2025-06,Maladie,Maladie,cdi,Psycho-social,Moins de 20 ans,2641.92,344.0
+2025-06,Maladie,Maladie,cdi,Psycho-social,Non défini,87210.0,11628.0
+2025-06,Maladie,Maladie,cdi,Pédiatrie/néonat,Non défini,2880.0,240.0
+2025-06,Maladie,Maladie,cdi,Rééducation,Non défini,8400.0,1120.0
+2025-06,Maladie,Maladie,cdi,Soins infirmiers,20-30 ans,24360.0,3152.0
+2025-06,Maladie,Maladie,cdi,Soins infirmiers,Non défini,107877.0,11808.0
+2025-06,Maladie,Maladie,cdi,Techniques/bâtiment,Non défini,2496.0,312.0
+2025-06,Événements familiaux,Décès,cdd,Soins infirmiers,50-60 ans,384.0,0.0
+2025-06,Événements familiaux,Décès,cdi,Administratif/médical,Non défini,3315.0,442.0
+2025-06,Événements familiaux,Décès,cdi,Bloc opératoire,Non défini,768.0,96.0
+2025-06,Événements familiaux,Décès,cdi,Médical,30-40 ans,3315.0,442.0
+2025-06,Événements familiaux,Décès,cdi,Médical,Non défini,3315.0,442.0
+2025-06,Événements familiaux,Déménagement,cdi,Administratif/médical,Non défini,3315.0,442.0
+2025-06,Événements familiaux,Déménagement,cdi,Médical,Non défini,1050.0,140.0
+2025-06,Événements familiaux,Enfant malade,cdd,Soins infirmiers,20-30 ans,1536.0,128.0
+2025-06,Événements familiaux,Enfant malade,cdd,Soins infirmiers,60 ans et plus,6120.0,816.0
+2025-06,Événements familiaux,Enfant malade,cdi,Bloc opératoire,30-40 ans,4416.0,368.0
+2025-06,Événements familiaux,Enfant malade,cdi,Bloc opératoire,Non défini,4416.0,368.0
+2025-06,Événements familiaux,Enfant malade,cdi,Médical,30-40 ans,3315.0,442.0
+2025-06,Événements familiaux,Enfant malade,cdi,Médical,Non défini,3315.0,442.0
+2025-06,Événements familiaux,Enfant malade,cdi,Pharmacie,Non défini,1560.0,494.0
+2025-06,Événements familiaux,Enfant malade,cdi,Rééducation,Non défini,3360.0,448.0
+2025-06,Événements familiaux,Enfant malade,cdi,Soins infirmiers,Non défini,5304.0,544.0
+2025-06,Événements familiaux,Mariage,cdi,Pharmacie,Non défini,512.0,64.0
+2025-06,Événements familiaux,Mariage,cdi,Soins infirmiers,20-30 ans,22440.0,2992.0
+2025-06,Événements familiaux,Mariage,cdi,Soins infirmiers,Non défini,11220.0,1496.0
+2025-07,Absences non payées,Divers,cdi,Administratif/médical,Non défini,4590.0,612.0
+2025-07,Accidentologie,Accident de travail,cdd,Médical,20-30 ans,2592.0,324.0
+2025-07,Accidentologie,Accident de travail,cdd,Médical,30-40 ans,2592.0,324.0
+2025-07,Accidentologie,Accident de travail,cdd,Techniques/bâtiment,40-50 ans,660.48,86.0
+2025-07,Accidentologie,Accident de travail,cdi,Administratif/médical,20-30 ans,12096.0,1512.0
+2025-07,Accidentologie,Accident de travail,cdi,Bloc opératoire,30-40 ans,2208.0,184.0
+2025-07,Accidentologie,Accident de travail,cdi,Bloc opératoire,Non défini,14304.0,1696.0
+2025-07,Accidentologie,Accident de travail,cdi,Information médicale,Non défini,1215.0,162.0
+2025-07,Accidentologie,Accident de travail,cdi,Médical,20-30 ans,4212.0,540.0
+2025-07,Accidentologie,Accident de travail,cdi,Médical,30-40 ans,4347.0,558.0
+2025-07,Accidentologie,Accident de travail,cdi,Médical,Non défini,6492.0,844.0
+2025-07,Accidentologie,Accident de travail,cdi,Psycho-social,Moins de 20 ans,660.48,86.0
+2025-07,Accidentologie,Accident de travail,cdi,Rééducation,Non défini,1680.0,224.0
+2025-07,Accidentologie,Accident de travail,cdi,Soins infirmiers,20-30 ans,1080.0,90.0
+2025-07,Accidentologie,Accident de travail,cdi,Soins infirmiers,Non défini,540.0,45.0
+2025-07,Accidentologie,Accident de travail,cdi,Techniques/bâtiment,Non défini,896.0,112.0
+2025-07,Accidentologie,Maladie professionnelle,cdd,Soins infirmiers,20-30 ans,864.0,72.0
+2025-07,Aucune,Aucune,apprenti,Administratif,20-30 ans,67.5,0.0
+2025-07,Aucune,Aucune,apprenti,Bloc opératoire,20-30 ans,382.0,32.0
+2025-07,Aucune,Aucune,apprenti,Hygiène/Hôtellerie,20-30 ans,140.0,14.0
+2025-07,Aucune,Aucune,apprenti,Laboratoire,20-30 ans,72.0,0.0
+2025-07,Aucune,Aucune,apprenti,Logistique,20-30 ans,135.0,18.0
+2025-07,Aucune,Aucune,apprenti,Médical,20-30 ans,159.2,16.0
+2025-07,Aucune,Aucune,apprenti,Soins infirmiers,20-30 ans,492.0,36.0
+2025-07,Aucune,Aucune,apprenti,Sécurité,20-30 ans,100.0,0.0
+2025-07,Aucune,Aucune,cdd,Administratif,20-30 ans,726.0,80.0
+2025-07,Aucune,Aucune,cdd,Administratif,30-40 ans,1017.0,102.0
+2025-07,Aucune,Aucune,cdd,Administratif,40-50 ans,952.5,104.0
+2025-07,Aucune,Aucune,cdd,Administratif,50-60 ans,240.0,32.0
+2025-07,Aucune,Aucune,cdd,Administratif,60 ans et plus,255.0,39.0
+2025-07,Aucune,Aucune,cdd,Administratif,Moins de 20 ans,135.0,18.0
+2025-07,Aucune,Aucune,cdd,Administratif/médical,20-30 ans,270.0,36.0
+2025-07,Aucune,Aucune,cdd,Administratif/médical,30-40 ans,135.0,18.0
+2025-07,Aucune,Aucune,cdd,Administratif/médical,40-50 ans,240.0,32.0
+2025-07,Aucune,Aucune,cdd,Administratif/médical,60 ans et plus,135.0,18.0
+2025-07,Aucune,Aucune,cdd,Biomédical,20-30 ans,288.0,18.0
+2025-07,Aucune,Aucune,cdd,Bloc opératoire,20-30 ans,1089.0,106.0
+2025-07,Aucune,Aucune,cdd,Bloc opératoire,30-40 ans,120.0,21.0
+2025-07,Aucune,Aucune,cdd,Bloc opératoire,40-50 ans,965.0,88.0
+2025-07,Aucune,Aucune,cdd,Bloc opératoire,50-60 ans,678.0,80.0
+2025-07,Aucune,Aucune,cdd,Bloc opératoire,60 ans et plus,279.0,0.0
+2025-07,Aucune,Aucune,cdd,Direction,40-50 ans,144.0,18.0
+2025-07,Aucune,Aucune,cdd,Hygiène/Hôtellerie,40-50 ans,60.0,0.0
+2025-07,Aucune,Aucune,cdd,Hygiène/Hôtellerie,50-60 ans,140.0,0.0
+2025-07,Aucune,Aucune,cdd,Imagerie,20-30 ans,430.68,36.0
+2025-07,Aucune,Aucune,cdd,Imagerie,30-40 ans,220.0,9.0
+2025-07,Aucune,Aucune,cdd,Imagerie,40-50 ans,112.8,9.0
+2025-07,Aucune,Aucune,cdd,Imagerie,50-60 ans,135.0,18.0
+2025-07,Aucune,Aucune,cdd,Imagerie,60 ans et plus,117.6,1.0
+2025-07,Aucune,Aucune,cdd,Imagerie,Moins de 20 ans,72.0,9.0
+2025-07,Aucune,Aucune,cdd,Information médicale,20-30 ans,135.0,18.0
+2025-07,Aucune,Aucune,cdd,Information médicale,40-50 ans,371.0,43.0
+2025-07,Aucune,Aucune,cdd,Information médicale,60 ans et plus,135.0,18.0
+2025-07,Aucune,Aucune,cdd,Juridique,30-40 ans,144.0,18.0
+2025-07,Aucune,Aucune,cdd,Laboratoire,20-30 ans,339.0,45.0
+2025-07,Aucune,Aucune,cdd,Laboratoire,30-40 ans,393.0,50.0
+2025-07,Aucune,Aucune,cdd,Laboratoire,40-50 ans,348.0,32.0
+2025-07,Aucune,Aucune,cdd,Laboratoire,50-60 ans,195.0,27.0
+2025-07,Aucune,Aucune,cdd,Logistique,20-30 ans,280.0,0.0
+2025-07,Aucune,Aucune,cdd,Logistique,30-40 ans,195.0,18.0
+2025-07,Aucune,Aucune,cdd,Logistique,Moins de 20 ans,135.0,18.0
+2025-07,Aucune,Aucune,cdd,Médical,20-30 ans,623.0,50.0
+2025-07,Aucune,Aucune,cdd,Médical,30-40 ans,673.8,71.0
+2025-07,Aucune,Aucune,cdd,Médical,40-50 ans,959.6,87.0
+2025-07,Aucune,Aucune,cdd,Médical,50-60 ans,1180.0,126.0
+2025-07,Aucune,Aucune,cdd,Médical,60 ans et plus,270.0,36.0
+2025-07,Aucune,Aucune,cdd,Pharmacie,20-30 ans,375.0,32.0
+2025-07,Aucune,Aucune,cdd,Pharmacie,30-40 ans,200.0,0.0
+2025-07,Aucune,Aucune,cdd,Pharmacie,40-50 ans,105.0,14.0
+2025-07,Aucune,Aucune,cdd,Pharmacie,Moins de 20 ans,9.6,0.0
+2025-07,Aucune,Aucune,cdd,Psycho-social,40-50 ans,202.5,18.0
+2025-07,Aucune,Aucune,cdd,Pédiatrie/néonat,20-30 ans,9.6,1.0
+2025-07,Aucune,Aucune,cdd,Pédiatrie/néonat,Moins de 20 ans,135.0,18.0
+2025-07,Aucune,Aucune,cdd,Qualité,20-30 ans,232.0,29.0
+2025-07,Aucune,Aucune,cdd,Qualité,Moins de 20 ans,144.0,18.0
+2025-07,Aucune,Aucune,cdd,Recherche,30-40 ans,288.0,36.0
+2025-07,Aucune,Aucune,cdd,Rééducation,20-30 ans,135.0,18.0
+2025-07,Aucune,Aucune,cdd,Rééducation,50-60 ans,135.0,18.0
+2025-07,Aucune,Aucune,cdd,Rééducation,60 ans et plus,240.0,32.0
+2025-07,Aucune,Aucune,cdd,Rééducation,Moins de 20 ans,105.0,14.0
+2025-07,Aucune,Aucune,cdd,Soins infirmiers,20-30 ans,3007.0,299.0
+2025-07,Aucune,Aucune,cdd,Soins infirmiers,30-40 ans,1485.18,119.0
+2025-07,Aucune,Aucune,cdd,Soins infirmiers,40-50 ans,1251.0,99.0
+2025-07,Aucune,Aucune,cdd,Soins infirmiers,50-60 ans,1671.0,132.0
+2025-07,Aucune,Aucune,cdd,Soins infirmiers,60 ans et plus,541.0,41.0
+2025-07,Aucune,Aucune,cdd,Soins infirmiers,Moins de 20 ans,491.0,27.0
+2025-07,Aucune,Aucune,cdd,Sécurité,20-30 ans,144.0,0.0
+2025-07,Aucune,Aucune,cdd,Sécurité,60 ans et plus,100.0,0.0
+2025-07,Aucune,Aucune,cdd,Techniques/bâtiment,20-30 ans,149.4,19.0
+2025-07,Aucune,Aucune,cdd,Techniques/bâtiment,40-50 ans,270.0,36.0
+2025-07,Aucune,Aucune,cdi,Administratif,20-30 ans,3453.0,330.0
+2025-07,Aucune,Aucune,cdi,Administratif,30-40 ans,687.0,91.0
+2025-07,Aucune,Aucune,cdi,Administratif,40-50 ans,405.0,54.0
+2025-07,Aucune,Aucune,cdi,Administratif,Moins de 20 ans,331.6,42.0
+2025-07,Aucune,Aucune,cdi,Administratif,Non défini,9072.5,936.0
+2025-07,Aucune,Aucune,cdi,Administratif/médical,20-30 ans,405.0,54.0
+2025-07,Aucune,Aucune,cdi,Administratif/médical,30-40 ans,120.0,21.0
+2025-07,Aucune,Aucune,cdi,Administratif/médical,Moins de 20 ans,270.0,18.0
+2025-07,Aucune,Aucune,cdi,Administratif/médical,Non défini,1852.5,256.0
+2025-07,Aucune,Aucune,cdi,Biomédical,20-30 ans,895.0,72.0
+2025-07,Aucune,Aucune,cdi,Biomédical,30-40 ans,19.2,2.0
+2025-07,Aucune,Aucune,cdi,Biomédical,Non défini,1384.0,115.0
+2025-07,Aucune,Aucune,cdi,Bloc opératoire,20-30 ans,2293.1,208.0
+2025-07,Aucune,Aucune,cdi,Bloc opératoire,30-40 ans,461.1,65.0
+2025-07,Aucune,Aucune,cdi,Bloc opératoire,40-50 ans,120.0,21.0
+2025-07,Aucune,Aucune,cdi,Bloc opératoire,Moins de 20 ans,940.5,102.0
+2025-07,Aucune,Aucune,cdi,Bloc opératoire,Non défini,10363.1,971.0
+2025-07,Aucune,Aucune,cdi,Direction,Non défini,672.0,68.0
+2025-07,Aucune,Aucune,cdi,Hygiène/Hôtellerie,20-30 ans,432.0,34.0
+2025-07,Aucune,Aucune,cdi,Hygiène/Hôtellerie,30-40 ans,140.0,14.0
+2025-07,Aucune,Aucune,cdi,Hygiène/Hôtellerie,Moins de 20 ans,140.0,0.0
+2025-07,Aucune,Aucune,cdi,Hygiène/Hôtellerie,Non défini,1580.0,102.0
+2025-07,Aucune,Aucune,cdi,Imagerie,20-30 ans,873.0,90.0
+2025-07,Aucune,Aucune,cdi,Imagerie,30-40 ans,492.0,45.0
+2025-07,Aucune,Aucune,cdi,Imagerie,40-50 ans,173.4,4.0
+2025-07,Aucune,Aucune,cdi,Imagerie,Moins de 20 ans,180.0,9.0
+2025-07,Aucune,Aucune,cdi,Imagerie,Non défini,2734.0,208.0
+2025-07,Aucune,Aucune,cdi,Information médicale,20-30 ans,386.5,62.0
+2025-07,Aucune,Aucune,cdi,Information médicale,30-40 ans,144.0,18.0
+2025-07,Aucune,Aucune,cdi,Information médicale,Non défini,1871.0,250.0
+2025-07,Aucune,Aucune,cdi,Juridique,20-30 ans,108.0,9.0
+2025-07,Aucune,Aucune,cdi,Juridique,Non défini,288.0,36.0
+2025-07,Aucune,Aucune,cdi,Laboratoire,20-30 ans,1509.5,190.0
+2025-07,Aucune,Aucune,cdi,Laboratoire,30-40 ans,375.0,0.0
+2025-07,Aucune,Aucune,cdi,Laboratoire,40-50 ans,243.0,18.0
+2025-07,Aucune,Aucune,cdi,Laboratoire,Moins de 20 ans,114.6,0.0
+2025-07,Aucune,Aucune,cdi,Laboratoire,Non défini,4510.1,337.0
+2025-07,Aucune,Aucune,cdi,Logistique,20-30 ans,979.0,123.0
+2025-07,Aucune,Aucune,cdi,Logistique,Moins de 20 ans,105.0,14.0
+2025-07,Aucune,Aucune,cdi,Logistique,Non défini,2248.0,271.0
+2025-07,Aucune,Aucune,cdi,Maïeutique,20-30 ans,9.6,0.0
+2025-07,Aucune,Aucune,cdi,Maïeutique,Non défini,972.0,81.0
+2025-07,Aucune,Aucune,cdi,Médical,20-30 ans,4124.08,436.0
+2025-07,Aucune,Aucune,cdi,Médical,30-40 ans,1725.9,218.0
+2025-07,Aucune,Aucune,cdi,Médical,40-50 ans,270.0,36.0
+2025-07,Aucune,Aucune,cdi,Médical,Moins de 20 ans,324.0,32.0
+2025-07,Aucune,Aucune,cdi,Médical,Non défini,14451.44,1496.0
+2025-07,Aucune,Aucune,cdi,Pharmacie,20-30 ans,672.0,72.0
+2025-07,Aucune,Aucune,cdi,Pharmacie,Moins de 20 ans,682.68,90.0
+2025-07,Aucune,Aucune,cdi,Pharmacie,Non défini,4659.0,494.0
+2025-07,Aucune,Aucune,cdi,Psycho-social,20-30 ans,135.0,18.0
+2025-07,Aucune,Aucune,cdi,Psycho-social,Non défini,892.5,92.0
+2025-07,Aucune,Aucune,cdi,Pédiatrie/néonat,20-30 ans,243.0,18.0
+2025-07,Aucune,Aucune,cdi,Pédiatrie/néonat,30-40 ans,108.0,9.0
+2025-07,Aucune,Aucune,cdi,Pédiatrie/néonat,Non défini,324.0,9.0
+2025-07,Aucune,Aucune,cdi,Qualité,20-30 ans,144.0,18.0
+2025-07,Aucune,Aucune,cdi,Qualité,Moins de 20 ans,144.0,18.0
+2025-07,Aucune,Aucune,cdi,Qualité,Non défini,872.0,77.0
+2025-07,Aucune,Aucune,cdi,Recherche,20-30 ans,279.0,18.0
+2025-07,Aucune,Aucune,cdi,Recherche,30-40 ans,144.0,0.0
+2025-07,Aucune,Aucune,cdi,Recherche,Moins de 20 ans,216.0,9.0
+2025-07,Aucune,Aucune,cdi,Recherche,Non défini,1351.0,118.0
+2025-07,Aucune,Aucune,cdi,Rééducation,20-30 ans,865.0,95.0
+2025-07,Aucune,Aucune,cdi,Rééducation,Non défini,2362.5,228.0
+2025-07,Aucune,Aucune,cdi,Soins infirmiers,20-30 ans,5415.5,488.0
+2025-07,Aucune,Aucune,cdi,Soins infirmiers,30-40 ans,2403.6,197.0
+2025-07,Aucune,Aucune,cdi,Soins infirmiers,40-50 ans,796.0,50.0
+2025-07,Aucune,Aucune,cdi,Soins infirmiers,Moins de 20 ans,1267.0,103.0
+2025-07,Aucune,Aucune,cdi,Soins infirmiers,Non défini,27072.92,2159.0
+2025-07,Aucune,Aucune,cdi,Sécurité,20-30 ans,514.0,36.0
+2025-07,Aucune,Aucune,cdi,Sécurité,Non défini,700.0,32.0
+2025-07,Aucune,Aucune,cdi,Techniques/bâtiment,20-30 ans,391.6,51.0
+2025-07,Aucune,Aucune,cdi,Techniques/bâtiment,Moins de 20 ans,144.6,18.0
+2025-07,Aucune,Aucune,cdi,Techniques/bâtiment,Non défini,1010.98,126.0
+2025-07,Autres,Formation,cdi,Soins infirmiers,Non défini,810.0,108.0
+2025-07,Maladie,Longue maladie,cdi,Médical,30-40 ans,1755.0,234.0
+2025-07,Maladie,Longue maladie,cdi,Médical,Non défini,1755.0,234.0
+2025-07,Maladie,Maladie,cdd,Logistique,30-40 ans,5940.0,792.0
+2025-07,Maladie,Maladie,cdd,Médical,20-30 ans,7776.0,972.0
+2025-07,Maladie,Maladie,cdd,Médical,30-40 ans,7776.0,972.0
+2025-07,Maladie,Maladie,cdd,Soins infirmiers,20-30 ans,5184.0,432.0
+2025-07,Maladie,Maladie,cdd,Soins infirmiers,60 ans et plus,12960.0,1728.0
+2025-07,Maladie,Maladie,cdd,Techniques/bâtiment,40-50 ans,2641.92,344.0
+2025-07,Maladie,Maladie,cdi,Administratif,Non défini,9560.0,1216.0
+2025-07,Maladie,Maladie,cdi,Administratif/médical,20-30 ans,48384.0,6048.0
+2025-07,Maladie,Maladie,cdi,Administratif/médical,Non défini,15120.0,2016.0
+2025-07,Maladie,Maladie,cdi,Bloc opératoire,20-30 ans,39285.0,4590.0
+2025-07,Maladie,Maladie,cdi,Bloc opératoire,30-40 ans,13248.0,1104.0
+2025-07,Maladie,Maladie,cdi,Bloc opératoire,Non défini,131085.0,15513.0
+2025-07,Maladie,Maladie,cdi,Information médicale,Non défini,8505.0,1134.0
+2025-07,Maladie,Maladie,cdi,Laboratoire,30-40 ans,92340.0,12312.0
+2025-07,Maladie,Maladie,cdi,Logistique,Moins de 20 ans,5940.0,792.0
+2025-07,Maladie,Maladie,cdi,Logistique,Non défini,3024.0,0.0
+2025-07,Maladie,Maladie,cdi,Médical,20-30 ans,11016.0,1404.0
+2025-07,Maladie,Maladie,cdi,Médical,30-40 ans,13041.0,1674.0
+2025-07,Maladie,Maladie,cdi,Médical,Non défini,27456.0,3596.0
+2025-07,Maladie,Maladie,cdi,Pharmacie,Non défini,5818.5,903.0
+2025-07,Maladie,Maladie,cdi,Psycho-social,Moins de 20 ans,2641.92,344.0
+2025-07,Maladie,Maladie,cdi,Psycho-social,Non défini,92340.0,12312.0
+2025-07,Maladie,Maladie,cdi,Pédiatrie/néonat,Non défini,3240.0,270.0
+2025-07,Maladie,Maladie,cdi,Rééducation,Non défini,8400.0,1120.0
+2025-07,Maladie,Maladie,cdi,Soins infirmiers,20-30 ans,25920.0,3348.0
+2025-07,Maladie,Maladie,cdi,Soins infirmiers,Non défini,116718.0,12757.0
+2025-07,Maladie,Maladie,cdi,Techniques/bâtiment,Non défini,2688.0,336.0
+2025-07,Événements familiaux,Décès,cdd,Soins infirmiers,50-60 ans,432.0,0.0
+2025-07,Événements familiaux,Décès,cdi,Administratif/médical,Non défini,3510.0,468.0
+2025-07,Événements familiaux,Décès,cdi,Bloc opératoire,Non défini,864.0,108.0
+2025-07,Événements familiaux,Décès,cdi,Médical,30-40 ans,3510.0,468.0
+2025-07,Événements familiaux,Décès,cdi,Médical,Non défini,3510.0,468.0
+2025-07,Événements familiaux,Déménagement,cdi,Administratif/médical,Non défini,3510.0,468.0
+2025-07,Événements familiaux,Déménagement,cdi,Médical,Non défini,1050.0,140.0
+2025-07,Événements familiaux,Enfant malade,cdd,Soins infirmiers,20-30 ans,1728.0,144.0
+2025-07,Événements familiaux,Enfant malade,cdd,Soins infirmiers,60 ans et plus,6480.0,864.0
+2025-07,Événements familiaux,Enfant malade,cdi,Bloc opératoire,30-40 ans,4416.0,368.0
+2025-07,Événements familiaux,Enfant malade,cdi,Bloc opératoire,Non défini,4416.0,368.0
+2025-07,Événements familiaux,Enfant malade,cdi,Médical,30-40 ans,3510.0,468.0
+2025-07,Événements familiaux,Enfant malade,cdi,Médical,Non défini,3510.0,468.0
+2025-07,Événements familiaux,Enfant malade,cdi,Pharmacie,Non défini,1755.0,546.0
+2025-07,Événements familiaux,Enfant malade,cdi,Rééducation,Non défini,3360.0,448.0
+2025-07,Événements familiaux,Enfant malade,cdi,Soins infirmiers,Non défini,5832.0,594.0
+2025-07,Événements familiaux,Mariage,cdi,Pharmacie,Non défini,576.0,72.0
+2025-07,Événements familiaux,Mariage,cdi,Soins infirmiers,20-30 ans,23760.0,3168.0
+2025-07,Événements familiaux,Mariage,cdi,Soins infirmiers,Non défini,11880.0,1584.0
+2025-08,Absences non payées,Divers,cdi,Administratif/médical,Non défini,4590.0,612.0
+2025-08,Accidentologie,Accident de travail,cdd,Médical,20-30 ans,2304.0,288.0
+2025-08,Accidentologie,Accident de travail,cdd,Médical,30-40 ans,2304.0,288.0
+2025-08,Accidentologie,Accident de travail,cdd,Techniques/bâtiment,40-50 ans,660.48,86.0
+2025-08,Accidentologie,Accident de travail,cdi,Administratif/médical,20-30 ans,10752.0,1344.0
+2025-08,Accidentologie,Accident de travail,cdi,Bloc opératoire,30-40 ans,2208.0,184.0
+2025-08,Accidentologie,Accident de travail,cdi,Bloc opératoire,Non défini,12960.0,1528.0
+2025-08,Accidentologie,Accident de travail,cdi,Information médicale,Non défini,1215.0,162.0
+2025-08,Accidentologie,Accident de travail,cdi,Médical,20-30 ans,3924.0,504.0
+2025-08,Accidentologie,Accident de travail,cdi,Médical,30-40 ans,4059.0,522.0
+2025-08,Accidentologie,Accident de travail,cdi,Médical,Non défini,6204.0,808.0
+2025-08,Accidentologie,Accident de travail,cdi,Psycho-social,Moins de 20 ans,660.48,86.0
+2025-08,Accidentologie,Accident de travail,cdi,Rééducation,Non défini,1680.0,224.0
+2025-08,Accidentologie,Accident de travail,cdi,Soins infirmiers,20-30 ans,1080.0,90.0
+2025-08,Accidentologie,Accident de travail,cdi,Soins infirmiers,Non défini,540.0,45.0
+2025-08,Accidentologie,Accident de travail,cdi,Techniques/bâtiment,Non défini,832.0,104.0
+2025-08,Accidentologie,Maladie professionnelle,cdd,Soins infirmiers,20-30 ans,864.0,72.0
+2025-08,Aucune,Aucune,apprenti,Administratif,20-30 ans,67.5,0.0
+2025-08,Aucune,Aucune,apprenti,Bloc opératoire,20-30 ans,374.0,31.0
+2025-08,Aucune,Aucune,apprenti,Hygiène/Hôtellerie,20-30 ans,130.0,13.0
+2025-08,Aucune,Aucune,apprenti,Laboratoire,20-30 ans,64.0,0.0
+2025-08,Aucune,Aucune,apprenti,Logistique,20-30 ans,135.0,18.0
+2025-08,Aucune,Aucune,apprenti,Médical,20-30 ans,149.2,15.0
+2025-08,Aucune,Aucune,apprenti,Soins infirmiers,20-30 ans,464.0,34.0
+2025-08,Aucune,Aucune,apprenti,Sécurité,20-30 ans,100.0,0.0
+2025-08,Aucune,Aucune,cdd,Administratif,20-30 ans,694.0,74.0
+2025-08,Aucune,Aucune,cdd,Administratif,30-40 ans,1001.0,98.0
+2025-08,Aucune,Aucune,cdd,Administratif,40-50 ans,952.5,104.0
+2025-08,Aucune,Aucune,cdd,Administratif,50-60 ans,240.0,32.0
+2025-08,Aucune,Aucune,cdd,Administratif,60 ans et plus,255.0,37.0
+2025-08,Aucune,Aucune,cdd,Administratif,Moins de 20 ans,135.0,18.0
+2025-08,Aucune,Aucune,cdd,Administratif/médical,20-30 ans,270.0,36.0
+2025-08,Aucune,Aucune,cdd,Administratif/médical,30-40 ans,135.0,18.0
+2025-08,Aucune,Aucune,cdd,Administratif/médical,40-50 ans,240.0,32.0
+2025-08,Aucune,Aucune,cdd,Administratif/médical,60 ans et plus,135.0,18.0
+2025-08,Aucune,Aucune,cdd,Biomédical,20-30 ans,256.0,16.0
+2025-08,Aucune,Aucune,cdd,Bloc opératoire,20-30 ans,1055.0,102.0
+2025-08,Aucune,Aucune,cdd,Bloc opératoire,30-40 ans,120.0,19.0
+2025-08,Aucune,Aucune,cdd,Bloc opératoire,40-50 ans,921.0,86.0
+2025-08,Aucune,Aucune,cdd,Bloc opératoire,50-60 ans,662.0,76.0
+2025-08,Aucune,Aucune,cdd,Bloc opératoire,60 ans et plus,263.0,0.0
+2025-08,Aucune,Aucune,cdd,Direction,40-50 ans,128.0,16.0
+2025-08,Aucune,Aucune,cdd,Hygiène/Hôtellerie,40-50 ans,60.0,0.0
+2025-08,Aucune,Aucune,cdd,Hygiène/Hôtellerie,50-60 ans,130.0,0.0
+2025-08,Aucune,Aucune,cdd,Imagerie,20-30 ans,398.68,34.0
+2025-08,Aucune,Aucune,cdd,Imagerie,30-40 ans,212.0,9.0
+2025-08,Aucune,Aucune,cdd,Imagerie,40-50 ans,112.8,9.0
+2025-08,Aucune,Aucune,cdd,Imagerie,50-60 ans,135.0,18.0
+2025-08,Aucune,Aucune,cdd,Imagerie,60 ans et plus,117.6,1.0
+2025-08,Aucune,Aucune,cdd,Imagerie,Moins de 20 ans,64.0,8.0
+2025-08,Aucune,Aucune,cdd,Information médicale,20-30 ans,135.0,18.0
+2025-08,Aucune,Aucune,cdd,Information médicale,40-50 ans,363.0,42.0
+2025-08,Aucune,Aucune,cdd,Information médicale,60 ans et plus,135.0,18.0
+2025-08,Aucune,Aucune,cdd,Juridique,30-40 ans,128.0,16.0
+2025-08,Aucune,Aucune,cdd,Laboratoire,20-30 ans,323.0,41.0
+2025-08,Aucune,Aucune,cdd,Laboratoire,30-40 ans,361.0,46.0
+2025-08,Aucune,Aucune,cdd,Laboratoire,40-50 ans,336.0,32.0
+2025-08,Aucune,Aucune,cdd,Laboratoire,50-60 ans,195.0,25.0
+2025-08,Aucune,Aucune,cdd,Logistique,20-30 ans,260.0,0.0
+2025-08,Aucune,Aucune,cdd,Logistique,30-40 ans,195.0,18.0
+2025-08,Aucune,Aucune,cdd,Logistique,Moins de 20 ans,135.0,18.0
+2025-08,Aucune,Aucune,cdd,Médical,20-30 ans,613.0,49.0
+2025-08,Aucune,Aucune,cdd,Médical,30-40 ans,673.8,71.0
+2025-08,Aucune,Aucune,cdd,Médical,40-50 ans,949.6,86.0
+2025-08,Aucune,Aucune,cdd,Médical,50-60 ans,1180.0,126.0
+2025-08,Aucune,Aucune,cdd,Médical,60 ans et plus,270.0,36.0
+2025-08,Aucune,Aucune,cdd,Pharmacie,20-30 ans,375.0,32.0
+2025-08,Aucune,Aucune,cdd,Pharmacie,30-40 ans,200.0,0.0
+2025-08,Aucune,Aucune,cdd,Pharmacie,40-50 ans,105.0,14.0
+2025-08,Aucune,Aucune,cdd,Pharmacie,Moins de 20 ans,9.6,0.0
+2025-08,Aucune,Aucune,cdd,Psycho-social,40-50 ans,202.5,18.0
+2025-08,Aucune,Aucune,cdd,Pédiatrie/néonat,20-30 ans,9.6,1.0
+2025-08,Aucune,Aucune,cdd,Pédiatrie/néonat,Moins de 20 ans,135.0,18.0
+2025-08,Aucune,Aucune,cdd,Qualité,20-30 ans,208.0,26.0
+2025-08,Aucune,Aucune,cdd,Qualité,Moins de 20 ans,128.0,16.0
+2025-08,Aucune,Aucune,cdd,Recherche,30-40 ans,256.0,32.0
+2025-08,Aucune,Aucune,cdd,Rééducation,20-30 ans,135.0,18.0
+2025-08,Aucune,Aucune,cdd,Rééducation,50-60 ans,135.0,18.0
+2025-08,Aucune,Aucune,cdd,Rééducation,60 ans et plus,240.0,32.0
+2025-08,Aucune,Aucune,cdd,Rééducation,Moins de 20 ans,105.0,14.0
+2025-08,Aucune,Aucune,cdd,Soins infirmiers,20-30 ans,2895.0,283.0
+2025-08,Aucune,Aucune,cdd,Soins infirmiers,30-40 ans,1441.18,112.0
+2025-08,Aucune,Aucune,cdd,Soins infirmiers,40-50 ans,1219.0,96.0
+2025-08,Aucune,Aucune,cdd,Soins infirmiers,50-60 ans,1623.0,128.0
+2025-08,Aucune,Aucune,cdd,Soins infirmiers,60 ans et plus,533.0,40.0
+2025-08,Aucune,Aucune,cdd,Soins infirmiers,Moins de 20 ans,469.0,26.0
+2025-08,Aucune,Aucune,cdd,Sécurité,20-30 ans,128.0,0.0
+2025-08,Aucune,Aucune,cdd,Sécurité,60 ans et plus,100.0,0.0
+2025-08,Aucune,Aucune,cdd,Techniques/bâtiment,20-30 ans,149.4,19.0
+2025-08,Aucune,Aucune,cdd,Techniques/bâtiment,40-50 ans,270.0,36.0
+2025-08,Aucune,Aucune,cdi,Administratif,20-30 ans,3333.0,316.0
+2025-08,Aucune,Aucune,cdi,Administratif,30-40 ans,679.0,90.0
+2025-08,Aucune,Aucune,cdi,Administratif,40-50 ans,405.0,54.0
+2025-08,Aucune,Aucune,cdi,Administratif,Moins de 20 ans,323.6,41.0
+2025-08,Aucune,Aucune,cdi,Administratif,Non défini,8792.5,900.0
+2025-08,Aucune,Aucune,cdi,Administratif/médical,20-30 ans,405.0,54.0
+2025-08,Aucune,Aucune,cdi,Administratif/médical,30-40 ans,120.0,19.0
+2025-08,Aucune,Aucune,cdi,Administratif/médical,Moins de 20 ans,270.0,18.0
+2025-08,Aucune,Aucune,cdi,Administratif/médical,Non défini,1852.5,248.0
+2025-08,Aucune,Aucune,cdi,Biomédical,20-30 ans,839.0,68.0
+2025-08,Aucune,Aucune,cdi,Biomédical,30-40 ans,19.2,2.0
+2025-08,Aucune,Aucune,cdi,Biomédical,Non défini,1256.0,103.0
+2025-08,Aucune,Aucune,cdi,Bloc opératoire,20-30 ans,2253.1,203.0
+2025-08,Aucune,Aucune,cdi,Bloc opératoire,30-40 ans,429.1,59.0
+2025-08,Aucune,Aucune,cdi,Bloc opératoire,40-50 ans,120.0,19.0
+2025-08,Aucune,Aucune,cdi,Bloc opératoire,Moins de 20 ans,900.5,98.0
+2025-08,Aucune,Aucune,cdi,Bloc opératoire,Non défini,9967.1,925.0
+2025-08,Aucune,Aucune,cdi,Direction,Non défini,608.0,61.0
+2025-08,Aucune,Aucune,cdi,Hygiène/Hôtellerie,20-30 ans,432.0,34.0
+2025-08,Aucune,Aucune,cdi,Hygiène/Hôtellerie,30-40 ans,130.0,13.0
+2025-08,Aucune,Aucune,cdi,Hygiène/Hôtellerie,Moins de 20 ans,130.0,0.0
+2025-08,Aucune,Aucune,cdi,Hygiène/Hôtellerie,Non défini,1490.0,97.0
+2025-08,Aucune,Aucune,cdi,Imagerie,20-30 ans,845.0,87.0
+2025-08,Aucune,Aucune,cdi,Imagerie,30-40 ans,476.0,43.0
+2025-08,Aucune,Aucune,cdi,Imagerie,40-50 ans,173.4,4.0
+2025-08,Aucune,Aucune,cdi,Imagerie,Moins de 20 ans,172.0,8.0
+2025-08,Aucune,Aucune,cdi,Imagerie,Non défini,2586.0,194.0
+2025-08,Aucune,Aucune,cdi,Information médicale,20-30 ans,370.5,58.0
+2025-08,Aucune,Aucune,cdi,Information médicale,30-40 ans,128.0,16.0
+2025-08,Aucune,Aucune,cdi,Information médicale,Non défini,1807.0,240.0
+2025-08,Aucune,Aucune,cdi,Juridique,20-30 ans,96.0,8.0
+2025-08,Aucune,Aucune,cdi,Juridique,Non défini,256.0,32.0
+2025-08,Aucune,Aucune,cdi,Laboratoire,20-30 ans,1421.5,177.0
+2025-08,Aucune,Aucune,cdi,Laboratoire,30-40 ans,375.0,0.0
+2025-08,Aucune,Aucune,cdi,Laboratoire,40-50 ans,231.0,18.0
+2025-08,Aucune,Aucune,cdi,Laboratoire,Moins de 20 ans,114.6,0.0
+2025-08,Aucune,Aucune,cdi,Laboratoire,Non défini,4362.1,322.0
+2025-08,Aucune,Aucune,cdi,Logistique,20-30 ans,955.0,120.0
+2025-08,Aucune,Aucune,cdi,Logistique,Moins de 20 ans,105.0,14.0
+2025-08,Aucune,Aucune,cdi,Logistique,Non défini,2176.0,258.0
+2025-08,Aucune,Aucune,cdi,Maïeutique,20-30 ans,9.6,0.0
+2025-08,Aucune,Aucune,cdi,Maïeutique,Non défini,936.0,78.0
+2025-08,Aucune,Aucune,cdi,Médical,20-30 ans,4100.08,433.0
+2025-08,Aucune,Aucune,cdi,Médical,30-40 ans,1725.9,218.0
+2025-08,Aucune,Aucune,cdi,Médical,40-50 ans,270.0,36.0
+2025-08,Aucune,Aucune,cdi,Médical,Moins de 20 ans,308.0,30.0
+2025-08,Aucune,Aucune,cdi,Médical,Non défini,14361.44,1485.0
+2025-08,Aucune,Aucune,cdi,Pharmacie,20-30 ans,664.0,69.0
+2025-08,Aucune,Aucune,cdi,Pharmacie,Moins de 20 ans,682.68,90.0
+2025-08,Aucune,Aucune,cdi,Pharmacie,Non défini,4467.0,475.0
+2025-08,Aucune,Aucune,cdi,Psycho-social,20-30 ans,135.0,18.0
+2025-08,Aucune,Aucune,cdi,Psycho-social,Non défini,892.5,92.0
+2025-08,Aucune,Aucune,cdi,Pédiatrie/néonat,20-30 ans,231.0,18.0
+2025-08,Aucune,Aucune,cdi,Pédiatrie/néonat,30-40 ans,108.0,9.0
+2025-08,Aucune,Aucune,cdi,Pédiatrie/néonat,Non défini,312.0,9.0
+2025-08,Aucune,Aucune,cdi,Qualité,20-30 ans,128.0,16.0
+2025-08,Aucune,Aucune,cdi,Qualité,Moins de 20 ans,128.0,16.0
+2025-08,Aucune,Aucune,cdi,Qualité,Non défini,792.0,70.0
+2025-08,Aucune,Aucune,cdi,Recherche,20-30 ans,263.0,16.0
+2025-08,Aucune,Aucune,cdi,Recherche,30-40 ans,128.0,0.0
+2025-08,Aucune,Aucune,cdi,Recherche,Moins de 20 ans,192.0,8.0
+2025-08,Aucune,Aucune,cdi,Recherche,Non défini,1247.0,109.0
+2025-08,Aucune,Aucune,cdi,Rééducation,20-30 ans,857.0,95.0
+2025-08,Aucune,Aucune,cdi,Rééducation,Non défini,2362.5,228.0
+2025-08,Aucune,Aucune,cdi,Soins infirmiers,20-30 ans,5253.5,472.0
+2025-08,Aucune,Aucune,cdi,Soins infirmiers,30-40 ans,2315.6,190.0
+2025-08,Aucune,Aucune,cdi,Soins infirmiers,40-50 ans,760.0,49.0
+2025-08,Aucune,Aucune,cdi,Soins infirmiers,Moins de 20 ans,1259.0,102.0
+2025-08,Aucune,Aucune,cdi,Soins infirmiers,Non défini,26144.92,2065.0
+2025-08,Aucune,Aucune,cdi,Sécurité,20-30 ans,498.0,36.0
+2025-08,Aucune,Aucune,cdi,Sécurité,Non défini,674.0,31.0
+2025-08,Aucune,Aucune,cdi,Techniques/bâtiment,20-30 ans,383.6,50.0
+2025-08,Aucune,Aucune,cdi,Techniques/bâtiment,Moins de 20 ans,144.6,18.0
+2025-08,Aucune,Aucune,cdi,Techniques/bâtiment,Non défini,986.98,121.0
+2025-08,Autres,Formation,cdi,Soins infirmiers,Non défini,810.0,108.0
+2025-08,Maladie,Longue maladie,cdi,Médical,30-40 ans,1755.0,234.0
+2025-08,Maladie,Longue maladie,cdi,Médical,Non défini,1755.0,234.0
+2025-08,Maladie,Maladie,cdd,Logistique,30-40 ans,5940.0,792.0
+2025-08,Maladie,Maladie,cdd,Médical,20-30 ans,6912.0,864.0
+2025-08,Maladie,Maladie,cdd,Médical,30-40 ans,6912.0,864.0
+2025-08,Maladie,Maladie,cdd,Soins infirmiers,20-30 ans,5184.0,432.0
+2025-08,Maladie,Maladie,cdd,Soins infirmiers,60 ans et plus,12960.0,1728.0
+2025-08,Maladie,Maladie,cdd,Techniques/bâtiment,40-50 ans,2641.92,344.0
+2025-08,Maladie,Maladie,cdi,Administratif,Non défini,8920.0,1136.0
+2025-08,Maladie,Maladie,cdi,Administratif/médical,20-30 ans,43008.0,5376.0
+2025-08,Maladie,Maladie,cdi,Administratif/médical,Non défini,15120.0,2016.0
+2025-08,Maladie,Maladie,cdi,Bloc opératoire,20-30 ans,39285.0,4590.0
+2025-08,Maladie,Maladie,cdi,Bloc opératoire,30-40 ans,13248.0,1104.0
+2025-08,Maladie,Maladie,cdi,Bloc opératoire,Non défini,123905.0,14530.0
+2025-08,Maladie,Maladie,cdi,Information médicale,Non défini,8505.0,1134.0
+2025-08,Maladie,Maladie,cdi,Laboratoire,30-40 ans,92340.0,12312.0
+2025-08,Maladie,Maladie,cdi,Logistique,Moins de 20 ans,5940.0,792.0
+2025-08,Maladie,Maladie,cdi,Logistique,Non défini,2688.0,0.0
+2025-08,Maladie,Maladie,cdi,Médical,20-30 ans,10152.0,1296.0
+2025-08,Maladie,Maladie,cdi,Médical,30-40 ans,12177.0,1566.0
+2025-08,Maladie,Maladie,cdi,Médical,Non défini,26592.0,3488.0
+2025-08,Maladie,Maladie,cdi,Pharmacie,Non défini,5434.5,829.0
+2025-08,Maladie,Maladie,cdi,Psycho-social,Moins de 20 ans,2641.92,344.0
+2025-08,Maladie,Maladie,cdi,Psycho-social,Non défini,92340.0,12312.0
+2025-08,Maladie,Maladie,cdi,Pédiatrie/néonat,Non défini,3240.0,270.0
+2025-08,Maladie,Maladie,cdi,Rééducation,Non défini,8400.0,1120.0
+2025-08,Maladie,Maladie,cdi,Soins infirmiers,20-30 ans,25920.0,3348.0
+2025-08,Maladie,Maladie,cdi,Soins infirmiers,Non défini,115806.0,12615.0
+2025-08,Maladie,Maladie,cdi,Techniques/bâtiment,Non défini,2496.0,312.0
+2025-08,Événements familiaux,Décès,cdd,Soins infirmiers,50-60 ans,384.0,0.0
+2025-08,Événements familiaux,Décès,cdi,Administratif/médical,Non défini,3510.0,468.0
+2025-08,Événements familiaux,Décès,cdi,Bloc opératoire,Non défini,768.0,96.0
+2025-08,Événements familiaux,Décès,cdi,Médical,30-40 ans,3510.0,468.0
+2025-08,Événements familiaux,Décès,cdi,Médical,Non défini,3510.0,468.0
+2025-08,Événements familiaux,Déménagement,cdi,Administratif/médical,Non défini,3510.0,468.0
+2025-08,Événements familiaux,Déménagement,cdi,Médical,Non défini,1050.0,140.0
+2025-08,Événements familiaux,Enfant malade,cdd,Soins infirmiers,20-30 ans,1728.0,144.0
+2025-08,Événements familiaux,Enfant malade,cdd,Soins infirmiers,60 ans et plus,6480.0,864.0
+2025-08,Événements familiaux,Enfant malade,cdi,Bloc opératoire,30-40 ans,4416.0,368.0
+2025-08,Événements familiaux,Enfant malade,cdi,Bloc opératoire,Non défini,4416.0,368.0
+2025-08,Événements familiaux,Enfant malade,cdi,Médical,30-40 ans,3510.0,468.0
+2025-08,Événements familiaux,Enfant malade,cdi,Médical,Non défini,3510.0,468.0
+2025-08,Événements familiaux,Enfant malade,cdi,Pharmacie,Non défini,1755.0,494.0
+2025-08,Événements familiaux,Enfant malade,cdi,Rééducation,Non défini,3360.0,448.0
+2025-08,Événements familiaux,Enfant malade,cdi,Soins infirmiers,Non défini,5832.0,594.0
+2025-08,Événements familiaux,Mariage,cdi,Pharmacie,Non défini,512.0,64.0
+2025-08,Événements familiaux,Mariage,cdi,Soins infirmiers,20-30 ans,23760.0,3168.0
+2025-08,Événements familiaux,Mariage,cdi,Soins infirmiers,Non défini,11880.0,1584.0
+,Absences non payées,Divers,cdi,Administratif/médical,Non défini,1086.64,408.0
+,Accidentologie,Accident de travail,cdd,Médical,20-30 ans,1007.82,216.0
+,Accidentologie,Accident de travail,cdd,Médical,30-40 ans,1007.82,216.0
+,Accidentologie,Accident de travail,cdi,Administratif/médical,20-30 ans,4703.16,1008.0
+,Accidentologie,Accident de travail,cdi,Bloc opératoire,30-40 ans,9360.08,276.0
+,Accidentologie,Accident de travail,cdi,Bloc opératoire,Non défini,14063.24,1284.0
+,Accidentologie,Accident de travail,cdi,Information médicale,Non défini,287.64,108.0
+,Accidentologie,Accident de travail,cdi,Médical,20-30 ans,1391.34,360.0
+,Accidentologie,Accident de travail,cdi,Médical,30-40 ans,1423.3,372.0
+,Accidentologie,Accident de travail,cdi,Médical,Non défini,1972.47,576.0
+,Accidentologie,Accident de travail,cdi,Rééducation,Non défini,530.08,192.0
+,Accidentologie,Accident de travail,cdi,Soins infirmiers,20-30 ans,3589.6,120.0
+,Accidentologie,Accident de travail,cdi,Soins infirmiers,Non défini,1794.8,60.0
+,Accidentologie,Accident de travail,cdi,Techniques/bâtiment,Non défini,281.6,96.0
+,Accidentologie,Maladie professionnelle,cdd,Soins infirmiers,20-30 ans,2871.68,96.0
+,Aucune,Aucune,apprenti,Administratif,20-30 ans,30.98,0.0
+,Aucune,Aucune,apprenti,Bloc opératoire,20-30 ans,99.12,24.0
+,Aucune,Aucune,apprenti,Hygiène/Hôtellerie,20-30 ans,56.96,12.0
+,Aucune,Aucune,apprenti,Laboratoire,20-30 ans,56.019999999999996,0.0
+,Aucune,Aucune,apprenti,Logistique,20-30 ans,31.96,12.0
+,Aucune,Aucune,apprenti,Médical,20-30 ans,56.96,12.0
+,Aucune,Aucune,apprenti,Soins infirmiers,20-30 ans,206.71,24.0
+,Aucune,Aucune,apprenti,Sécurité,20-30 ans,95.63,0.0
+,Aucune,Aucune,cdd,Administratif,20-30 ans,427.86,60.0
+,Aucune,Aucune,cdd,Administratif,30-40 ans,627.23,72.0
+,Aucune,Aucune,cdd,Administratif,40-50 ans,257.04,72.0
+,Aucune,Aucune,cdd,Administratif,50-60 ans,65.09,24.0
+,Aucune,Aucune,cdd,Administratif,60 ans et plus,83.27,24.0
+,Aucune,Aucune,cdd,Administratif,Moins de 20 ans,31.96,12.0
+,Aucune,Aucune,cdd,Administratif/médical,20-30 ans,63.92,24.0
+,Aucune,Aucune,cdd,Administratif/médical,30-40 ans,31.96,12.0
+,Aucune,Aucune,cdd,Administratif/médical,40-50 ans,65.09,24.0
+,Aucune,Aucune,cdd,Administratif/médical,60 ans et plus,31.96,12.0
+,Aucune,Aucune,cdd,Biomédical,20-30 ans,111.98,12.0
+,Aucune,Aucune,cdd,Bloc opératoire,20-30 ans,670.42,84.0
+,Aucune,Aucune,cdd,Bloc opératoire,30-40 ans,51.31,12.0
+,Aucune,Aucune,cdd,Bloc opératoire,40-50 ans,694.06,72.0
+,Aucune,Aucune,cdd,Bloc opératoire,50-60 ans,969.31,72.0
+,Aucune,Aucune,cdd,Bloc opératoire,60 ans et plus,87.95,0.0
+,Aucune,Aucune,cdd,Direction,40-50 ans,55.99,12.0
+,Aucune,Aucune,cdd,Hygiène/Hôtellerie,40-50 ans,83.48,0.0
+,Aucune,Aucune,cdd,Hygiène/Hôtellerie,50-60 ans,56.96,0.0
+,Aucune,Aucune,cdd,Imagerie,20-30 ans,143.94,24.0
+,Aucune,Aucune,cdd,Imagerie,30-40 ans,394.15999999999997,12.0
+,Aucune,Aucune,cdd,Imagerie,40-50 ans,358.96,12.0
+,Aucune,Aucune,cdd,Imagerie,50-60 ans,31.96,12.0
+,Aucune,Aucune,cdd,Imagerie,60 ans et plus,358.96,0.0
+,Aucune,Aucune,cdd,Imagerie,Moins de 20 ans,56.019999999999996,12.0
+,Aucune,Aucune,cdd,Information médicale,20-30 ans,31.96,12.0
+,Aucune,Aucune,cdd,Information médicale,40-50 ans,432.5,36.0
+,Aucune,Aucune,cdd,Information médicale,60 ans et plus,31.96,12.0
+,Aucune,Aucune,cdd,Juridique,30-40 ans,55.99,12.0
+,Aucune,Aucune,cdd,Laboratoire,20-30 ans,171.43,36.0
+,Aucune,Aucune,cdd,Laboratoire,30-40 ans,201.16,48.0
+,Aucune,Aucune,cdd,Laboratoire,40-50 ans,150.72,24.0
+,Aucune,Aucune,cdd,Laboratoire,50-60 ans,115.44,24.0
+,Aucune,Aucune,cdd,Logistique,20-30 ans,113.92,0.0
+,Aucune,Aucune,cdd,Logistique,30-40 ans,115.44,12.0
+,Aucune,Aucune,cdd,Logistique,Moins de 20 ans,31.96,12.0
+,Aucune,Aucune,cdd,Médical,20-30 ans,512.97,36.0
+,Aucune,Aucune,cdd,Médical,30-40 ans,160.97,48.0
+,Aucune,Aucune,cdd,Médical,40-50 ans,248.72,60.0
+,Aucune,Aucune,cdd,Médical,50-60 ans,351.31,84.0
+,Aucune,Aucune,cdd,Médical,60 ans et plus,63.92,24.0
+,Aucune,Aucune,cdd,Pharmacie,20-30 ans,97.05,24.0
+,Aucune,Aucune,cdd,Pharmacie,30-40 ans,191.26,0.0
+,Aucune,Aucune,cdd,Pharmacie,40-50 ans,33.13,12.0
+,Aucune,Aucune,cdd,Psycho-social,40-50 ans,62.94,12.0
+,Aucune,Aucune,cdd,Pédiatrie/néonat,Moins de 20 ans,31.96,12.0
+,Aucune,Aucune,cdd,Qualité,20-30 ans,86.36,24.0
+,Aucune,Aucune,cdd,Qualité,Moins de 20 ans,55.99,12.0
+,Aucune,Aucune,cdd,Recherche,30-40 ans,111.98,24.0
+,Aucune,Aucune,cdd,Rééducation,20-30 ans,31.96,12.0
+,Aucune,Aucune,cdd,Rééducation,50-60 ans,31.96,12.0
+,Aucune,Aucune,cdd,Rééducation,60 ans et plus,65.09,24.0
+,Aucune,Aucune,cdd,Rééducation,Moins de 20 ans,33.13,12.0
+,Aucune,Aucune,cdd,Soins infirmiers,20-30 ans,4045.5,276.0
+,Aucune,Aucune,cdd,Soins infirmiers,30-40 ans,2527.2,132.0
+,Aucune,Aucune,cdd,Soins infirmiers,40-50 ans,2711.5099999999998,120.0
+,Aucune,Aucune,cdd,Soins infirmiers,50-60 ans,3214.5699999999997,156.0
+,Aucune,Aucune,cdd,Soins infirmiers,60 ans et plus,1145.21,48.0
+,Aucune,Aucune,cdd,Soins infirmiers,Moins de 20 ans,533.51,24.0
+,Aucune,Aucune,cdd,Sécurité,20-30 ans,55.99,0.0
+,Aucune,Aucune,cdd,Sécurité,60 ans et plus,95.63,0.0
+,Aucune,Aucune,cdd,Techniques/bâtiment,20-30 ans,31.96,12.0
+,Aucune,Aucune,cdd,Techniques/bâtiment,40-50 ans,63.92,24.0
+,Aucune,Aucune,cdi,Administratif,20-30 ans,1370.13,240.0
+,Aucune,Aucune,cdi,Administratif,30-40 ans,218.16,72.0
+,Aucune,Aucune,cdi,Administratif,40-50 ans,95.88,36.0
+,Aucune,Aucune,cdi,Administratif,Moins de 20 ans,101.46000000000001,36.0
+,Aucune,Aucune,cdi,Administratif,Non défini,2993.82,660.0
+,Aucune,Aucune,cdi,Administratif/médical,20-30 ans,95.88,36.0
+,Aucune,Aucune,cdi,Administratif/médical,30-40 ans,51.31,12.0
+,Aucune,Aucune,cdi,Administratif/médical,Moins de 20 ans,63.92,12.0
+,Aucune,Aucune,cdi,Administratif/médical,Non défini,538.81,168.0
+,Aucune,Aucune,cdi,Biomédical,20-30 ans,953.05,60.0
+,Aucune,Aucune,cdi,Biomédical,Non défini,524.73,84.0
+,Aucune,Aucune,cdi,Bloc opératoire,20-30 ans,2093.25,168.0
+,Aucune,Aucune,cdi,Bloc opératoire,30-40 ans,549.92,48.0
+,Aucune,Aucune,cdi,Bloc opératoire,40-50 ans,51.31,12.0
+,Aucune,Aucune,cdi,Bloc opératoire,Moins de 20 ans,713.0699999999999,72.0
+,Aucune,Aucune,cdi,Bloc opératoire,Non défini,9135.58,780.0
+,Aucune,Aucune,cdi,Direction,Non défini,244.75,48.0
+,Aucune,Aucune,cdi,Hygiène/Hôtellerie,20-30 ans,284.35,36.0
+,Aucune,Aucune,cdi,Hygiène/Hôtellerie,30-40 ans,56.96,12.0
+,Aucune,Aucune,cdi,Hygiène/Hôtellerie,Moins de 20 ans,56.96,0.0
+,Aucune,Aucune,cdi,Hygiène/Hôtellerie,Non défini,870.86,96.0
+,Aucune,Aucune,cdi,Imagerie,20-30 ans,955.42,72.0
+,Aucune,Aucune,cdi,Imagerie,30-40 ans,480.03999999999996,36.0
+,Aucune,Aucune,cdi,Imagerie,40-50 ans,31.96,0.0
+,Aucune,Aucune,cdi,Imagerie,Moins de 20 ans,414.98,12.0
+,Aucune,Aucune,cdi,Imagerie,Non défini,3908.12,192.0
+,Aucune,Aucune,cdi,Information médicale,20-30 ans,154.16,48.0
+,Aucune,Aucune,cdi,Information médicale,30-40 ans,55.99,12.0
+,Aucune,Aucune,cdi,Information médicale,Non défini,556.01,168.0
+,Aucune,Aucune,cdi,Juridique,20-30 ans,85.63,12.0
+,Aucune,Aucune,cdi,Juridique,Non défini,111.98,24.0
+,Aucune,Aucune,cdi,Laboratoire,20-30 ans,1332.66,144.0
+,Aucune,Aucune,cdi,Laboratoire,30-40 ans,97.05,0.0
+,Aucune,Aucune,cdi,Laboratoire,40-50 ans,117.59,12.0
+,Aucune,Aucune,cdi,Laboratoire,Moins de 20 ans,33.13,0.0
+,Aucune,Aucune,cdi,Laboratoire,Non défini,3982.54,276.0
+,Aucune,Aucune,cdi,Logistique,20-30 ans,451.64,96.0
+,Aucune,Aucune,cdi,Logistique,Moins de 20 ans,33.13,12.0
+,Aucune,Aucune,cdi,Logistique,Non défini,712.55,180.0
+,Aucune,Aucune,cdi,Maïeutique,Non défini,2410.65,108.0
+,Aucune,Aucune,cdi,Médical,20-30 ans,2400.07,312.0
+,Aucune,Aucune,cdi,Médical,30-40 ans,414.5,144.0
+,Aucune,Aucune,cdi,Médical,40-50 ans,63.92,24.0
+,Aucune,Aucune,cdi,Médical,Moins de 20 ans,160.82,24.0
+,Aucune,Aucune,cdi,Médical,Non défini,4223.02,1044.0
+,Aucune,Aucune,cdi,Pharmacie,20-30 ans,267.34,60.0
+,Aucune,Aucune,cdi,Pharmacie,Moins de 20 ans,159.8,60.0
+,Aucune,Aucune,cdi,Pharmacie,Non défini,1386.1200000000001,348.0
+,Aucune,Aucune,cdi,Psycho-social,20-30 ans,31.96,12.0
+,Aucune,Aucune,cdi,Psycho-social,Non défini,259.38,72.0
+,Aucune,Aucune,cdi,Pédiatrie/néonat,20-30 ans,117.59,12.0
+,Aucune,Aucune,cdi,Pédiatrie/néonat,30-40 ans,358.96,12.0
+,Aucune,Aucune,cdi,Pédiatrie/néonat,Non défini,803.55,12.0
+,Aucune,Aucune,cdi,Qualité,20-30 ans,55.99,12.0
+,Aucune,Aucune,cdi,Qualité,Moins de 20 ans,55.99,12.0
+,Aucune,Aucune,cdi,Qualité,Non défini,310.32,60.0
+,Aucune,Aucune,cdi,Recherche,20-30 ans,87.95,12.0
+,Aucune,Aucune,cdi,Recherche,30-40 ans,55.99,0.0
+,Aucune,Aucune,cdi,Recherche,Moins de 20 ans,171.26,12.0
+,Aucune,Aucune,cdi,Recherche,Non défini,468.19,84.0
+,Aucune,Aucune,cdi,Rééducation,20-30 ans,555.13,72.0
+,Aucune,Aucune,cdi,Rééducation,Non défini,648.75,168.0
+,Aucune,Aucune,cdi,Soins infirmiers,20-30 ans,6866.97,456.0
+,Aucune,Aucune,cdi,Soins infirmiers,30-40 ans,3806.18,180.0
+,Aucune,Aucune,cdi,Soins infirmiers,40-50 ans,1612.6599999999999,60.0
+,Aucune,Aucune,cdi,Soins infirmiers,Moins de 20 ans,1550.81,96.0
+,Aucune,Aucune,cdi,Soins infirmiers,Non défini,35228.99,2112.0
+,Aucune,Aucune,cdi,Sécurité,20-30 ans,215.54,24.0
+,Aucune,Aucune,cdi,Sécurité,Non défini,1022.13,36.0
+,Aucune,Aucune,cdi,Techniques/bâtiment,20-30 ans,99.12,36.0
+,Aucune,Aucune,cdi,Techniques/bâtiment,Moins de 20 ans,31.96,12.0
+,Aucune,Aucune,cdi,Techniques/bâtiment,Non défini,277.14,84.0
+,Autres,Formation,cdi,Soins infirmiers,Non défini,191.76,72.0
+,Maladie,Longue maladie,cdi,Médical,30-40 ans,415.48,156.0
+,Maladie,Longue maladie,cdi,Médical,Non défini,415.48,156.0
+,Maladie,Maladie,cdd,Logistique,30-40 ans,1406.24,528.0
+,Maladie,Maladie,cdd,Médical,20-30 ans,3023.46,648.0
+,Maladie,Maladie,cdd,Médical,30-40 ans,3023.46,648.0
+,Maladie,Maladie,cdd,Soins infirmiers,20-30 ans,17230.079999999998,576.0
+,Maladie,Maladie,cdd,Soins infirmiers,60 ans et plus,3068.16,1152.0
+,Maladie,Maladie,cdi,Administratif,Non défini,3224.7200000000003,1248.0
+,Maladie,Maladie,cdi,Administratif/médical,20-30 ans,18812.64,4032.0
+,Maladie,Maladie,cdi,Administratif/médical,Non défini,3579.52,1344.0
+,Maladie,Maladie,cdi,Bloc opératoire,20-30 ans,49307.4,3780.0
+,Maladie,Maladie,cdi,Bloc opératoire,30-40 ans,56160.479999999996,1656.0
+,Maladie,Maladie,cdi,Bloc opératoire,Non défini,169483.43,13344.0
+,Maladie,Maladie,cdi,Information médicale,Non défini,2013.48,756.0
+,Maladie,Maladie,cdi,Laboratoire,30-40 ans,21860.64,8208.0
+,Maladie,Maladie,cdi,Logistique,Moins de 20 ans,1406.24,528.0
+,Maladie,Maladie,cdi,Logistique,Non défini,2352.84,0.0
+,Maladie,Maladie,cdi,Médical,20-30 ans,3790.5,936.0
+,Maladie,Maladie,cdi,Médical,30-40 ans,4269.9,1116.0
+,Maladie,Maladie,cdi,Médical,Non défini,7765.24,2424.0
+,Maladie,Maladie,cdi,Pharmacie,Non défini,2098.06,576.0
+,Maladie,Maladie,cdi,Psycho-social,Non défini,21860.64,8208.0
+,Maladie,Maladie,cdi,Pédiatrie/néonat,Non défini,10768.8,360.0
+,Maladie,Maladie,cdi,Rééducation,Non défini,2650.4,960.0
+,Maladie,Maladie,cdi,Soins infirmiers,20-30 ans,12804.16,2352.0
+,Maladie,Maladie,cdi,Soins infirmiers,Non défini,177912.38999999998,11784.0
+,Maladie,Maladie,cdi,Techniques/bâtiment,Non défini,844.8,288.0
+,Événements familiaux,Décès,cdd,Soins infirmiers,50-60 ans,342.52,0.0
+,Événements familiaux,Décès,cdi,Administratif/médical,Non défini,830.96,312.0
+,Événements familiaux,Décès,cdi,Bloc opératoire,Non défini,335.94,72.0
+,Événements familiaux,Décès,cdi,Médical,30-40 ans,830.96,312.0
+,Événements familiaux,Décès,cdi,Médical,Non défini,830.96,312.0
+,Événements familiaux,Déménagement,cdi,Administratif/médical,Non défini,830.96,312.0
+,Événements familiaux,Déménagement,cdi,Médical,Non défini,331.3,120.0
+,Événements familiaux,Enfant malade,cdd,Soins infirmiers,20-30 ans,5743.36,192.0
+,Événements familiaux,Enfant malade,cdd,Soins infirmiers,60 ans et plus,1534.08,576.0
+,Événements familiaux,Enfant malade,cdi,Bloc opératoire,30-40 ans,18720.16,552.0
+,Événements familiaux,Enfant malade,cdi,Bloc opératoire,Non défini,18720.16,552.0
+,Événements familiaux,Enfant malade,cdi,Médical,30-40 ans,830.96,312.0
+,Événements familiaux,Enfant malade,cdi,Médical,Non défini,830.96,312.0
+,Événements familiaux,Enfant malade,cdi,Pharmacie,Non défini,805.48,312.0
+,Événements familiaux,Enfant malade,cdi,Rééducation,Non défini,1060.16,384.0
+,Événements familiaux,Enfant malade,cdi,Soins infirmiers,Non défini,12716.0,600.0
+,Événements familiaux,Mariage,cdi,Pharmacie,Non défini,223.96,48.0
+,Événements familiaux,Mariage,cdi,Soins infirmiers,20-30 ans,5624.96,2112.0
+,Événements familiaux,Mariage,cdi,Soins infirmiers,Non défini,2812.48,1056.0
